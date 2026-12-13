@@ -15,6 +15,7 @@ window.minimize:
   pt-BR: Minimizar
   ja: 最小化
   ru: "Свернуть"
+  uk: Згорнути
   fr: "Réduire"
   ko: "최소화"
   th: "ย่อเล็กสุด"
@@ -27,6 +28,7 @@ window.maximize:
   pt-BR: Maximizar
   ja: 最大化
   ru: "Развернуть"
+  uk: Розгорнути
   fr: "Agrandir"
   ko: "최대화"
   th: "ขยายใหญ่สุด"
@@ -39,6 +41,7 @@ window.restore:
   pt-BR: Restaurar
   ja: 元に戻す
   ru: "Восстановить"
+  uk: Відновити
   fr: "Restaurer"
   ko: "이전 크기로"
   th: "คืนค่า"
@@ -51,6 +54,7 @@ window.close:
   pt-BR: Fechar janela
   ja: ウィンドウを閉じる
   ru: "Закрыть окно"
+  uk: Закрити вікно
   fr: "Fermer la fenêtre"
   ko: "창 닫기"
   th: "ปิดหน้าต่าง"
@@ -64,6 +68,7 @@ ctx.paste:
   pt-BR: Colar
   ja: 貼り付け
   ru: "Вставить"
+  uk: Вставити
   fr: "Coller"
   ko: "붙여넣기"
   th: "วาง"
@@ -76,6 +81,7 @@ ctx.new_folder:
   pt-BR: Nova pasta
   ja: 新しいフォルダー
   ru: "Новая папка"
+  uk: Нова папка
   fr: "Nouveau dossier"
   ko: "새 폴더"
   th: "โฟลเดอร์ใหม่"
@@ -88,6 +94,7 @@ ctx.new_folder_tip:
   pt-BR: Nova pasta (Ctrl+Shift+N)
   ja: 新しいフォルダー (Ctrl+Shift+N)
   ru: "Новая папка (Ctrl+Shift+N)"
+  uk: Нова папка (Ctrl+Shift+N)
   fr: "Nouveau dossier (Ctrl+Shift+N)"
   ko: "새 폴더 (Ctrl+Shift+N)"
   th: "โฟลเดอร์ใหม่ (Ctrl+Shift+N)"
@@ -100,6 +107,7 @@ ctx.view_details:
   pt-BR: Detalhes (Ctrl+Shift+6)
   ja: 詳細 (Ctrl+Shift+6)
   ru: "Таблица (Ctrl+Shift+6)"
+  uk: Подробиці (Ctrl+Shift+6)
   fr: "Détails (Ctrl+Shift+6)"
   ko: "자세히 (Ctrl+Shift+6)"
   th: "รายละเอียด (Ctrl+Shift+6)"
@@ -112,6 +120,7 @@ ctx.view_icons:
   pt-BR: Ícones grandes (Ctrl+Shift+2)
   ja: 大アイコン (Ctrl+Shift+2)
   ru: "Крупные значки (Ctrl+Shift+2)"
+  uk: Великі значки (Ctrl+Shift+2)
   fr: "Grandes icônes (Ctrl+Shift+2)"
   ko: "큰 아이콘 (Ctrl+Shift+2)"
   th: "ไอคอนขนาดใหญ่ (Ctrl+Shift+2)"
@@ -124,6 +133,7 @@ ctx.view_icons_xl:
   pt-BR: Ícones extragrandes (Ctrl+Shift+1)
   ja: 特大アイコン (Ctrl+Shift+1)
   ru: "Огромные значки (Ctrl+Shift+1)"
+  uk: Дуже великі значки (Ctrl+Shift+1)
   fr: "Très grandes icônes (Ctrl+Shift+1)"
   ko: "아주 큰 아이콘 (Ctrl+Shift+1)"
   th: "ไอคอนขนาดใหญ่พิเศษ (Ctrl+Shift+1)"
@@ -136,6 +146,7 @@ ctx.view_icons_medium:
   pt-BR: Ícones médios (Ctrl+Shift+3)
   ja: 中アイコン (Ctrl+Shift+3)
   ru: "Обычные значки (Ctrl+Shift+3)"
+  uk: Середні значки (Ctrl+Shift+3)
   fr: "Icônes moyennes (Ctrl+Shift+3)"
   ko: "보통 아이콘 (Ctrl+Shift+3)"
   th: "ไอคอนขนาดกลาง (Ctrl+Shift+3)"
@@ -148,6 +159,7 @@ ctx.view_icons_small:
   pt-BR: Ícones pequenos (Ctrl+Shift+4)
   ja: 小アイコン (Ctrl+Shift+4)
   ru: "Мелкие значки (Ctrl+Shift+4)"
+  uk: Малі значки (Ctrl+Shift+4)
   fr: "Petites icônes (Ctrl+Shift+4)"
   ko: "작은 아이콘 (Ctrl+Shift+4)"
   th: "ไอคอนขนาดเล็ก (Ctrl+Shift+4)"
@@ -160,6 +172,7 @@ ctx.view_icons_custom:
   pt-BR: Ícones, %{px} px
   ja: アイコン、%{px} px
   ru: "Значки, %{px} px"
+  uk: Значки, %{px} пкс
   fr: "Icônes, %{px} px"
   ko: "아이콘, %{px}px"
   th: "ไอคอน %{px} px"
@@ -172,6 +185,7 @@ ctx.split_on:
   pt-BR: Dividir em dois painéis
   ja: 2 つのペインに分割
   ru: "Разделить на две панели"
+  uk: Розділити на дві панелі
   fr: "Diviser en deux volets"
   ko: "창 2개로 나누기"
   th: "แยกเป็นสองบานหน้าต่าง"
@@ -184,6 +198,7 @@ ctx.split_off:
   pt-BR: Voltar a um painel
   ja: 1 つのペインに戻す
   ru: "Вернуться к одной панели"
+  uk: Повернутися до однієї панелі
   fr: "Revenir à un seul volet"
   ko: "창 1개로 되돌리기"
   th: "กลับเป็นบานหน้าต่างเดียว"
@@ -196,6 +211,7 @@ menu.set_background:
   pt-BR: Definir como plano de fundo do Arke
   ja: Arke の背景に設定
   ru: "Сделать фоном Arke"
+  uk: Установити як тло Arke
   fr: "Définir comme arrière-plan d'Arke"
   ko: "Arke 배경으로 설정"
   th: "ตั้งเป็นพื้นหลังของ Arke"
@@ -208,6 +224,7 @@ menu.import_settings:
   pt-BR: Importar como configurações do Arke
   ja: Arke の設定としてインポート
   ru: "Импортировать как параметры Arke"
+  uk: Імпортувати як параметри Arke
   fr: "Importer comme paramètres d'Arke"
   ko: "Arke 설정으로 가져오기"
   th: "นำเข้าเป็นการตั้งค่าของ Arke"
@@ -220,6 +237,7 @@ openwith.title:
   pt-BR: Abrir com
   ja: プログラムから開く
   ru: "Открыть с помощью"
+  uk: Відкрити за допомогою
   fr: "Ouvrir avec"
   ko: "연결 프로그램"
   th: "เปิดด้วย"
@@ -232,6 +250,7 @@ openwith.placeholder:
   pt-BR: Caminho de um programa (.exe) para adicionar
   ja: 追加するプログラム (.exe) のパス
   ru: "Путь к добавляемой программе (.exe)"
+  uk: Шлях до програми (.exe) для додавання
   fr: "Chemin d'un programme (.exe) à ajouter"
   ko: "추가할 프로그램(.exe)의 경로"
   th: "พาธของโปรแกรม (.exe) ที่จะเพิ่ม"
@@ -244,6 +263,7 @@ openwith.add:
   pt-BR: Adicionar outro programa
   ja: 別のプログラムを追加
   ru: "Добавить другую программу"
+  uk: Додати іншу програму
   fr: "Ajouter un autre programme"
   ko: "다른 프로그램 추가"
   th: "เพิ่มโปรแกรมอื่น"
@@ -256,6 +276,7 @@ openwith.pick_title:
   pt-BR: Escolher um programa
   ja: プログラムを選択
   ru: "Выберите программу"
+  uk: Виберіть програму
   fr: "Choisir un programme"
   ko: "프로그램 선택"
   th: "เลือกโปรแกรม"
@@ -268,6 +289,7 @@ openwith.filter:
   pt-BR: Programas
   ja: プログラム
   ru: "Программы"
+  uk: Програми
   fr: "Programmes"
   ko: "프로그램"
   th: "โปรแกรม"
@@ -280,6 +302,7 @@ openwith.remove:
   pt-BR: Remover
   ja: 削除
   ru: "Удалить"
+  uk: Вилучити
   fr: "Supprimer"
   ko: "제거"
   th: "เอาออก"
@@ -292,6 +315,7 @@ menu.open_terminal:
   pt-BR: Abrir no Terminal
   ja: ターミナルで開く
   ru: "Открыть в Терминале"
+  uk: Відкрити в терміналі
   fr: "Ouvrir dans Terminal"
   ko: "터미널에서 열기"
   th: "เปิดใน Terminal"
@@ -304,6 +328,7 @@ menu.fit_column:
   pt-BR: Ajustar a coluna ao conteúdo
   ja: 列の幅を内容に合わせる
   ru: "Подогнать ширину столбца под содержимое"
+  uk: Підігнати ширину стовпця до вмісту
   fr: "Ajuster la colonne au contenu"
   ko: "열 너비를 내용에 맞추기"
   th: "ปรับขนาดคอลัมน์นี้ให้พอดี"
@@ -316,6 +341,7 @@ menu.fit_columns:
   pt-BR: Ajustar todas as colunas ao conteúdo
   ja: すべての列の幅を内容に合わせる
   ru: "Подогнать ширину всех столбцов под содержимое"
+  uk: Підігнати ширину всіх стовпців до вмісту
   fr: "Ajuster toutes les colonnes au contenu"
   ko: "모든 열 너비를 내용에 맞추기"
   th: "ปรับขนาดทุกคอลัมน์ให้พอดี"
@@ -328,6 +354,7 @@ menu.reset_column_order:
   pt-BR: Redefinir ordem das colunas
   ja: 列の順序をリセット
   ru: "Сбросить порядок столбцов"
+  uk: Скинути порядок стовпців
   fr: "Réinitialiser l'ordre des colonnes"
   ko: "열 순서 초기화"
   th: "รีเซ็ตลำดับคอลัมน์"
@@ -341,6 +368,7 @@ menu.group_by:
   pt-BR: Agrupar por
   ja: グループ化の基準
   ru: "Группировать по"
+  uk: Групувати за
   fr: "Grouper par"
   ko: "그룹화 기준"
   th: "จัดกลุ่มตาม"
@@ -353,6 +381,7 @@ menu.group_none:
   pt-BR: Nenhum
   ja: なし
   ru: "Нет"
+  uk: Немає
   fr: "Aucun"
   ko: "없음"
   th: "ไม่มี"
@@ -365,6 +394,7 @@ menu.group_same_as_sort:
   pt-BR: Igual à ordenação
   ja: 並べ替えと同じ
   ru: "Как сортировка"
+  uk: Як у сортуванні
   fr: "Comme le tri"
   ko: "정렬과 같게"
   th: "เหมือนการเรียงลำดับ"
@@ -377,6 +407,7 @@ menu.folders_own_group:
   pt-BR: Pastas em um grupo próprio
   ja: フォルダーを別グループにする
   ru: "Папки отдельной группой"
+  uk: Папки окремою групою
   fr: "Dossiers dans un groupe à part"
   ko: "폴더를 별도 그룹으로"
   th: "แยกโฟลเดอร์เป็นกลุ่มของตัวเอง"
@@ -389,6 +420,7 @@ menu.collapse_all_groups:
   pt-BR: Recolher todos os grupos
   ja: すべてのグループを折りたたむ
   ru: "Свернуть все группы"
+  uk: Згорнути всі групи
   fr: "Réduire tous les groupes"
   ko: "모든 그룹 접기"
   th: "ยุบทุกกลุ่ม"
@@ -401,6 +433,7 @@ menu.expand_all_groups:
   pt-BR: Expandir todos os grupos
   ja: すべてのグループを展開
   ru: "Развернуть все группы"
+  uk: Розгорнути всі групи
   fr: "Développer tous les groupes"
   ko: "모든 그룹 펼치기"
   th: "ขยายทุกกลุ่ม"
@@ -414,6 +447,7 @@ menu.new:
   pt-BR: Novo
   ja: 新規作成
   ru: "Создать"
+  uk: Створити
   fr: "Nouveau"
   ko: "새로 만들기"
   th: "ใหม่"
@@ -426,6 +460,7 @@ menu.new_folder:
   pt-BR: Nova pasta
   ja: 新しいフォルダー
   ru: "Новая папка"
+  uk: Нова папка
   fr: "Nouveau dossier"
   ko: "새 폴더"
   th: "โฟลเดอร์ใหม่"
@@ -438,6 +473,7 @@ menu.new_sub_folder:
   pt-BR: Pasta
   ja: フォルダー
   ru: "Папку"
+  uk: Папка
   fr: "Dossier"
   ko: "폴더"
   th: "โฟลเดอร์"
@@ -450,6 +486,7 @@ menu.new_shortcut:
   pt-BR: Atalho
   ja: ショートカット
   ru: "Ярлык"
+  uk: Ярлик
   fr: "Raccourci"
   ko: "바로 가기"
   th: "ทางลัด"
@@ -462,6 +499,7 @@ menu.new_file_in:
   pt-BR: Novo arquivo…
   ja: 新しいファイル…
   ru: "Новый файл…"
+  uk: Новий файл…
   fr: "Nouveau fichier…"
   ko: "새 파일…"
   th: "ไฟล์ใหม่…"
@@ -474,6 +512,7 @@ menu.new_folder_in:
   pt-BR: Nova pasta…
   ja: 新しいフォルダー…
   ru: "Новая папка…"
+  uk: Нова папка…
   fr: "Nouveau dossier…"
   ko: "새 폴더…"
   th: "โฟลเดอร์ใหม่…"
@@ -486,6 +525,7 @@ menu.search_in_folder:
   pt-BR: Pesquisar nesta pasta
   ja: このフォルダー内を検索
   ru: "Искать в этой папке"
+  uk: Шукати в цій папці
   fr: "Rechercher dans ce dossier"
   ko: "이 폴더에서 검색"
   th: "ค้นหาในโฟลเดอร์นี้"
@@ -498,6 +538,7 @@ menu.copy_relative_path:
   pt-BR: Copiar caminho relativo
   ja: 相対パスをコピー
   ru: "Копировать относительный путь"
+  uk: Копіювати відносний шлях
   fr: "Copier le chemin relatif"
   ko: "상대 경로 복사"
   th: "คัดลอกพาธสัมพัทธ์"
@@ -510,6 +551,7 @@ menu.paste:
   pt-BR: Colar
   ja: 貼り付け
   ru: "Вставить"
+  uk: Вставити
   fr: "Coller"
   ko: "붙여넣기"
   th: "วาง"
@@ -522,6 +564,7 @@ menu.view_details:
   pt-BR: Detalhes
   ja: 詳細
   ru: "Таблица"
+  uk: Подробиці
   fr: "Détails"
   ko: "자세히"
   th: "รายละเอียด"
@@ -534,6 +577,7 @@ menu.view_icons:
   pt-BR: Ícones grandes
   ja: 大アイコン
   ru: "Крупные значки"
+  uk: Великі значки
   fr: "Grandes icônes"
   ko: "큰 아이콘"
   th: "ไอคอนขนาดใหญ่"
@@ -546,6 +590,7 @@ menu.view_icons_xl:
   pt-BR: Ícones extragrandes
   ja: 特大アイコン
   ru: "Огромные значки"
+  uk: Дуже великі значки
   fr: "Très grandes icônes"
   ko: "아주 큰 아이콘"
   th: "ไอคอนขนาดใหญ่พิเศษ"
@@ -558,6 +603,7 @@ menu.view_icons_medium:
   pt-BR: Ícones médios
   ja: 中アイコン
   ru: "Обычные значки"
+  uk: Середні значки
   fr: "Icônes moyennes"
   ko: "보통 아이콘"
   th: "ไอคอนขนาดกลาง"
@@ -570,6 +616,7 @@ menu.view_icons_small:
   pt-BR: Ícones pequenos
   ja: 小アイコン
   ru: "Мелкие значки"
+  uk: Малі значки
   fr: "Petites icônes"
   ko: "작은 아이콘"
   th: "ไอคอนขนาดเล็ก"
@@ -582,6 +629,7 @@ menu.view:
   pt-BR: Exibir
   ja: 表示
   ru: "Вид"
+  uk: Вигляд
   fr: "Affichage"
   ko: "보기"
   th: "มุมมอง"
@@ -594,6 +642,7 @@ menu.refresh:
   pt-BR: Atualizar
   ja: 最新の情報に更新
   ru: "Обновить"
+  uk: Оновити
   fr: "Actualiser"
   ko: "새로 고침"
   th: "รีเฟรช"
@@ -606,6 +655,7 @@ menu.copy_path:
   pt-BR: Copiar caminho
   ja: パスのコピー
   ru: "Копировать путь"
+  uk: Копіювати шлях
   fr: "Copier le chemin"
   ko: "경로 복사"
   th: "คัดลอกเป็นพาธ"
@@ -618,6 +668,7 @@ menu.open_in_explorer:
   pt-BR: Abrir no Explorador de Arquivos do Windows
   ja: Windows エクスプローラーで開く
   ru: "Открыть в Проводнике Windows"
+  uk: Відкрити в Провіднику Windows
   fr: "Ouvrir dans l'Explorateur de fichiers Windows"
   ko: "Windows 파일 탐색기에서 열기"
   th: "เปิดใน File Explorer ของ Windows"
@@ -630,6 +681,7 @@ menu.reveal_in_explorer:
   pt-BR: Mostrar no Explorador de Arquivos do Windows
   ja: Windows エクスプローラーで表示
   ru: "Показать в Проводнике Windows"
+  uk: Показати в Провіднику Windows
   fr: "Afficher dans l'Explorateur de fichiers Windows"
   ko: "Windows 파일 탐색기에서 표시"
   th: "แสดงใน File Explorer ของ Windows"
@@ -642,6 +694,7 @@ menu.open_in_file_manager:
   pt-BR: Abrir no gerenciador de arquivos
   ja: ファイルマネージャーで開く
   ru: "Открыть в файловом менеджере"
+  uk: Відкрити у файловому менеджері
   fr: "Ouvrir dans le gestionnaire de fichiers"
   ko: "파일 관리자에서 열기"
   th: "เปิดในตัวจัดการไฟล์"
@@ -654,6 +707,7 @@ menu.reveal_in_file_manager:
   pt-BR: Mostrar no gerenciador de arquivos
   ja: ファイルマネージャーで表示
   ru: "Показать в файловом менеджере"
+  uk: Показати у файловому менеджері
   fr: "Afficher dans le gestionnaire de fichiers"
   ko: "파일 관리자에서 표시"
   th: "แสดงในตัวจัดการไฟล์"
@@ -666,6 +720,7 @@ menu.scripts:
   pt-BR: Scripts
   ja: スクリプト
   ru: "Сценарии"
+  uk: Сценарії
   fr: Scripts
   ko: "스크립트"
   th: "สคริปต์"
@@ -678,6 +733,7 @@ menu.open:
   pt-BR: Abrir
   ja: 開く
   ru: "Открыть"
+  uk: Відкрити
   fr: "Ouvrir"
   ko: "열기"
   th: "เปิด"
@@ -690,6 +746,7 @@ menu.open_in_new_tab:
   pt-BR: Abrir em nova guia
   ja: 新しいタブで開く
   ru: "Открыть в новой вкладке"
+  uk: Відкрити в новій вкладці
   fr: "Ouvrir dans un nouvel onglet"
   ko: "새 탭에서 열기"
   th: "เปิดในแท็บใหม่"
@@ -702,6 +759,7 @@ menu.ctrl_click:
   pt-BR: Ctrl+clique
   ja: Ctrl+クリック
   ru: "Ctrl+щелчок"
+  uk: Ctrl+клацання
   fr: "Ctrl+clic"
   ko: "Ctrl+클릭"
   th: "Ctrl+คลิก"
@@ -714,6 +772,7 @@ menu.extract_to:
   pt-BR: "Extrair para “%{name}\\”"
   ja: "「%{name}\\」に展開"
   ru: "Извлечь в «%{name}\\»"
+  uk: "Розпакувати до «%{name}\\»"
   fr: "Extraire vers « %{name}\\ »"
   ko: "“%{name}\\”에 압축 풀기"
   th: "แตกไฟล์ไปที่ “%{name}\\”"
@@ -726,6 +785,7 @@ menu.extract_each:
   pt-BR: Extrair cada um em sua pasta
   ja: それぞれのフォルダーに展開
   ru: "Извлечь каждый в отдельную папку"
+  uk: Розпакувати кожен в окрему папку
   fr: "Extraire chacun dans son propre dossier"
   ko: "각각 별도의 폴더에 압축 풀기"
   th: "แตกไฟล์แต่ละไฟล์ไปยังโฟลเดอร์ของตัวเอง"
@@ -738,6 +798,7 @@ menu.extract_here:
   pt-BR: Extrair aqui
   ja: ここに展開
   ru: "Извлечь сюда"
+  uk: Розпакувати тут
   fr: "Extraire ici"
   ko: "여기에 압축 풀기"
   th: "แตกไฟล์ที่นี่"
@@ -750,6 +811,7 @@ menu.cut:
   pt-BR: Recortar
   ja: 切り取り
   ru: "Вырезать"
+  uk: Вирізати
   fr: "Couper"
   ko: "잘라내기"
   th: "ตัด"
@@ -762,6 +824,7 @@ menu.copy:
   pt-BR: Copiar
   ja: コピー
   ru: "Копировать"
+  uk: Копіювати
   fr: "Copier"
   ko: "복사"
   th: "คัดลอก"
@@ -774,6 +837,7 @@ menu.rename:
   pt-BR: Renomear
   ja: 名前の変更
   ru: "Переименовать"
+  uk: Перейменувати
   fr: "Renommer"
   ko: "이름 바꾸기"
   th: "เปลี่ยนชื่อ"
@@ -786,6 +850,7 @@ menu.delete:
   pt-BR: Excluir
   ja: 削除
   ru: "Удалить"
+  uk: Видалити
   fr: "Supprimer"
   ko: "삭제"
   th: "ลบ"
@@ -798,6 +863,7 @@ menu.select_all:
   pt-BR: Selecionar tudo
   ja: すべて選択
   ru: "Выделить все"
+  uk: Вибрати все
   fr: "Tout sélectionner"
   ko: "모두 선택"
   th: "เลือกทั้งหมด"
@@ -810,6 +876,7 @@ menu.move_to_new_folder:
   pt-BR: Mover para nova pasta
   ja: 新しいフォルダーに移動
   ru: "Переместить в новую папку"
+  uk: Перемістити в нову папку
   fr: "Déplacer vers un nouveau dossier"
   ko: "새 폴더로 이동"
   th: "ย้ายไปยังโฟลเดอร์ใหม่"
@@ -822,6 +889,7 @@ menu.copy_to_other_pane:
   pt-BR: Copiar para o outro painel
   ja: もう一方のペインにコピー
   ru: "Копировать в другую панель"
+  uk: Копіювати в іншу панель
   fr: "Copier vers l'autre volet"
   ko: "다른 창으로 복사"
   th: "คัดลอกไปยังอีกบานหน้าต่าง"
@@ -834,6 +902,7 @@ menu.move_to_other_pane:
   pt-BR: Mover para o outro painel
   ja: もう一方のペインに移動
   ru: "Переместить в другую панель"
+  uk: Перемістити в іншу панель
   fr: "Déplacer vers l'autre volet"
   ko: "다른 창으로 이동"
   th: "ย้ายไปยังอีกบานหน้าต่าง"
@@ -846,6 +915,7 @@ menu.new_text_file:
   pt-BR: Novo documento de texto
   ja: 新しいテキスト ドキュメント
   ru: "Текстовый документ"
+  uk: Новий текстовий документ
   fr: "Nouveau document texte"
   ko: "새 텍스트 문서"
   th: "เอกสารข้อความใหม่"
@@ -858,6 +928,7 @@ menu.more_options:
   pt-BR: Mostrar mais opções
   ja: その他のオプション
   ru: "Показать дополнительные параметры"
+  uk: Більше параметрів
   fr: "Plus d'options"
   ko: "추가 옵션"
   th: "ตัวเลือกเพิ่มเติม"
@@ -870,6 +941,7 @@ menu.choose_app:
   pt-BR: Abrir com…
   ja: プログラムから開く…
   ru: "Открыть с помощью…"
+  uk: Відкрити за допомогою…
   fr: "Ouvrir avec…"
   ko: "연결 프로그램…"
   th: "เปิดด้วย…"
@@ -884,6 +956,7 @@ menu.open_with_menu:
   pt-BR: Abrir com
   ja: プログラムから開く
   ru: "Открыть с помощью"
+  uk: Відкрити за допомогою
   fr: "Ouvrir avec"
   ko: "연결 프로그램"
   th: "เปิดด้วย"
@@ -896,6 +969,7 @@ menu.choose_another_app:
   pt-BR: Escolher outro aplicativo
   ja: 別のプログラムを選択
   ru: "Выбрать другое приложение"
+  uk: Виберіть іншу програму
   fr: "Choisir une autre application"
   ko: "다른 앱 선택"
   th: "เลือกแอปอื่น"
@@ -908,6 +982,7 @@ menu.open_file_location:
   pt-BR: Abrir local do arquivo
   ja: ファイルの場所を開く
   ru: "Расположение файла"
+  uk: Відкрити розташування файлу
   fr: "Ouvrir l'emplacement du fichier"
   ko: "파일 위치 열기"
   th: "เปิดตำแหน่งไฟล์"
@@ -920,6 +995,7 @@ menu.remove_recent:
   pt-BR: Remover dos arquivos recentes
   ja: 最近使ったファイルから削除
   ru: "Удалить из списка недавних файлов"
+  uk: Вилучити з останніх файлів
   fr: "Supprimer des fichiers récents"
   ko: "최근 파일에서 제거"
   th: "เอาออกจากไฟล์ล่าสุด"
@@ -932,6 +1008,7 @@ menu.open_file_location_new_tab:
   pt-BR: Abrir local do arquivo em nova guia
   ja: ファイルの場所を新しいタブで開く
   ru: "Расположение файла в новой вкладке"
+  uk: Відкрити розташування файлу в новій вкладці
   fr: "Ouvrir l'emplacement du fichier dans un nouvel onglet"
   ko: "새 탭에서 파일 위치 열기"
   th: "เปิดตำแหน่งไฟล์ในแท็บใหม่"
@@ -944,6 +1021,7 @@ menu.go_to_link_target:
   pt-BR: Ir para o destino do link
   ja: リンク先に移動
   ru: "Перейти к цели ссылки"
+  uk: Перейти до цілі посилання
   fr: "Aller à la cible du lien"
   ko: "링크 대상으로 이동"
   th: "ไปยังเป้าหมายของลิงก์"
@@ -956,6 +1034,7 @@ menu.keep_on_device:
   pt-BR: Sempre manter neste dispositivo
   ja: 常にこのデバイス上に保持する
   ru: "Всегда хранить на этом устройстве"
+  uk: Завжди зберігати на цьому пристрої
   fr: "Toujours conserver sur cet appareil"
   ko: "항상 이 장치에 유지"
   th: "เก็บไว้ในอุปกรณ์นี้เสมอ"
@@ -968,6 +1047,7 @@ menu.free_up_space:
   pt-BR: Liberar espaço
   ja: 空き領域を増やす
   ru: "Освободить место"
+  uk: Звільнити місце
   fr: "Libérer de l'espace"
   ko: "공간 확보"
   th: "เพิ่มพื้นที่ว่าง"
@@ -980,6 +1060,7 @@ menu.pin_hint:
   pt-BR: Fixe um comando com o alfinete
   ja: ピンでメイン メニューに固定できます
   ru: "Щелкните булавку команды, чтобы оставить ее в меню"
+  uk: Клацніть шпильку команди, щоб залишити її в меню
   fr: "Cliquez sur l'épingle d'une commande pour la garder dans le menu"
   ko: "명령의 핀을 클릭하면 메뉴에 유지됩니다"
   th: "คลิกหมุดของคำสั่งเพื่อเก็บไว้ในเมนู"
@@ -992,6 +1073,7 @@ menu.pin_tip:
   pt-BR: Fixe um comando para deixá-lo no topo, sem esperar
   ja: ピンで先頭に固定すると、待たずに使えます
   ru: "Закрепите команду, чтобы она была вверху и сразу под рукой"
+  uk: Закріпіть команду, щоб вона була вгорі й доступна без очікування
   fr: "Épinglez une commande pour la garder en haut, prête sans attendre"
   ko: "명령을 고정하면 맨 위에 두고 기다리지 않고 바로 사용할 수 있습니다"
   th: "ปักหมุดคำสั่งไว้ด้านบนเพื่อใช้ได้ทันทีโดยไม่ต้องรอ"
@@ -1004,6 +1086,7 @@ menu.pin_tip_ok:
   pt-BR: Entendi
   ja: 了解
   ru: "Понятно"
+  uk: Зрозуміло
   fr: "Compris"
   ko: "확인"
   th: "เข้าใจแล้ว"
@@ -1016,6 +1099,7 @@ menu.reading_others:
   pt-BR: Lendo itens de outros programas…
   ja: 他のプログラムの項目を読み込み中…
   ru: "Чтение элементов других программ…"
+  uk: Читання елементів інших програм…
   fr: "Lecture des éléments des autres programmes…"
   ko: "다른 프로그램의 항목을 읽는 중…"
   th: "กำลังอ่านรายการของโปรแกรมอื่น…"
@@ -1028,6 +1112,7 @@ menu.pin_command:
   pt-BR: Fixar no menu principal
   ja: メイン メニューにピン留め
   ru: "Закрепить в главном меню"
+  uk: Закріпити в головному меню
   fr: "Épingler au menu principal"
   ko: "주 메뉴에 고정"
   th: "ปักหมุดในเมนูหลัก"
@@ -1040,6 +1125,7 @@ menu.unpin_command:
   pt-BR: Desafixar do menu principal
   ja: メイン メニューからピン留めを外す
   ru: "Открепить от главного меню"
+  uk: Відкріпити від головного меню
   fr: "Désépingler du menu principal"
   ko: "주 메뉴에서 고정 해제"
   th: "เลิกปักหมุดจากเมนูหลัก"
@@ -1052,6 +1138,7 @@ menu.host_start_failed:
   pt-BR: "Não foi possível carregar o menu do Windows: %{error}"
   ja: "Windows のメニューを読み込めませんでした: %{error}"
   ru: "Не удалось загрузить меню Windows: %{error}"
+  uk: "Не вдалося завантажити меню Windows: %{error}"
   fr: "Impossible de charger le menu Windows : %{error}"
   ko: "Windows 메뉴를 불러올 수 없습니다: %{error}"
   th: "โหลดเมนู Windows ไม่สำเร็จ: %{error}"
@@ -1064,6 +1151,7 @@ jumplist.recent:
   pt-BR: Recentes
   ja: 最近使用した項目
   ru: "Недавние"
+  uk: Останні
   fr: "Récents"
   ko: "최근 항목"
   th: "ล่าสุด"
@@ -1076,6 +1164,7 @@ tray.open:
   pt-BR: Nova janela
   ja: 新しいウィンドウ
   ru: "Новое окно"
+  uk: Нове вікно
   fr: "Nouvelle fenêtre"
   ko: "새 창"
   th: "หน้าต่างใหม่"
@@ -1088,6 +1177,7 @@ tray.takeover:
   pt-BR: Abrir pastas no Arke
   ja: フォルダーを Arke で開く
   ru: "Открывать папки в Arke"
+  uk: Відкривати папки в Arke
   fr: "Ouvrir les dossiers dans Arke"
   ko: "Arke에서 폴더 열기"
   th: "เปิดโฟลเดอร์ใน Arke"
@@ -1100,6 +1190,7 @@ tray.quit:
   pt-BR: Sair do Arke
   ja: Arke を終了
   ru: "Выйти из Arke"
+  uk: Вийти з Arke
   fr: "Quitter Arke"
   ko: "Arke 종료"
   th: "ออกจาก Arke"
@@ -1112,6 +1203,7 @@ tray.update:
   pt-BR: Atualizar para o Arke %{version}
   ja: Arke %{version} に更新
   ru: "Обновить до Arke %{version}"
+  uk: Оновити до Arke %{version}
   fr: "Mettre à jour vers Arke %{version}"
   ko: "Arke %{version}(으)로 업데이트"
   th: "อัปเดตเป็น Arke %{version}"
@@ -1124,6 +1216,7 @@ menu.host_blocked:
   pt-BR: O menu do Windows foi bloqueado (geralmente por antivírus)
   ja: Windows のメニューがブロックされました（通常はウイルス対策ソフトによる）
   ru: "Меню Windows было заблокировано (обычно антивирусом)"
+  uk: Меню Windows заблоковано (зазвичай антивірусом)
   fr: "Le menu Windows a été bloqué (généralement par un antivirus)"
   ko: "Windows 메뉴가 차단되었습니다(대개 바이러스 백신 때문입니다)"
   th: "เมนู Windows ถูกบล็อก (มักเกิดจากโปรแกรมป้องกันไวรัส)"
@@ -1136,6 +1229,7 @@ menu.host_gone:
   pt-BR: O menu do Windows foi fechado; tente novamente
   ja: Windows のメニューが閉じました。もう一度お試しください
   ru: "Меню Windows закрылось; повторите попытку"
+  uk: Меню Windows закрилося; спробуйте ще раз
   fr: "Le menu Windows s'est fermé ; réessayez"
   ko: "Windows 메뉴가 닫혔습니다. 다시 시도하세요"
   th: "เมนู Windows ปิดไปแล้ว ลองอีกครั้ง"
@@ -1148,6 +1242,7 @@ menu.host_timeout:
   pt-BR: O menu do Windows demorou demais
   ja: Windows のメニューの応答に時間がかかりすぎました
   ru: "Меню Windows загружалось слишком долго"
+  uk: Меню Windows відповідало занадто довго
   fr: "Le menu Windows a mis trop de temps"
   ko: "Windows 메뉴에서 시간이 너무 오래 걸렸습니다"
   th: "เมนู Windows ใช้เวลานานเกินไป"
@@ -1160,6 +1255,7 @@ menu.load_failed:
   pt-BR: "Não foi possível ler: %{error}"
   ja: "読み取れませんでした: %{error}"
   ru: "Не удалось прочитать: %{error}"
+  uk: "Не вдалося прочитати: %{error}"
   fr: "Lecture impossible : %{error}"
   ko: "읽을 수 없습니다: %{error}"
   th: "อ่านไม่สำเร็จ: %{error}"
@@ -1172,6 +1268,7 @@ menu.thread_start_failed:
   pt-BR: Não foi possível carregar o menu do Windows
   ja: Windows のメニューを読み込めませんでした
   ru: "Не удалось загрузить меню Windows"
+  uk: Не вдалося завантажити меню Windows
   fr: "Impossible de charger le menu Windows"
   ko: "Windows 메뉴를 불러올 수 없습니다"
   th: "โหลดเมนู Windows ไม่สำเร็จ"
@@ -1184,6 +1281,7 @@ menu.thread_gone:
   pt-BR: O menu do Windows foi fechado
   ja: Windows のメニューが閉じました
   ru: "Меню Windows закрылось"
+  uk: Меню Windows закрилося
   fr: "Le menu Windows s'est fermé"
   ko: "Windows 메뉴가 닫혔습니다"
   th: "เมนู Windows ปิดไปแล้ว"
@@ -1196,6 +1294,7 @@ menu.thread_no_reply:
   pt-BR: O menu do Windows não está respondendo
   ja: Windows のメニューが応答しません
   ru: "Меню Windows не отвечает"
+  uk: Меню Windows не відповідає
   fr: "Le menu Windows ne répond pas"
   ko: "Windows 메뉴가 응답하지 않습니다"
   th: "เมนู Windows ไม่ตอบสนอง"
@@ -1208,6 +1307,7 @@ menu.expired:
   pt-BR: Este menu expirou; abra-o novamente
   ja: このメニューは期限切れです。もう一度開いてください
   ru: "Это меню устарело; откройте его снова"
+  uk: Термін дії цього меню минув; відкрийте його знову
   fr: "Ce menu a expiré ; rouvrez-le"
   ko: "이 메뉴는 만료되었습니다. 다시 여세요"
   th: "เมนูนี้หมดอายุแล้ว เปิดใหม่อีกครั้ง"
@@ -1220,6 +1320,7 @@ menu.loading:
   pt-BR: Carregando…
   ja: 読み込み中…
   ru: "Загрузка…"
+  uk: Завантаження…
   fr: "Chargement…"
   ko: "로드하는 중…"
   th: "กำลังโหลด…"
@@ -1232,6 +1333,7 @@ menu.no_more_options:
   pt-BR: Nenhuma outra opção
   ja: ほかのオプションはありません
   ru: "Других параметров нет"
+  uk: Інших параметрів немає
   fr: "Aucune autre option"
   ko: "다른 옵션이 없습니다"
   th: "ไม่มีตัวเลือกอื่น"
@@ -1244,6 +1346,7 @@ menu.submenu_empty:
   pt-BR: "(Vazio)"
   ja: "（空）"
   ru: "(Пусто)"
+  uk: "(Порожньо)"
   fr: "(Vide)"
   ko: "(비어 있음)"
   th: "(ว่างเปล่า)"
@@ -1256,6 +1359,7 @@ menu.copy_address:
   pt-BR: Copiar endereço
   ja: アドレスをコピー
   ru: "Копировать адрес"
+  uk: Копіювати адресу
   fr: "Copier l'adresse"
   ko: "주소 복사"
   th: "คัดลอกที่อยู่"
@@ -1268,6 +1372,7 @@ menu.copy_as_path:
   pt-BR: Copiar como caminho
   ja: パスのコピー
   ru: "Копировать как путь"
+  uk: Копіювати як шлях
   fr: "Copier en tant que chemin"
   ko: "경로로 복사"
   th: "คัดลอกเป็นพาธ"
@@ -1280,6 +1385,7 @@ menu.edit_address:
   pt-BR: Editar endereço
   ja: アドレスを編集
   ru: "Изменить адрес"
+  uk: Редагувати адресу
   fr: "Modifier l'adresse"
   ko: "주소 편집"
   th: "แก้ไขที่อยู่"
@@ -1292,6 +1398,7 @@ menu.clear_history:
   pt-BR: Limpar histórico
   ja: 履歴をクリア
   ru: "Очистить журнал"
+  uk: Очистити історію
   fr: "Effacer l'historique"
   ko: "기록 지우기"
   th: "ล้างประวัติ"
@@ -1304,6 +1411,7 @@ menu.undo:
   pt-BR: Desfazer
   ja: 元に戻す
   ru: "Отменить"
+  uk: Скасувати
   fr: "Annuler"
   ko: "실행 취소"
   th: "เลิกทำ"
@@ -1316,6 +1424,7 @@ menu.undo_op:
   pt-BR: Desfazer %{op}
   ja: "%{op}を元に戻す"
   ru: "Отменить: %{op}"
+  uk: Скасувати %{op}
   fr: "Annuler %{op}"
   ko: "%{op} 실행 취소"
   th: "เลิกทำ%{op}"
@@ -1328,6 +1437,7 @@ menu.open_new_window:
   pt-BR: Abrir em nova janela
   ja: 新しいウィンドウで開く
   ru: "Открыть в новом окне"
+  uk: Відкрити в новому вікні
   fr: "Ouvrir dans une nouvelle fenêtre"
   ko: "새 창에서 열기"
   th: "เปิดในหน้าต่างใหม่"
@@ -1340,6 +1450,7 @@ menu.open_in_split:
   pt-BR: Abrir no painel dividido
   ja: 分割ペインで開く
   ru: "Открыть в разделённой панели"
+  uk: Відкрити в розділеній панелі
   fr: "Ouvrir dans le volet divisé"
   ko: "분할 창에서 열기"
   th: "เปิดในบานหน้าต่างที่แยก"
@@ -1352,6 +1463,7 @@ menu.format_drive:
   pt-BR: Formatar…
   ja: フォーマット…
   ru: "Форматировать…"
+  uk: Форматувати…
   fr: "Formater…"
   ko: "포맷…"
   th: "ฟอร์แมต…"
@@ -1364,6 +1476,7 @@ menu.disk_cleanup:
   pt-BR: Limpeza de Disco
   ja: ディスク クリーンアップ
   ru: "Очистка диска"
+  uk: Очищення диска
   fr: "Nettoyage de disque"
   ko: "디스크 정리"
   th: "ล้างข้อมูลบนดิสก์"
@@ -1376,6 +1489,7 @@ menu.properties:
   pt-BR: Propriedades
   ja: プロパティ
   ru: "Свойства"
+  uk: Властивості
   fr: "Propriétés"
   ko: "속성"
   th: "คุณสมบัติ"
@@ -1388,6 +1502,7 @@ menu.open_with:
   pt-BR: Abrir com %{name}
   ja: "%{name} で開く"
   ru: "Открыть в %{name}"
+  uk: Відкрити за допомогою %{name}
   fr: "Ouvrir avec %{name}"
   ko: "%{name}(으)로 열기"
   th: "เปิดด้วย %{name}"
@@ -1400,6 +1515,7 @@ menu.compress:
   pt-BR: Compactar em “%{name}”
   ja: "「%{name}」に圧縮"
   ru: "Сжать в «%{name}»"
+  uk: Стиснути до «%{name}»
   fr: "Compresser en « %{name} »"
   ko: "“%{name}”(으)로 압축"
   th: "บีบอัดเป็น “%{name}”"
@@ -1413,6 +1529,7 @@ dnd.items_one:
   pt-BR: 1 item
   ja: 1 個の項目
   ru: "1 элемент"
+  uk: 1 об’єкт
   fr: "1 élément"
   ko: "항목 1개"
   th: "1 รายการ"
@@ -1425,6 +1542,7 @@ dnd.items_other:
   pt-BR: "%{count} itens"
   ja: "%{count} 個の項目"
   ru: "Элементов: %{count}"
+  uk: "Об’єктів: %{count}"
   fr: "%{count} éléments"
   ko: "항목 %{count}개"
   th: "%{count} รายการ"
@@ -1437,6 +1555,7 @@ dnd.menu_move:
   pt-BR: Mover para %{dest}
   ja: "%{dest} に移動"
   ru: "Переместить в %{dest}"
+  uk: Перемістити до %{dest}
   fr: "Déplacer vers %{dest}"
   ko: "%{dest}(으)로 이동"
   th: "ย้ายไปที่ %{dest}"
@@ -1449,6 +1568,7 @@ dnd.menu_copy:
   pt-BR: Copiar para %{dest}
   ja: "%{dest} にコピー"
   ru: "Копировать в %{dest}"
+  uk: Копіювати до %{dest}
   fr: "Copier vers %{dest}"
   ko: "%{dest}(으)로 복사"
   th: "คัดลอกไปที่ %{dest}"
@@ -1461,6 +1581,7 @@ dnd.menu_shortcut:
   pt-BR: Criar atalhos aqui
   ja: ここにショートカットを作成
   ru: "Создать ярлыки здесь"
+  uk: Створити ярлики тут
   fr: "Créer des raccourcis ici"
   ko: "여기에 바로 가기 만들기"
   th: "สร้างทางลัดที่นี่"
@@ -1473,6 +1594,7 @@ dnd.menu_cancel:
   pt-BR: Cancelar
   ja: キャンセル
   ru: "Отмена"
+  uk: Скасувати
   fr: "Annuler"
   ko: "취소"
   th: "ยกเลิก"
@@ -1485,6 +1607,7 @@ dnd.shortcut_name:
   pt-BR: "%{name} - Atalho"
   ja: "%{name} - ショートカット"
   ru: "%{name} — ярлык"
+  uk: "%{name} — ярлик"
   fr: "%{name} - Raccourci"
   ko: "%{name} - 바로 가기"
   th: "%{name} - ทางลัด"
@@ -1497,6 +1620,7 @@ dnd.link_name:
   pt-BR: "Link para %{name}"
   ja: "%{name} へのリンク"
   ru: "Ссылка на %{name}"
+  uk: Посилання на %{name}
   fr: "Lien vers %{name}"
   ko: "%{name}에 대한 링크"
   th: "ลิงก์ไปยัง %{name}"
@@ -1509,6 +1633,7 @@ dnd.shortcut_failed:
   pt-BR: "Não foi possível criar o atalho: %{error}"
   ja: "ショートカットを作成できませんでした: %{error}"
   ru: "Не удалось создать ярлык: %{error}"
+  uk: "Не вдалося створити ярлик: %{error}"
   fr: "Impossible de créer le raccourci : %{error}"
   ko: "바로 가기를 만들 수 없습니다: %{error}"
   th: "สร้างทางลัดไม่สำเร็จ: %{error}"
@@ -1521,6 +1646,7 @@ dnd.keys:
   pt-BR: Ctrl copiar · Shift mover · Alt escolher
   ja: Ctrl でコピー · Shift で移動 · Alt で選択
   ru: "Ctrl — копировать · Shift — переместить · Alt — выбрать"
+  uk: Ctrl — копіювати · Shift — перемістити · Alt — вибрати
   fr: "Ctrl copier · Shift déplacer · Alt choisir"
   ko: "Ctrl: 복사 · Shift: 이동 · Alt: 선택"
   th: "Ctrl คัดลอก · Shift ย้าย · Alt เลือก"
@@ -1533,6 +1659,7 @@ dnd.keys_delete:
   pt-BR: Shift excluir permanentemente · Alt escolher
   ja: Shift で完全に削除 · Alt で選択
   ru: "Shift — удалить окончательно · Alt — выбрать"
+  uk: Shift — видалити остаточно · Alt — вибрати
   fr: "Shift supprimer définitivement · Alt choisir"
   ko: "Shift: 영구 삭제 · Alt: 선택"
   th: "Shift ลบถาวร · Alt เลือก"
@@ -1545,6 +1672,7 @@ dnd.will_ask:
   pt-BR: Solte para escolher uma ação
   ja: 離すと操作を選択できます
   ru: "Отпустите, чтобы выбрать действие"
+  uk: Відпустіть, щоб вибрати дію
   fr: "Relâchez pour choisir une action"
   ko: "놓으면 작업을 선택할 수 있습니다"
   th: "ปล่อยเพื่อเลือกการดำเนินการ"
@@ -1557,6 +1685,7 @@ dnd.no_target:
   pt-BR: Arraste para uma pasta
   ja: フォルダーの上にドラッグしてください
   ru: "Перетащите на папку"
+  uk: Перетягніть на папку
   fr: "Faites glisser sur un dossier"
   ko: "폴더 위로 끌어 놓으세요"
   th: "ลากไปวางบนโฟลเดอร์"
@@ -1569,6 +1698,7 @@ dnd.open_with:
   pt-BR: Abrir com %{dest}
   ja: "%{dest} で開く"
   ru: "Открыть в %{dest}"
+  uk: Відкрити за допомогою %{dest}
   fr: "Ouvrir avec %{dest}"
   ko: "%{dest}(으)로 열기"
   th: "เปิดด้วย %{dest}"
@@ -1582,6 +1712,7 @@ ctx.preview:
   pt-BR: Painel de visualização (Espaço para visualização rápida)
   ja: プレビュー ウィンドウ (スペース キーでクイック表示)
   ru: "Область просмотра (пробел — быстрый просмотр)"
+  uk: Область перегляду (пробіл для швидкого перегляду)
   fr: "Volet d'aperçu (Espace pour l'aperçu rapide)"
   ko: "미리 보기 창 (Space: 빠른 미리 보기)"
   th: "บานหน้าต่างแสดงตัวอย่าง (Space เพื่อดูด่วน)"
@@ -1595,6 +1726,7 @@ ctx.view_photos:
   pt-BR: "Fotos (Ctrl+Shift+9)"
   ja: "写真 (Ctrl+Shift+9)"
   ru: "Фото (Ctrl+Shift+9)"
+  uk: Фото (Ctrl+Shift+9)
   fr: "Photos (Ctrl+Shift+9)"
   ko: "사진 (Ctrl+Shift+9)"
   th: "รูปภาพ (Ctrl+Shift+9)"
@@ -1608,6 +1740,7 @@ ctx.view_list:
   pt-BR: "Lista (Ctrl+Shift+5)"
   ja: "一覧 (Ctrl+Shift+5)"
   ru: "Список (Ctrl+Shift+5)"
+  uk: Список (Ctrl+Shift+5)
   fr: "Liste (Ctrl+Shift+5)"
   ko: "목록 (Ctrl+Shift+5)"
   th: "รายการ (Ctrl+Shift+5)"
@@ -1621,6 +1754,7 @@ ctx.view_columns:
   pt-BR: Colunas
   ja: 列
   ru: "Столбцы"
+  uk: Стовпці
   fr: "Colonnes"
   ko: "열"
   th: "คอลัมน์"
@@ -1633,6 +1767,7 @@ menu.redo_op:
   pt-BR: Refazer %{op}
   ja: "%{op}をやり直す"
   ru: "Вернуть: %{op}"
+  uk: Повторити %{op}
   fr: "Rétablir %{op}"
   ko: "%{op} 다시 실행"
   th: "ทำซ้ำ%{op}"
@@ -1646,6 +1781,7 @@ menu.add_to_shelf:
   pt-BR: Adicionar à prateleira
   ja: シェルフに追加
   ru: "Добавить на полку"
+  uk: Додати на полицю
   fr: "Ajouter à l'étagère"
   ko: "임시 보관함에 추가"
   th: "เพิ่มลงในชั้นวาง"
@@ -1662,6 +1798,7 @@ access.open:
   pt-BR: "B"
   ja: "O"
   ru: "О"
+  uk: В
   fr: "O"
   ko: "O"
   th: "O"
@@ -1674,6 +1811,7 @@ access.open_tab:
   pt-BR: "G"
   ja: "B"
   ru: "В"
+  uk: К
   fr: "G"
   ko: "B"
   th: "B"
@@ -1686,6 +1824,7 @@ access.new:
   pt-BR: "V"
   ja: "W"
   ru: "А"
+  uk: Т
   fr: "N"
   ko: "W"
   th: "W"
@@ -1698,6 +1837,7 @@ access.new_folder:
   pt-BR: "T"
   ja: "N"
   ru: "Н"
+  uk: Н
   fr: "N"
   ko: "N"
   th: "N"
@@ -1710,6 +1850,7 @@ access.new_sub_folder:
   pt-BR: "P"
   ja: "F"
   ru: "П"
+  uk: П
   fr: "D"
   ko: "F"
   th: "F"
@@ -1722,6 +1863,7 @@ access.new_shortcut:
   pt-BR: "A"
   ja: "S"
   ru: "Я"
+  uk: Я
   fr: "R"
   ko: "S"
   th: "S"
@@ -1734,6 +1876,7 @@ access.new_text:
   pt-BR: "N"
   ja: "T"
   ru: "Т"
+  uk: Т
   fr: "N"
   ko: "T"
   th: "T"
@@ -1746,6 +1889,7 @@ access.new_file_in:
   pt-BR: "N"
   ja: "N"
   ru: "Ф"
+  uk: Ф
   fr: "F"
   ko: "N"
   th: "N"
@@ -1758,6 +1902,7 @@ access.new_folder_in:
   pt-BR: "P"
   ja: "F"
   ru: "П"
+  uk: Н
   fr: "D"
   ko: "F"
   th: "F"
@@ -1770,6 +1915,7 @@ access.search_folder:
   pt-BR: "Q"
   ja: "S"
   ru: "И"
+  uk: Ш
   fr: "H"
   ko: "S"
   th: "S"
@@ -1782,6 +1928,7 @@ access.fav_add:
   pt-BR: "F"
   ja: "Q"
   ru: "Н"
+  uk: Д
   fr: "F"
   ko: "Q"
   th: "Q"
@@ -1794,6 +1941,7 @@ access.fav_remove:
   pt-BR: "F"
   ja: "Q"
   ru: "Н"
+  uk: И
   fr: "F"
   ko: "Q"
   th: "Q"
@@ -1809,6 +1957,7 @@ access.fav_file_add:
   pt-BR: "V"
   ja: "Q"
   ru: "Н"
+  uk: О
   fr: "U"
   ko: "Q"
   th: "Q"
@@ -1821,6 +1970,7 @@ access.fav_file_remove:
   pt-BR: "V"
   ja: "Q"
   ru: "Н"
+  uk: Ч
   fr: "-"
   ko: "Q"
   th: "Q"
@@ -1833,6 +1983,7 @@ access.terminal:
   pt-BR: "A"
   ja: "T"
   ru: "Т"
+  uk: М
   fr: "T"
   ko: "T"
   th: "T"
@@ -1845,6 +1996,7 @@ access.extract_to:
   pt-BR: "T"
   ja: "T"
   ru: "В"
+  uk: К
   fr: "T"
   ko: "T"
   th: "T"
@@ -1857,6 +2009,7 @@ access.extract_each:
   pt-BR: "T"
   ja: "T"
   ru: "К"
+  uk: О
   fr: "T"
   ko: "T"
   th: "T"
@@ -1869,6 +2022,7 @@ access.extract_here:
   pt-BR: "Q"
   ja: "E"
   ru: "И"
+  uk: Т
   fr: "E"
   ko: "E"
   th: "E"
@@ -1881,6 +2035,7 @@ access.set_bg:
   pt-BR: "F"
   ja: "S"
   ru: "Ф"
+  uk: Т
   fr: "F"
   ko: "S"
   th: "S"
@@ -1893,6 +2048,7 @@ access.import:
   pt-BR: "T"
   ja: "S"
   ru: "И"
+  uk: М
   fr: "T"
   ko: "S"
   th: "S"
@@ -1905,6 +2061,7 @@ access.compress:
   pt-BR: "E"
   ja: "P"
   ru: "Ж"
+  uk: С
   fr: "M"
   ko: "P"
   th: "P"
@@ -1917,6 +2074,7 @@ access.move_new:
   pt-BR: "N"
   ja: "F"
   ru: "П"
+  uk: У
   fr: "D"
   ko: "F"
   th: "F"
@@ -1929,6 +2087,7 @@ access.new_window:
   pt-BR: "J"
   ja: "E"
   ru: "Е"
+  uk: Н
   fr: "E"
   ko: "E"
   th: "E"
@@ -1941,6 +2100,7 @@ access.open_split:
   pt-BR: "D"
   ja: "S"
   ru: "Р"
+  uk: В
   fr: "D"
   ko: "S"
   th: "S"
@@ -1953,6 +2113,7 @@ access.hide_place:
   pt-BR: "U"
   ja: "H"
   ru: "Б"
+  uk: Х
   fr: "A"
   ko: "H"
   th: "H"
@@ -1965,6 +2126,7 @@ access.link:
   pt-BR: "K"
   ja: "G"
   ru: "К"
+  uk: Ц
   fr: "B"
   ko: "G"
   th: "G"
@@ -1977,6 +2139,7 @@ access.file_location:
   pt-BR: "Q"
   ja: "E"
   ru: "Ф"
+  uk: Т
   fr: "H"
   ko: "E"
   th: "E"
@@ -1989,6 +2152,7 @@ access.choose_app:
   pt-BR: "A"
   ja: "H"
   ru: "М"
+  uk: Д
   fr: "V"
   ko: "H"
   th: "H"
@@ -2002,6 +2166,7 @@ access.choose_other:
   pt-BR: "E"
   ja: "C"
   ru: "В"
+  uk: І
   fr: "C"
   ko: "C"
   th: "C"
@@ -2014,6 +2179,7 @@ access.shelf:
   pt-BR: "D"
   ja: "L"
   ru: "Л"
+  uk: Ю
   fr: "L"
   ko: "L"
   th: "L"
@@ -2026,6 +2192,7 @@ access.copy_path:
   pt-BR: "C"
   ja: "A"
   ru: "У"
+  uk: Я
   fr: "P"
   ko: "A"
   th: "A"
@@ -2038,6 +2205,7 @@ access.copy_rel:
   pt-BR: "H"
   ja: "V"
   ru: "Й"
+  uk: П
   fr: "A"
   ko: "V"
   th: "V"
@@ -2050,6 +2218,7 @@ access.reveal:
   pt-BR: "W"
   ja: "X"
   ru: "З"
+  uk: А
   fr: "X"
   ko: "X"
   th: "X"
@@ -2065,6 +2234,7 @@ access.reveal_linux:
   pt-BR: "O"
   ja: "X"
   ru: "З"
+  uk: А
   fr: "X"
   ko: "X"
   th: "X"
@@ -2077,6 +2247,7 @@ access.props:
   pt-BR: "P"
   ja: "R"
   ru: "С"
+  uk: Л
   fr: "R"
   ko: "R"
   th: "R"
@@ -2089,6 +2260,7 @@ access.more:
   pt-BR: "M"
   ja: "I"
   ru: "Д"
+  uk: Б
   fr: "I"
   ko: "I"
   th: "I"
@@ -2101,6 +2273,7 @@ access.keep:
   pt-BR: "S"
   ja: "K"
   ru: "Г"
+  uk: Ж
   fr: "J"
   ko: "K"
   th: "K"
@@ -2113,6 +2286,7 @@ access.free:
   pt-BR: "L"
   ja: "U"
   ru: "Б"
+  uk: З
   fr: "S"
   ko: "U"
   th: "U"
@@ -2125,6 +2299,7 @@ access.cut:
   pt-BR: "O"
   ja: "T"
   ru: "Р"
+  uk: Р
   fr: "U"
   ko: "T"
   th: "T"
@@ -2137,6 +2312,7 @@ access.copy:
   pt-BR: "I"
   ja: "C"
   ru: "К"
+  uk: К
   fr: "C"
   ko: "C"
   th: "C"
@@ -2151,6 +2327,7 @@ access.copy_item:
   pt-BR: "I"
   ja: "C"
   ru: "К"
+  uk: О
   fr: "C"
   ko: "C"
   th: "C"
@@ -2163,6 +2340,7 @@ access.select_all:
   pt-BR: "T"
   ja: "A"
   ru: "В"
+  uk: В
   fr: "T"
   ko: "A"
   th: "A"
@@ -2175,6 +2353,7 @@ access.rename:
   pt-BR: "R"
   ja: "M"
   ru: "М"
+  uk: Е
   fr: "M"
   ko: "M"
   th: "M"
@@ -2187,6 +2366,7 @@ access.delete:
   pt-BR: "X"
   ja: "D"
   ru: "Д"
+  uk: И
   fr: "S"
   ko: "D"
   th: "D"
@@ -2199,6 +2379,7 @@ access.paste:
   pt-BR: "L"
   ja: "P"
   ru: "В"
+  uk: С
   fr: "L"
   ko: "P"
   th: "P"
@@ -2211,6 +2392,7 @@ access.undo:
   pt-BR: "D"
   ja: "U"
   ru: "М"
+  uk: К
   fr: "U"
   ko: "U"
   th: "U"
@@ -2223,6 +2405,7 @@ access.undo_op:
   pt-BR: "D"
   ja: "U"
   ru: "М"
+  uk: К
   fr: "U"
   ko: "U"
   th: "U"
@@ -2235,6 +2418,7 @@ access.redo_op:
   pt-BR: "R"
   ja: "D"
   ru: "Е"
+  uk: П
   fr: "B"
   ko: "D"
   th: "D"
@@ -2247,6 +2431,7 @@ access.refresh:
   pt-BR: "T"
   ja: "E"
   ru: "Б"
+  uk: О
   fr: "S"
   ko: "E"
   th: "E"
@@ -2259,6 +2444,7 @@ access.open_explorer:
   pt-BR: "N"
   ja: "X"
   ru: "П"
+  uk: Н
   fr: "X"
   ko: "X"
   th: "X"
@@ -2272,6 +2458,7 @@ access.open_explorer_linux:
   pt-BR: "N"
   ja: "X"
   ru: "Ы"
+  uk: Н
   fr: "H"
   ko: "X"
   th: "X"
@@ -2284,6 +2471,7 @@ access.view:
   pt-BR: "E"
   ja: "V"
   ru: "И"
+  uk: В
   fr: "A"
   ko: "V"
   th: "V"
@@ -2296,6 +2484,7 @@ access.view_details:
   pt-BR: "D"
   ja: "D"
   ru: "Т"
+  uk: П
   fr: "D"
   ko: "D"
   th: "D"
@@ -2308,6 +2497,7 @@ access.view_icons:
   pt-BR: "C"
   ja: "I"
   ru: "З"
+  uk: З
   fr: "I"
   ko: "I"
   th: "I"
@@ -2320,6 +2510,7 @@ access.view_list:
   pt-BR: "L"
   ja: "L"
   ru: "П"
+  uk: О
   fr: "L"
   ko: "L"
   th: "L"
@@ -2332,6 +2523,7 @@ access.view_columns:
   pt-BR: "O"
   ja: "C"
   ru: "С"
+  uk: С
   fr: "C"
   ko: "C"
   th: "C"
@@ -2344,6 +2536,7 @@ access.view_photos:
   pt-BR: "F"
   ja: "P"
   ru: "Ф"
+  uk: Ф
   fr: "P"
   ko: "P"
   th: "P"
@@ -2356,6 +2549,7 @@ access.sort_by:
   pt-BR: "O"
   ja: "O"
   ru: "О"
+  uk: Р
   fr: "E"
   ko: "O"
   th: "O"
@@ -2368,6 +2562,7 @@ access.asc:
   pt-BR: "C"
   ja: "A"
   ru: "В"
+  uk: З
   fr: "A"
   ko: "A"
   th: "A"
@@ -2380,6 +2575,7 @@ access.desc:
   pt-BR: "S"
   ja: "D"
   ru: "У"
+  uk: С
   fr: "D"
   ko: "D"
   th: "D"
@@ -2392,6 +2588,7 @@ access.copy_address:
   pt-BR: "E"
   ja: "A"
   ru: "А"
+  uk: А
   fr: "A"
   ko: "A"
   th: "A"
@@ -2404,6 +2601,7 @@ access.copy_as_path:
   pt-BR: "C"
   ja: "C"
   ru: "К"
+  uk: Я
   fr: "C"
   ko: "C"
   th: "C"
@@ -2416,6 +2614,7 @@ access.edit_address:
   pt-BR: "D"
   ja: "E"
   ru: "И"
+  uk: Р
   fr: "M"
   ko: "E"
   th: "E"
@@ -2428,6 +2627,7 @@ access.clear_history:
   pt-BR: "L"
   ja: "H"
   ru: "О"
+  uk: О
   fr: "H"
   ko: "H"
   th: "H"
@@ -2440,6 +2640,7 @@ access.fit_col:
   pt-BR: "C"
   ja: "S"
   ru: "Ш"
+  uk: Д
   fr: "C"
   ko: "S"
   th: "S"
@@ -2452,6 +2653,7 @@ access.fit_cols:
   pt-BR: "A"
   ja: "F"
   ru: "П"
+  uk: В
   fr: "A"
   ko: "F"
   th: "F"
@@ -2464,6 +2666,7 @@ access.reset_cols:
   pt-BR: "R"
   ja: "R"
   ru: "С"
+  uk: С
   fr: "R"
   ko: "R"
   th: "R"
@@ -2476,6 +2679,7 @@ access.drop_move:
   pt-BR: "M"
   ja: "M"
   ru: "П"
+  uk: П
   fr: "D"
   ko: "M"
   th: "M"
@@ -2488,6 +2692,7 @@ access.drop_copy:
   pt-BR: "P"
   ja: "C"
   ru: "К"
+  uk: К
   fr: "C"
   ko: "C"
   th: "C"
@@ -2500,6 +2705,7 @@ access.drop_shortcut:
   pt-BR: "A"
   ja: "S"
   ru: "С"
+  uk: С
   fr: "R"
   ko: "S"
   th: "S"
@@ -2512,6 +2718,7 @@ access.drop_recycle:
   pt-BR: "L"
   ja: "R"
   ru: "М"
+  uk: Ш
   fr: "B"
   ko: "R"
   th: "R"
@@ -2524,6 +2731,7 @@ access.drop_delete:
   pt-BR: "E"
   ja: "D"
   ru: "У"
+  uk: И
   fr: "S"
   ko: "D"
   th: "D"
@@ -2536,6 +2744,7 @@ access.drop_cancel:
   pt-BR: "C"
   ja: "A"
   ru: "О"
+  uk: А
   fr: "A"
   ko: "A"
   th: "A"
@@ -2548,6 +2757,7 @@ access.sync:
   pt-BR: "Z"
   ja: "N"
   ru: "Х"
+  uk: Х
   fr: "Y"
   ko: "N"
   th: "N"
@@ -2560,6 +2770,7 @@ access.compare:
   pt-BR: "-"
   ja: "M"
   ru: "Р"
+  uk: І
   fr: "C"
   ko: "M"
   th: "M"
@@ -2572,6 +2783,7 @@ access.move_list:
   pt-BR: "M"
   ja: "L"
   ru: "М"
+  uk: П
   fr: "L"
   ko: "L"
   th: "L"
@@ -2584,6 +2796,7 @@ access.move_tiles:
   pt-BR: "O"
   ja: "V"
   ru: "Л"
+  uk: Т
   fr: "V"
   ko: "V"
   th: "V"
@@ -2596,6 +2809,7 @@ access.disconnect:
   pt-BR: "D"
   ja: "D"
   ru: "О"
+  uk: В
   fr: "D"
   ko: "D"
   th: "D"
@@ -2608,6 +2822,7 @@ access.eject:
   pt-BR: "E"
   ja: "E"
   ru: "И"
+  uk: Б
   fr: "E"
   ko: "E"
   th: "E"
@@ -2620,6 +2835,7 @@ access.format:
   pt-BR: "T"
   ja: "O"
   ru: "Ф"
+  uk: Ф
   fr: "O"
   ko: "O"
   th: "O"
@@ -2632,6 +2848,7 @@ access.cleanup:
   pt-BR: "L"
   ja: "C"
   ru: "Ч"
+  uk: Ч
   fr: "N"
   ko: "C"
   th: "C"
@@ -2644,6 +2861,7 @@ access.search_net:
   pt-BR: "I"
   ja: "P"
   ru: "К"
+  uk: У
   fr: "C"
   ko: "P"
   th: "P"
@@ -2656,6 +2874,7 @@ access.forget:
   pt-BR: "V"
   ja: "H"
   ru: "Д"
+  uk: С
   fr: "S"
   ko: "H"
   th: "H"
@@ -2668,6 +2887,7 @@ access.secure:
   pt-BR: "S"
   ja: "S"
   ru: "Б"
+  uk: З
   fr: "U"
   ko: "S"
   th: "S"
@@ -2680,6 +2900,7 @@ access.pin_tab:
   pt-BR: "G"
   ja: "P"
   ru: "З"
+  uk: З
   fr: "P"
   ko: "P"
   th: "P"
@@ -2692,6 +2913,7 @@ access.dup_tab:
   pt-BR: "D"
   ja: "D"
   ru: "Д"
+  uk: Б
   fr: "D"
   ko: "D"
   th: "D"
@@ -2704,6 +2926,7 @@ access.close_tab:
   pt-BR: "E"
   ja: "C"
   ru: "В"
+  uk: К
   fr: "T"
   ko: "C"
   th: "C"
@@ -2716,6 +2939,7 @@ access.close_others:
   pt-BR: "O"
   ja: "O"
   ru: "Г"
+  uk: І
   fr: "A"
   ko: "O"
   th: "O"
@@ -2728,6 +2952,7 @@ access.close_all:
   pt-BR: "T"
   ja: "T"
   ru: "С"
+  uk: В
   fr: "S"
   ko: "T"
   th: "T"
@@ -2740,6 +2965,7 @@ access.close_right:
   pt-BR: "A"
   ja: "L"
   ru: "П"
+  uk: Р
   fr: "I"
   ko: "L"
   th: "L"
@@ -2752,6 +2978,7 @@ access.close_dups:
   pt-BR: "U"
   ja: "U"
   ru: "Я"
+  uk: Л
   fr: "U"
   ko: "U"
   th: "U"
@@ -2764,6 +2991,7 @@ access.rename_tab:
   pt-BR: "M"
   ja: "M"
   ru: "М"
+  uk: Е
   fr: "M"
   ko: "M"
   th: "M"
@@ -2776,6 +3004,7 @@ access.reopen_tab:
   pt-BR: "R"
   ja: "R"
   ru: "О"
+  uk: У
   fr: "R"
   ko: "R"
   th: "R"
@@ -2788,6 +3017,7 @@ access.unsplit:
   pt-BR: "V"
   ja: "B"
   ru: "Е"
+  uk: П
   fr: "V"
   ko: "B"
   th: "B"
@@ -2800,6 +3030,7 @@ access.close_side:
   pt-BR: "L"
   ja: "S"
   ru: "А"
+  uk: А
   fr: "C"
   ko: "S"
   th: "S"
@@ -2812,6 +3043,7 @@ access.save_ws:
   pt-BR: "S"
   ja: "W"
   ru: "Р"
+  uk: Г
   fr: "E"
   ko: "W"
   th: "W"
@@ -2824,6 +3056,7 @@ access.win_min:
   pt-BR: "M"
   ja: "M"
   ru: "С"
+  uk: З
   fr: "D"
   ko: "M"
   th: "M"
@@ -2836,6 +3069,7 @@ access.win_max:
   pt-BR: "A"
   ja: "A"
   ru: "Р"
+  uk: Р
   fr: "A"
   ko: "A"
   th: "A"
@@ -2848,6 +3082,7 @@ access.win_restore:
   pt-BR: "E"
   ja: "E"
   ru: "В"
+  uk: В
   fr: "S"
   ko: "E"
   th: "E"
@@ -2860,6 +3095,7 @@ access.win_close:
   pt-BR: "F"
   ja: "C"
   ru: "К"
+  uk: К
   fr: "F"
   ko: "C"
   th: "C"
@@ -2872,6 +3108,7 @@ access.settings:
   pt-BR: "C"
   ja: "S"
   ru: "П"
+  uk: П
   fr: "P"
   ko: "S"
   th: "S"
@@ -2885,6 +3122,7 @@ access.restore:
   pt-BR: "E"
   ja: "E"
   ru: "В"
+  uk: В
   fr: "R"
   ko: "E"
   th: "E"
@@ -2897,6 +3135,7 @@ access.open_from:
   pt-BR: "A"
   ja: "O"
   ru: "О"
+  uk: Р
   fr: "O"
   ko: "O"
   th: "O"
@@ -2909,6 +3148,7 @@ access.purge:
   pt-BR: "X"
   ja: "D"
   ru: "У"
+  uk: О
   fr: "D"
   ko: "D"
   th: "D"
@@ -2923,6 +3163,7 @@ access.recycle_cut:
   pt-BR: "O"
   ja: "T"
   ru: "Р"
+  uk: И
   fr: "U"
   ko: "T"
   th: "T"
@@ -2936,6 +3177,7 @@ access.restore_all:
   pt-BR: "R"
   ja: "R"
   ru: "Т"
+  uk: В
   fr: "T"
   ko: "R"
   th: "R"
@@ -2948,6 +3190,7 @@ access.empty_bin:
   pt-BR: "E"
   ja: "E"
   ru: "К"
+  uk: О
   fr: "V"
   ko: "E"
   th: "E"

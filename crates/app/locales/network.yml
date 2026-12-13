@@ -13,6 +13,7 @@ net.login_title:
   pt-BR: Entrar na pasta compartilhada
   ja: 共有フォルダーにサインイン
   ru: "Вход в общую папку"
+  uk: Увійдіть до спільної папки
   fr: "Se connecter au dossier partagé"
   ko: "공유 폴더에 로그인"
   th: "ลงชื่อเข้าใช้โฟลเดอร์ที่แชร์"
@@ -25,6 +26,7 @@ net.login_intro:
   pt-BR: Digite o nome de usuário e a senha de %{name}
   ja: "%{name} のユーザー名とパスワードを入力してください"
   ru: "Введите имя пользователя и пароль для %{name}"
+  uk: Введіть ім’я користувача та пароль для %{name}
   fr: "Saisissez le nom d'utilisateur et le mot de passe pour %{name}"
   ko: "%{name}의 사용자 이름과 암호를 입력하세요"
   th: "ป้อนชื่อผู้ใช้และรหัสผ่านสำหรับ %{name}"
@@ -37,6 +39,7 @@ net.login_ok:
   pt-BR: Entrar
   ja: サインイン
   ru: "Войти"
+  uk: Увійти
   fr: "Se connecter"
   ko: "로그인"
   th: "ลงชื่อเข้าใช้"
@@ -49,6 +52,7 @@ net.map_title:
   pt-BR: Mapear unidade de rede
   ja: ネットワーク ドライブの割り当て
   ru: "Подключение сетевого диска"
+  uk: Підключити мережевий диск
   fr: "Connecter un lecteur réseau"
   ko: "네트워크 드라이브 연결"
   th: "แมปไดรฟ์เครือข่าย"
@@ -61,6 +65,7 @@ net.map_intro:
   pt-BR: Dê a uma pasta compartilhada sua própria letra de unidade
   ja: 共有フォルダーに専用のドライブ文字を割り当てます
   ru: "Назначьте общей папке отдельную букву диска"
+  uk: Призначте спільній папці окрему літеру диска
   fr: "Donnez à un dossier partagé sa propre lettre de lecteur"
   ko: "공유 폴더에 전용 드라이브 문자를 지정합니다"
   th: "กำหนดตัวอักษรไดรฟ์ให้โฟลเดอร์ที่แชร์"
@@ -73,6 +78,7 @@ net.map_ok:
   pt-BR: Conectar
   ja: 接続
   ru: "Подключить"
+  uk: Підключити
   fr: "Connecter"
   ko: "연결"
   th: "เชื่อมต่อ"
@@ -85,6 +91,7 @@ net.folder:
   pt-BR: Pasta
   ja: フォルダー
   ru: "Папка"
+  uk: Папка
   fr: "Dossier"
   ko: "폴더"
   th: "โฟลเดอร์"
@@ -97,6 +104,7 @@ net.protocol:
   pt-BR: Tipo de conexão
   ja: 接続の種類
   ru: "Тип подключения"
+  uk: Тип підключення
   fr: "Type de connexion"
   ko: "연결 형식"
   th: "ชนิดการเชื่อมต่อ"
@@ -109,6 +117,7 @@ net.letter:
   pt-BR: Letra da unidade
   ja: ドライブ文字
   ru: "Буква диска"
+  uk: Літера диска
   fr: "Lettre de lecteur"
   ko: "드라이브 문자"
   th: "ตัวอักษรไดรฟ์"
@@ -121,6 +130,7 @@ net.user:
   pt-BR: Nome de usuário
   ja: ユーザー名
   ru: "Имя пользователя"
+  uk: Ім’я користувача
   fr: "Nom d'utilisateur"
   ko: "사용자 이름"
   th: "ชื่อผู้ใช้"
@@ -133,6 +143,7 @@ net.user_optional:
   pt-BR: Nome de usuário (deixe vazio para usar sua conta do Windows)
   ja: ユーザー名（空欄の場合は Windows アカウントを使用）
   ru: "Имя пользователя (оставьте пустым, чтобы использовать учетную запись Windows)"
+  uk: Ім’я користувача (залиште порожнім, щоб використати обліковий запис Windows)
   fr: "Nom d'utilisateur (laissez vide pour utiliser votre compte Windows)"
   ko: "사용자 이름(비워 두면 Windows 계정 사용)"
   th: "ชื่อผู้ใช้ (เว้นว่างเพื่อใช้บัญชี Windows ของคุณ)"
@@ -145,6 +156,7 @@ net.user_hint:
   pt-BR: "nome ou DOMÍNIO\\nome"
   ja: "名前、または DOMAIN\\名前"
   ru: "имя или ДОМЕН\\имя"
+  uk: "ім’я або DOMAIN\\name"
   fr: "nom, ou DOMAINE\\nom"
   ko: "이름 또는 DOMAIN\\이름"
   th: 'ชื่อ หรือ DOMAIN\ชื่อ'
@@ -157,6 +169,7 @@ net.password:
   pt-BR: Senha
   ja: パスワード
   ru: "Пароль"
+  uk: Пароль
   fr: "Mot de passe"
   ko: "암호"
   th: "รหัสผ่าน"
@@ -169,6 +182,7 @@ net.remember:
   pt-BR: Lembrar minhas credenciais (guardadas pelo Windows)
   ja: 資格情報を記憶する (Windows が保持)
   ru: "Запомнить мои учетные данные (хранятся в Windows)"
+  uk: Запам’ятати облікові дані (зберігає Windows)
   fr: "Mémoriser mes informations d'identification (conservées par Windows)"
   ko: "내 자격 증명 기억(Windows에서 보관)"
   th: "จดจำข้อมูลประจำตัวของฉัน (เก็บโดย Windows)"
@@ -181,6 +195,7 @@ net.need_folder:
   pt-BR: "Informe uma pasta compartilhada, como \\\\servidor\\pasta"
   ja: "\\\\server\\share のような共有フォルダーを入力してください"
   ru: "Введите общую папку, например \\\\server\\share"
+  uk: "Введіть спільну папку, наприклад \\\\server\\share"
   fr: "Saisissez un dossier partagé, comme \\\\serveur\\partage"
   ko: "\\\\server\\share와 같은 공유 폴더를 입력하세요"
   th: 'ป้อนโฟลเดอร์ที่แชร์ เช่น \\server\share'
@@ -193,6 +208,7 @@ net.need_user:
   pt-BR: Informe um nome de usuário
   ja: ユーザー名を入力してください
   ru: "Введите имя пользователя"
+  uk: Введіть ім’я користувача
   fr: "Saisissez un nom d'utilisateur"
   ko: "사용자 이름을 입력하세요"
   th: "ป้อนชื่อผู้ใช้"
@@ -205,6 +221,7 @@ net.failed:
   pt-BR: Não foi possível conectar
   ja: 接続できませんでした
   ru: "Не удалось подключиться"
+  uk: Не вдалося підключитися
   fr: "Connexion impossible"
   ko: "연결할 수 없습니다"
   th: "เชื่อมต่อไม่สำเร็จ"
@@ -217,6 +234,7 @@ net.connecting:
   pt-BR: Conectando…
   ja: 接続中…
   ru: "Подключение…"
+  uk: Підключення…
   fr: "Connexion…"
   ko: "연결하는 중…"
   th: "กำลังเชื่อมต่อ…"
@@ -229,6 +247,7 @@ net.use_system:
   pt-BR: Usar a caixa de diálogo do Windows…
   ja: Windows のダイアログを使う…
   ru: "Использовать диалог Windows…"
+  uk: Скористатися діалоговим вікном Windows…
   fr: "Utiliser la boîte de dialogue Windows…"
   ko: "Windows 대화 상자 사용…"
   th: "ใช้กล่องโต้ตอบของ Windows…"
@@ -241,6 +260,7 @@ net.bad_login:
   pt-BR: O nome de usuário ou a senha está incorreto
   ja: ユーザー名またはパスワードが正しくありません
   ru: "Неверное имя пользователя или пароль"
+  uk: Неправильне ім’я користувача або пароль
   fr: "Le nom d'utilisateur ou le mot de passe est incorrect"
   ko: "사용자 이름 또는 암호가 올바르지 않습니다"
   th: "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
@@ -253,6 +273,7 @@ net.conflict:
   pt-BR: Este servidor já está conectado com outra conta. Desconecte-a primeiro.
   ja: このサーバーは別のアカウントで既に接続されています。先にそちらを切断してください。
   ru: "Этот сервер уже подключен под другой учетной записью. Сначала отключите ее."
+  uk: Цей сервер уже підключено з іншим обліковим записом. Спершу від’єднайте його.
   fr: "Ce serveur est déjà connecté avec un autre compte. Déconnectez-le d'abord."
   ko: "이 서버는 이미 다른 계정으로 연결되어 있습니다. 먼저 그 연결을 끊으세요."
   th: "เซิร์ฟเวอร์นี้เชื่อมต่ออยู่กับบัญชีอื่นแล้ว ให้ยกเลิกการเชื่อมต่อนั้นก่อน"
@@ -265,6 +286,7 @@ net.not_found:
   pt-BR: Não foi possível encontrar essa pasta compartilhada
   ja: その共有フォルダーが見つかりません
   ru: "Эта общая папка не найдена"
+  uk: Не вдалося знайти цю спільну папку
   fr: "Ce dossier partagé est introuvable"
   ko: "해당 공유 폴더를 찾을 수 없습니다"
   th: "ไม่พบโฟลเดอร์ที่แชร์นั้น"
@@ -277,6 +299,7 @@ net.letter_used:
   pt-BR: Essa letra de unidade já está em uso
   ja: そのドライブ文字は既に使われています
   ru: "Эта буква диска уже используется"
+  uk: Ця літера диска вже використовується
   fr: "Cette lettre de lecteur est déjà utilisée"
   ko: "해당 드라이브 문자는 이미 사용 중입니다"
   th: "ตัวอักษรไดรฟ์นั้นถูกใช้งานอยู่แล้ว"
@@ -289,6 +312,7 @@ net.disconnect_failed:
   pt-BR: "Não foi possível desconectar %{name}: %{error}"
   ja: "%{name} を切断できませんでした: %{error}"
   ru: "Не удалось отключить %{name}: %{error}"
+  uk: "Не вдалося від’єднати %{name}: %{error}"
   fr: "Impossible de déconnecter %{name} : %{error}"
   ko: "%{name}의 연결을 끊을 수 없습니다: %{error}"
   th: "ยกเลิกการเชื่อมต่อ %{name} ไม่สำเร็จ: %{error}"
@@ -301,6 +325,7 @@ net.add_title:
   pt-BR: Adicionar local de rede
   ja: ネットワークの場所を追加
   ru: "Добавить сетевое расположение"
+  uk: Додати мережеве розташування
   fr: "Ajouter un emplacement réseau"
   ko: "네트워크 위치 추가"
   th: "เพิ่มตำแหน่งเครือข่าย"
@@ -313,6 +338,7 @@ net.proto_smb:
   pt-BR: Pasta compartilhada
   ja: 共有フォルダー
   ru: "Общая папка"
+  uk: Спільна папка
   fr: "Dossier partagé"
   ko: "공유 폴더"
   th: "โฟลเดอร์ที่แชร์"
@@ -325,6 +351,7 @@ net.proto_sftp:
   pt-BR: SFTP
   ja: SFTP
   ru: "SFTP"
+  uk: SFTP
   fr: "SFTP"
   ko: "SFTP"
   th: "SFTP"
@@ -337,6 +364,7 @@ net.proto_dav:
   pt-BR: WebDAV
   ja: WebDAV
   ru: "WebDAV"
+  uk: WebDAV
   fr: "WebDAV"
   ko: "WebDAV"
   th: "WebDAV"
@@ -349,6 +377,7 @@ net.sftp_intro:
   pt-BR: Navegue em um servidor via SSH
   ja: SSH でサーバーを参照します
   ru: "Просмотр сервера по SSH"
+  uk: Перегляд сервера через SSH
   fr: "Parcourir un serveur via SSH"
   ko: "SSH로 서버를 탐색합니다"
   th: "เรียกดูเซิร์ฟเวอร์ผ่าน SSH"
@@ -361,6 +390,7 @@ net.dav_intro:
   pt-BR: Navegue em um servidor WebDAV via https (Nextcloud, NAS, ...)
   ja: https で WebDAV サーバーを参照します (Nextcloud、NAS など)
   ru: "Просмотр сервера WebDAV по https (Nextcloud, NAS, ...)"
+  uk: Перегляд сервера WebDAV через https (Nextcloud, NAS, ...)
   fr: "Parcourir un serveur WebDAV via https (Nextcloud, NAS, ...)"
   ko: "https로 WebDAV 서버를 탐색합니다(Nextcloud, NAS 등)"
   th: "เรียกดูเซิร์ฟเวอร์ WebDAV ผ่าน https (Nextcloud, NAS, ...)"
@@ -373,6 +403,7 @@ net.remote_login_title:
   pt-BR: Entrar no servidor
   ja: サーバーにサインイン
   ru: "Вход на сервер"
+  uk: Увійдіть до сервера
   fr: "Se connecter au serveur"
   ko: "서버에 로그인"
   th: "ลงชื่อเข้าใช้เซิร์ฟเวอร์"
@@ -385,6 +416,7 @@ net.host:
   pt-BR: Servidor
   ja: サーバー
   ru: "Сервер"
+  uk: Сервер
   fr: "Serveur"
   ko: "서버"
   th: "เซิร์ฟเวอร์"
@@ -397,6 +429,7 @@ net.host_hint:
   pt-BR: nas.local ou uma URL completa
   ja: nas.local、または完全な URL
   ru: "nas.local или полный URL"
+  uk: nas.local або повна URL-адреса
   fr: "nas.local, ou une URL complète"
   ko: "nas.local 또는 전체 URL"
   th: "nas.local หรือ URL แบบเต็ม"
@@ -409,6 +442,7 @@ net.port:
   pt-BR: Porta
   ja: ポート
   ru: "Порт"
+  uk: Порт
   fr: "Port"
   ko: "포트"
   th: "พอร์ต"
@@ -421,6 +455,7 @@ net.remote_path:
   pt-BR: Pasta no servidor (opcional)
   ja: サーバー上のフォルダー（省略可）
   ru: "Папка на сервере (необязательно)"
+  uk: Папка на сервері (необов’язково)
   fr: "Dossier sur le serveur (facultatif)"
   ko: "서버의 폴더(선택 사항)"
   th: "โฟลเดอร์บนเซิร์ฟเวอร์ (ไม่บังคับ)"
@@ -433,6 +468,7 @@ net.user_dav:
   pt-BR: Nome de usuário (opcional)
   ja: ユーザー名（省略可）
   ru: "Имя пользователя (необязательно)"
+  uk: Ім’я користувача (необов’язково)
   fr: "Nom d'utilisateur (facultatif)"
   ko: "사용자 이름(선택 사항)"
   th: "ชื่อผู้ใช้ (ไม่บังคับ)"
@@ -445,6 +481,7 @@ net.sign_in_with:
   pt-BR: Entrar com
   ja: サインイン方法
   ru: "Способ входа"
+  uk: Увійти за допомогою
   fr: "Se connecter avec"
   ko: "로그인 방법"
   th: "ลงชื่อเข้าใช้ด้วย"
@@ -457,6 +494,7 @@ net.key_file:
   pt-BR: Arquivo de chave
   ja: キー ファイル
   ru: "Файл ключа"
+  uk: Файл ключа
   fr: "Fichier de clé"
   ko: "키 파일"
   th: "ไฟล์คีย์"
@@ -469,6 +507,7 @@ net.passphrase:
   pt-BR: Senha da chave (se houver)
   ja: キーのパスフレーズ（設定している場合）
   ru: "Парольная фраза ключа (если есть)"
+  uk: Парольна фраза ключа (якщо вона є)
   fr: "Phrase secrète de la clé (le cas échéant)"
   ko: "키 암호(있는 경우)"
   th: "วลีรหัสผ่านของคีย์ (ถ้ามี)"
@@ -481,6 +520,7 @@ net.password_or_agent:
   pt-BR: Senha (deixe vazio para usar seu agente SSH)
   ja: パスワード（空欄の場合は SSH エージェントを使用）
   ru: "Пароль (оставьте пустым, чтобы использовать агент SSH)"
+  uk: Пароль (залиште порожнім, щоб використати агент SSH)
   fr: "Mot de passe (laissez vide pour utiliser votre agent SSH)"
   ko: "암호(비워 두면 SSH 에이전트 사용)"
   th: "รหัสผ่าน (เว้นว่างเพื่อใช้ SSH agent ของคุณ)"
@@ -493,6 +533,7 @@ net.need_host:
   pt-BR: Informe o nome ou endereço de um servidor
   ja: サーバー名またはアドレスを入力してください
   ru: "Введите имя или адрес сервера"
+  uk: Введіть ім’я або адресу сервера
   fr: "Saisissez un nom ou une adresse de serveur"
   ko: "서버 이름 또는 주소를 입력하세요"
   th: "ป้อนชื่อหรือที่อยู่ของเซิร์ฟเวอร์"
@@ -505,6 +546,7 @@ net.bad_address:
   pt-BR: Verifique o nome do servidor e a porta
   ja: サーバー名とポートを確認してください
   ru: "Проверьте имя сервера и порт"
+  uk: Перевірте ім’я сервера та порт
   fr: "Vérifiez le nom du serveur et le port"
   ko: "서버 이름과 포트를 확인하세요"
   th: "ตรวจสอบชื่อเซิร์ฟเวอร์และพอร์ต"
@@ -517,6 +559,7 @@ net.need_key:
   pt-BR: Informe o caminho do seu arquivo de chave privada
   ja: 秘密キー ファイルのパスを入力してください
   ru: "Введите путь к файлу закрытого ключа"
+  uk: Введіть шлях до файлу закритого ключа
   fr: "Saisissez le chemin de votre fichier de clé privée"
   ko: "개인 키 파일의 경로를 입력하세요"
   th: "ป้อนพาธของไฟล์คีย์ส่วนตัวของคุณ"
@@ -529,6 +572,7 @@ net.key_pick_title:
   pt-BR: Escolher o arquivo de chave privada
   ja: 秘密キー ファイルを選択
   ru: "Выберите файл закрытого ключа"
+  uk: Виберіть файл закритого ключа
   fr: "Choisir le fichier de clé privée"
   ko: "개인 키 파일 선택"
   th: "เลือกไฟล์คีย์ส่วนตัวของคุณ"
@@ -541,6 +585,7 @@ net.key_pick_filter:
   pt-BR: Todos os arquivos
   ja: すべてのファイル
   ru: "Все файлы"
+  uk: Усі файли
   fr: "Tous les fichiers"
   ko: "모든 파일"
   th: "ไฟล์ทั้งหมด"
@@ -553,6 +598,7 @@ net.key_new_title:
   pt-BR: Primeira conexão com este servidor
   ja: このサーバーへの初回接続
   ru: "Первое подключение к этому серверу"
+  uk: Перше підключення до цього сервера
   fr: "Première connexion à ce serveur"
   ko: "이 서버에 처음 연결"
   th: "การเชื่อมต่อครั้งแรกกับเซิร์ฟเวอร์นี้"
@@ -565,6 +611,7 @@ net.key_new_body:
   pt-BR: Confirme que a impressão digital abaixo corresponde à do servidor (pergunte ao administrador se tiver dúvida).
   ja: 下のフィンガープリントがサーバーのものと一致することを確認してください（不明な場合は管理者に確認）。
   ru: "Убедитесь, что отпечаток ниже совпадает с отпечатком сервера (если не уверены, спросите его администратора)."
+  uk: Переконайтеся, що наведений нижче відбиток збігається з відбитком сервера (якщо не впевнені, запитайте адміністратора).
   fr: "Vérifiez que l'empreinte ci-dessous correspond à celle du serveur (demandez à son administrateur en cas de doute)."
   ko: "아래 지문이 서버의 지문과 일치하는지 확인하세요(확실하지 않으면 서버 관리자에게 문의하세요)."
   th: "ตรวจสอบให้แน่ใจว่าลายนิ้วมือด้านล่างตรงกับของเซิร์ฟเวอร์ (สอบถามผู้ดูแลระบบหากไม่แน่ใจ)"
@@ -577,6 +624,7 @@ net.key_trust:
   pt-BR: Confiar e conectar
   ja: 信頼して接続
   ru: "Доверять и подключиться"
+  uk: Довіряти й підключитися
   fr: "Approuver et se connecter"
   ko: "신뢰하고 연결"
   th: "เชื่อถือและเชื่อมต่อ"
@@ -589,6 +637,7 @@ net.key_changed_title:
   pt-BR: "Aviso: a chave do servidor mudou"
   ja: "警告: サーバーのキーが変更されました"
   ru: "Внимание: ключ сервера изменился"
+  uk: "Попередження: ключ сервера змінився"
   fr: "Attention : la clé du serveur a changé"
   ko: "경고: 서버의 키가 변경되었습니다"
   th: "คำเตือน: คีย์ของเซิร์ฟเวอร์มีการเปลี่ยนแปลง"
@@ -601,6 +650,7 @@ net.key_changed_body:
   pt-BR: "%{host} não tem mais a chave que o Arke viu antes. Alguém pode estar interceptando a conexão. Continue somente se souber que o servidor foi reinstalado ou que a chave foi substituída."
   ja: "%{host} は、Arke が以前確認したキーを使っていません。接続が傍受されている可能性があります。サーバーを再インストールした、またはキーを入れ替えたと分かっている場合のみ続行してください。"
   ru: "У %{host} больше нет ключа, который Arke видел раньше. Возможно, кто-то перехватывает подключение. Продолжайте, только если знаете, что сервер переустановили или его ключ заменили."
+  uk: "%{host} більше не має ключа, який Arke бачив раніше. Хтось може перехоплювати з’єднання. Продовжуйте, лише якщо знаєте, що сервер перевстановили або його ключ замінили."
   fr: "%{host} n'a plus la clé qu'Arke avait vue auparavant. Quelqu'un intercepte peut-être la connexion. Ne continuez que si vous savez que le serveur a été réinstallé ou que sa clé a été remplacée."
   ko: "%{host}에서 Arke가 이전에 확인한 키가 더 이상 사용되지 않습니다. 누군가 연결을 가로채고 있을 수 있습니다. 서버를 다시 설치했거나 키를 교체한 것을 알고 있는 경우에만 계속하세요."
   th: "%{host} ไม่มีคีย์ที่ Arke เคยเห็นอีกต่อไป อาจมีผู้แอบดักการเชื่อมต่อ ดำเนินการต่อเมื่อคุณทราบว่ามีการติดตั้งเซิร์ฟเวอร์ใหม่หรือเปลี่ยนคีย์เท่านั้น"
@@ -613,6 +663,7 @@ net.key_replace:
   pt-BR: Substituir a chave e conectar
   ja: キーを置き換えて接続
   ru: "Заменить ключ и подключиться"
+  uk: Замінити ключ і підключитися
   fr: "Remplacer la clé et se connecter"
   ko: "키를 교체하고 연결"
   th: "แทนที่คีย์และเชื่อมต่อ"
@@ -625,6 +676,7 @@ net.insecure_title:
   pt-BR: Esta conexão não é criptografada
   ja: この接続は暗号化されていません
   ru: "Это подключение не зашифровано"
+  uk: Це з’єднання не зашифровано
   fr: "Cette connexion n'est pas chiffrée"
   ko: "이 연결은 암호화되지 않았습니다"
   th: "การเชื่อมต่อนี้ไม่ได้เข้ารหัส"
@@ -637,6 +689,7 @@ net.insecure_body:
   pt-BR: A senha seria enviada como texto simples. Qualquer pessoa na rede poderia lê-la. Permita isso somente para um servidor em uma rede de confiança.
   ja: パスワードが平文で送信されます。ネットワーク上の誰でも読み取れる可能性があります。信頼できるネットワーク上のサーバーにのみ許可してください。
   ru: "Пароль будет отправлен открытым текстом. Любой в сети сможет его прочитать. Разрешайте это только для сервера в доверенной сети."
+  uk: Пароль буде надіслано у відкритому вигляді. Будь-хто в мережі зможе його прочитати. Дозволяйте це лише для сервера в мережі, якій ви довіряєте.
   fr: "Le mot de passe serait envoyé en clair. Toute personne sur le réseau pourrait le lire. N'autorisez cela que pour un serveur situé sur un réseau de confiance."
   ko: "암호가 일반 텍스트로 전송됩니다. 네트워크의 누구나 읽을 수 있습니다. 신뢰할 수 있는 네트워크의 서버에만 허용하세요."
   th: "รหัสผ่านจะถูกส่งเป็นข้อความธรรมดา ทุกคนในเครือข่ายอ่านได้ อนุญาตเฉพาะกับเซิร์ฟเวอร์ในเครือข่ายที่คุณเชื่อถือเท่านั้น"
@@ -649,6 +702,7 @@ redirect.title:
   pt-BR: "Obter de outro servidor?"
   ja: "別のサーバーから取得しますか?"
   ru: "Получить с другого сервера?"
+  uk: Отримати з іншого сервера?
   fr: "L'obtenir depuis un autre serveur ?"
   ko: "다른 서버에서 가져올까요?"
   th: "รับจากเซิร์ฟเวอร์อื่นหรือไม่"
@@ -661,6 +715,7 @@ redirect.body:
   pt-BR: "O servidor encaminha “%{name}” para %{host}. O Arke vai até lá sem seu nome de usuário e senha e não perguntará de novo para este local."
   ja: "サーバーが「%{name}」を %{host} に転送しています。Arke はユーザー名とパスワードを送らずにそこから取得し、この場所では今後確認しません。"
   ru: "Сервер перенаправляет «%{name}» на %{host}. Arke перейдет туда без вашего имени пользователя и пароля и больше не будет спрашивать для этого расположения."
+  uk: Сервер переспрямовує «%{name}» на %{host}. Arke перейде туди без вашого імені користувача й пароля та більше не запитуватиме для цього розташування.
   fr: "Le serveur renvoie « %{name} » vers %{host}. Arke s'y rend sans votre nom d'utilisateur ni votre mot de passe et ne redemandera pas pour cet emplacement."
   ko: "서버가 “%{name}”을(를) %{host}(으)로 보냅니다. Arke는 사용자 이름과 암호 없이 그곳으로 이동하며, 이 위치에서는 다시 묻지 않습니다."
   th: "เซิร์ฟเวอร์ส่งต่อ “%{name}” ไปยัง %{host} Arke จะไปที่นั่นโดยไม่ส่งชื่อผู้ใช้และรหัสผ่านของคุณ และจะไม่ถามอีกสำหรับตำแหน่งนี้"
@@ -673,6 +728,7 @@ redirect.sign_in_body:
   pt-BR: "Este local encaminha o Arke para %{host}. O Arke vai até lá sem seu nome de usuário e senha e não perguntará de novo para este local."
   ja: "この場所は Arke を %{host} に転送しています。Arke はユーザー名とパスワードを送らずにそこへ移動し、この場所では今後確認しません。"
   ru: "Это расположение перенаправляет Arke на %{host}. Arke перейдет туда без вашего имени пользователя и пароля и больше не будет спрашивать для этого расположения."
+  uk: Це розташування переспрямовує Arke на %{host}. Arke перейде туди без вашого імені користувача й пароля та більше не запитуватиме для цього розташування.
   fr: "Cet emplacement renvoie Arke vers %{host}. Arke s'y rend sans votre nom d'utilisateur ni votre mot de passe et ne redemandera pas pour cet emplacement."
   ko: "이 위치는 Arke를 %{host}(으)로 보냅니다. Arke는 사용자 이름과 암호 없이 그곳으로 이동하며, 이 위치에서는 다시 묻지 않습니다."
   th: "ตำแหน่งนี้ส่ง Arke ต่อไปยัง %{host} Arke จะไปที่นั่นโดยไม่ส่งชื่อผู้ใช้และรหัสผ่านของคุณ และจะไม่ถามอีกสำหรับตำแหน่งนี้"
@@ -685,6 +741,7 @@ redirect.go:
   pt-BR: "Ir até lá"
   ja: "移動する"
   ru: "Перейти"
+  uk: Перейти
   fr: "Y aller"
   ko: "이동"
   th: "ไปที่นั่น"
@@ -697,6 +754,7 @@ net.insecure_allow:
   pt-BR: Permitir para este local
   ja: この場所で許可する
   ru: "Разрешить для этого расположения"
+  uk: Дозволити для цього розташування
   fr: "Autoriser pour cet emplacement"
   ko: "이 위치에 허용"
   th: "อนุญาตสำหรับตำแหน่งนี้"

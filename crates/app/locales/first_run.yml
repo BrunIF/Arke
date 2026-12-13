@@ -14,6 +14,7 @@ update.title:
   pt-BR: Atualizações
   ja: 更新
   ru: "Обновления"
+  uk: Оновлення
   fr: "Mises à jour"
   ko: "업데이트"
   th: "การอัปเดต"
@@ -26,6 +27,7 @@ update.desc_short:
   pt-BR: Canal de versões, verificações automáticas e instalação de novas versões
   ja: リリース チャネル、自動チェック、新しいバージョンのインストール
   ru: "Канал выпусков, автоматическая проверка и установка новых версий"
+  uk: Канал випусків, автоматична перевірка та встановлення нових версій
   fr: "Canal de publication, vérifications automatiques et installation des nouvelles versions"
   ko: "릴리스 채널, 자동 확인, 새 버전 설치"
   th: "ช่องทางรุ่น การตรวจสอบอัตโนมัติ และการติดตั้งรุ่นใหม่"
@@ -38,6 +40,7 @@ update.desc:
   pt-BR: "Versão atual: Arke %{version}"
   ja: "現在のバージョン: Arke %{version}"
   ru: "Текущая версия: Arke %{version}"
+  uk: "Поточна версія: Arke %{version}"
   fr: "Version actuelle : Arke %{version}"
   ko: "현재 버전: Arke %{version}"
   th: "เวอร์ชันปัจจุบัน: Arke %{version}"
@@ -50,6 +53,7 @@ update.channel:
   pt-BR: Canal
   ja: チャネル
   ru: "Канал"
+  uk: Канал
   fr: "Canal"
   ko: "채널"
   th: "ช่องทาง"
@@ -62,6 +66,7 @@ update.channel_desc:
   pt-BR: Estável é o mais seguro; RC é a próxima versão; Nightly atualiza diariamente
   ja: Stable が最も安定、RC は次のリリース、Nightly は毎日更新されます
   ru: "Stable — самый надежный; RC — следующий выпуск; Nightly обновляется ежедневно"
+  uk: Стабільний — найбезпечніший; RC — наступний випуск; Nightly оновлюється щодня
   fr: "Stable est le plus sûr ; RC est la prochaine version ; Nightly se met à jour chaque jour"
   ko: "Stable이 가장 안정적이고, RC는 다음 릴리스이며, Nightly는 매일 업데이트됩니다"
   th: "Stable ปลอดภัยที่สุด, RC คือรุ่นถัดไป, Nightly อัปเดตทุกวัน"
@@ -74,6 +79,7 @@ update.auto:
   pt-BR: Atualizar automaticamente
   ja: 自動的に更新
   ru: "Обновлять автоматически"
+  uk: Оновлювати автоматично
   fr: "Mettre à jour automatiquement"
   ko: "자동으로 업데이트"
   th: "อัปเดตอัตโนมัติ"
@@ -86,6 +92,7 @@ update.auto_desc:
   pt-BR: Verifica cerca de uma vez por hora e baixa em segundo plano; instala na próxima vez que o Arke reiniciar
   ja: 約 1 時間ごとに確認してバックグラウンドでダウンロードし、次回 Arke の再起動時にインストールします
   ru: "Проверяет примерно раз в час и скачивает в фоне; устанавливает при следующем перезапуске Arke"
+  uk: Перевіряє приблизно раз на годину й завантажує у фоновому режимі; встановлює під час наступного запуску Arke
   fr: "Vérifie environ une fois par heure et télécharge en arrière-plan ; installe au prochain redémarrage d'Arke"
   ko: "약 1시간마다 확인하고 백그라운드에서 다운로드하며, 다음에 Arke를 다시 시작할 때 설치합니다"
   th: "ตรวจสอบประมาณชั่วโมงละครั้งและดาวน์โหลดในพื้นหลัง แล้วติดตั้งเมื่อเริ่ม Arke ใหม่ครั้งถัดไป"
@@ -98,6 +105,7 @@ update.check:
   pt-BR: Verificar agora
   ja: 今すぐ確認
   ru: "Проверить сейчас"
+  uk: Перевірити зараз
   fr: "Vérifier maintenant"
   ko: "지금 확인"
   th: "ตรวจสอบเดี๋ยวนี้"
@@ -110,6 +118,7 @@ update.checking:
   pt-BR: Verificando…
   ja: 確認中…
   ru: "Проверка…"
+  uk: Перевірка…
   fr: "Vérification…"
   ko: "확인 중…"
   th: "กำลังตรวจสอบ…"
@@ -122,6 +131,7 @@ update.never_checked:
   pt-BR: Ainda não verificado
   ja: まだ確認していません
   ru: "Еще не проверялось"
+  uk: Ще не перевірено
   fr: "Pas encore vérifié"
   ko: "아직 확인하지 않았습니다"
   th: "ยังไม่ได้ตรวจสอบ"
@@ -134,6 +144,7 @@ update.up_to_date:
   pt-BR: Você está atualizado
   ja: 最新の状態です
   ru: "У вас последняя версия"
+  uk: У вас остання версія
   fr: "Vous êtes à jour"
   ko: "최신 상태입니다"
   th: "คุณใช้รุ่นล่าสุดอยู่แล้ว"
@@ -146,6 +157,7 @@ update.available:
   pt-BR: O Arke %{version} está disponível
   ja: Arke %{version} が利用できます
   ru: "Доступна версия Arke %{version}"
+  uk: Доступна версія Arke %{version}
   fr: "Arke %{version} est disponible"
   ko: "Arke %{version}을(를) 사용할 수 있습니다"
   th: "มี Arke %{version} พร้อมให้อัปเดต"
@@ -158,6 +170,7 @@ update.notes:
   pt-BR: Novidades
   ja: 新機能
   ru: "Что нового"
+  uk: Що нового
   fr: "Nouveautés"
   ko: "새로운 기능"
   th: "มีอะไรใหม่"
@@ -170,6 +183,7 @@ update.install:
   pt-BR: Baixar e atualizar
   ja: ダウンロードして更新
   ru: "Скачать и обновить"
+  uk: Завантажити й оновити
   fr: "Télécharger et mettre à jour"
   ko: "다운로드 및 업데이트"
   th: "ดาวน์โหลดและอัปเดต"
@@ -182,6 +196,7 @@ update.downloading:
   pt-BR: "Baixando %{version}: %{got} / %{total} MB"
   ja: "%{version} をダウンロード中: %{got} / %{total} MB"
   ru: "Скачивание %{version}: %{got} / %{total} МБ"
+  uk: "Завантаження %{version}: %{got} / %{total} MB"
   fr: "Téléchargement de %{version} : %{got} / %{total} Mo"
   ko: "%{version} 다운로드 중: %{got} / %{total} MB"
   th: "กำลังดาวน์โหลด %{version}: %{got} / %{total} MB"
@@ -194,6 +209,7 @@ update.downloading_short:
   pt-BR: Baixando…
   ja: ダウンロード中…
   ru: "Скачивание…"
+  uk: Завантаження…
   fr: "Téléchargement…"
   ko: "다운로드 중…"
   th: "กำลังดาวน์โหลด…"
@@ -206,6 +222,7 @@ update.ready:
   pt-BR: "%{version} baixada; reinicie o Arke para atualizar"
   ja: "%{version} をダウンロードしました。更新するには Arke を再起動してください"
   ru: "Версия %{version} скачана; перезапустите Arke, чтобы обновить"
+  uk: "%{version} завантажено; перезапустіть Arke, щоб оновити"
   fr: "%{version} téléchargée ; redémarrez Arke pour mettre à jour"
   ko: "%{version}을(를) 다운로드했습니다. 업데이트하려면 Arke를 다시 시작하세요"
   th: "ดาวน์โหลด %{version} แล้ว เริ่ม Arke ใหม่เพื่ออัปเดต"
@@ -218,6 +235,7 @@ update.ready_short:
   pt-BR: Reiniciar para atualizar
   ja: 再起動して更新
   ru: "Перезапустить для обновления"
+  uk: Перезапустіть для оновлення
   fr: "Redémarrer pour mettre à jour"
   ko: "다시 시작하여 업데이트"
   th: "เริ่มใหม่เพื่ออัปเดต"
@@ -230,6 +248,7 @@ update.restart:
   pt-BR: Reiniciar agora
   ja: 今すぐ再起動
   ru: "Перезапустить сейчас"
+  uk: Перезапустити зараз
   fr: "Redémarrer maintenant"
   ko: "지금 다시 시작"
   th: "เริ่มใหม่เดี๋ยวนี้"
@@ -242,6 +261,7 @@ update.restart_after_ops:
   pt-BR: Reinicia quando as tarefas de arquivos terminarem
   ja: ファイル操作の完了後に再起動します
   ru: "Перезапуск после завершения файловых задач"
+  uk: Перезапуститься, коли завершаться операції з файлами
   fr: "Redémarre à la fin des tâches sur les fichiers"
   ko: "파일 작업이 끝나면 다시 시작합니다"
   th: "จะเริ่มใหม่เมื่องานไฟล์เสร็จสิ้น"
@@ -254,6 +274,7 @@ update.found_downloading:
   pt-BR: "%{version} encontrada; baixando em segundo plano: %{percent}%"
   ja: "%{version} が見つかりました。バックグラウンドでダウンロード中: %{percent}%"
   ru: "Найдена версия %{version}, скачивается в фоне: %{percent}%"
+  uk: Знайдено %{version}, завантаження у фоновому режимі %{percent}%
   fr: "%{version} trouvée, téléchargement en arrière-plan %{percent} %"
   ko: "%{version}을(를) 찾았습니다. 백그라운드에서 다운로드 중 %{percent}%"
   th: "พบ %{version} กำลังดาวน์โหลดในพื้นหลัง %{percent}%"
@@ -266,6 +287,7 @@ update.found_downloading_start:
   pt-BR: "%{version} encontrada; baixando em segundo plano"
   ja: "%{version} が見つかりました。バックグラウンドでダウンロード中"
   ru: "Найдена версия %{version}, скачивается в фоне"
+  uk: Знайдено %{version}, завантаження у фоновому режимі
   fr: "%{version} trouvée, téléchargement en arrière-plan"
   ko: "%{version}을(를) 찾았습니다. 백그라운드에서 다운로드 중"
   th: "พบ %{version} กำลังดาวน์โหลดในพื้นหลัง"
@@ -278,6 +300,7 @@ update.last_checked:
   pt-BR: "Última verificação: %{when}"
   ja: "前回の確認: %{when}"
   ru: "Последняя проверка: %{when}"
+  uk: "Остання перевірка: %{when}"
   fr: "Dernière vérification : %{when}"
   ko: "마지막 확인: %{when}"
   th: "ตรวจสอบล่าสุด: %{when}"
@@ -290,6 +313,7 @@ update.ahead_of_stable:
   pt-BR: "Esta versão de teste é mais nova que a estável; o Arke muda para o canal estável quando a %{version} for lançada"
   ja: "このテスト版は安定版より新しいです。%{version} が公開されると、Arke は安定版チャンネルに切り替わります"
   ru: "Эта тестовая версия новее стабильного выпуска; Arke перейдет на стабильный канал, когда выйдет %{version}"
+  uk: Ця тестова версія новіша за стабільний випуск; Arke перейде на стабільний канал, коли вийде %{version}
   fr: "Cette version de test est plus récente que la version stable ; Arke passera au canal stable à la sortie de %{version}"
   ko: "이 테스트 버전은 안정 버전보다 최신입니다. %{version}이(가) 릴리스되면 Arke가 Stable 채널로 전환됩니다"
   th: "รุ่นทดสอบนี้ใหม่กว่ารุ่น Stable โดย Arke จะสลับไปใช้ช่องทาง Stable เมื่อ %{version} เปิดตัว"
@@ -302,6 +326,7 @@ update.failed:
   pt-BR: "Não foi possível atualizar: %{error}"
   ja: "更新できませんでした: %{error}"
   ru: "Не удалось обновить: %{error}"
+  uk: "Не вдалося оновити: %{error}"
   fr: "Échec de la mise à jour : %{error}"
   ko: "업데이트할 수 없습니다: %{error}"
   th: "อัปเดตไม่สำเร็จ: %{error}"
@@ -314,6 +339,7 @@ update.rolled_back:
   pt-BR: a nova versão não pôde iniciar (um antivírus pode tê-la bloqueado), então o Arke permanece nesta versão. Permita o arke.exe no seu antivírus e atualize novamente. (%{error})
   ja: 新しいバージョンを起動できませんでした（ウイルス対策ソフトがブロックした可能性があります）。Arke はこのバージョンのままです。ウイルス対策ソフトで arke.exe を許可してから、もう一度更新してください。(%{error})
   ru: "новая версия не смогла запуститься (возможно, ее заблокировал антивирус), поэтому Arke остается на этой версии. Разрешите arke.exe в антивирусе и обновитесь снова. (%{error})"
+  uk: нова версія не запустилася (можливо, її заблокував антивірус), тому Arke залишається на цій версії. Дозвольте arke.exe в антивірусі й оновіть ще раз. (%{error})
   fr: "la nouvelle version n'a pas pu démarrer (un antivirus l'a peut-être bloquée), Arke reste donc sur cette version. Autorisez arke.exe dans votre antivirus et relancez la mise à jour. (%{error})"
   ko: "새 버전을 시작할 수 없어(바이러스 백신 소프트웨어가 차단했을 수 있습니다) Arke는 현재 버전을 유지합니다. 바이러스 백신에서 arke.exe를 허용한 다음 다시 업데이트하세요. (%{error})"
   th: "รุ่นใหม่เริ่มทำงานไม่ได้ (ซอฟต์แวร์ป้องกันไวรัสอาจบล็อกไว้) Arke จึงยังคงใช้รุ่นนี้ ให้อนุญาต arke.exe ในซอฟต์แวร์ป้องกันไวรัสแล้วอัปเดตอีกครั้ง (%{error})"
@@ -326,6 +352,7 @@ update.setup_canceled:
   pt-BR: o instalador parou antes de instalar (por exemplo, a solicitação de aprovação do Windows foi recusada), então o Arke permanece nesta versão. Atualize novamente para tentar de novo.
   ja: インストールの前にインストーラーが停止しました（Windows の承認画面が拒否された場合など）。Arke はこのバージョンのままです。もう一度更新してください。
   ru: "установщик остановился до установки (например, был отклонен запрос Windows на разрешение), поэтому Arke остается на этой версии. Обновитесь снова, чтобы повторить."
+  uk: програму встановлення зупинено до завершення (наприклад, запит на підтвердження Windows відхилено), тому Arke залишається на цій версії. Оновіть ще раз, щоб повторити.
   fr: "le programme d'installation s'est arrêté avant d'installer (par exemple, la demande d'autorisation de Windows a été refusée), Arke reste donc sur cette version. Relancez la mise à jour pour réessayer."
   ko: "설치하기 전에 설치 프로그램이 중지되어(예: Windows 승인 창을 거부함) Arke는 현재 버전을 유지합니다. 다시 시도하려면 한 번 더 업데이트하세요."
   th: "ตัวติดตั้งหยุดก่อนติดตั้ง (เช่น ปฏิเสธข้อความขออนุมัติของ Windows) Arke จึงยังคงใช้รุ่นนี้ อัปเดตอีกครั้งเพื่อลองใหม่"
@@ -338,6 +365,7 @@ update.canceled_short:
   pt-BR: Não atualizado
   ja: 未更新
   ru: "Не обновлено"
+  uk: Не оновлено
   fr: "Non mise à jour"
   ko: "업데이트되지 않음"
   th: "ไม่ได้อัปเดต"
@@ -350,6 +378,7 @@ update.canceled:
   pt-BR: "%{version} não foi instalada: o instalador parou antes de instalar (por exemplo, a solicitação de aprovação do Windows foi recusada). O Arke permanece nesta versão."
   ja: "%{version} はインストールされませんでした。インストールの前にインストーラーが停止しました（Windows の承認画面が拒否された場合など）。Arke はこのバージョンのままです。"
   ru: "Версия %{version} не установлена: установщик остановился до установки (например, был отклонен запрос Windows на разрешение). Arke остается на этой версии."
+  uk: "%{version} не встановлено: програму встановлення зупинено до завершення (наприклад, запит на підтвердження Windows відхилено). Arke залишається на цій версії."
   fr: "%{version} n'a pas été installée : le programme d'installation s'est arrêté avant d'installer (par exemple, la demande d'autorisation de Windows a été refusée). Arke reste sur cette version."
   ko: "%{version}이(가) 설치되지 않았습니다. 설치하기 전에 설치 프로그램이 중지되었습니다(예: Windows 승인 창을 거부함). Arke는 현재 버전을 유지합니다."
   th: "ไม่ได้ติดตั้ง %{version}: ตัวติดตั้งหยุดก่อนติดตั้ง (เช่น ปฏิเสธข้อความขออนุมัติของ Windows) Arke ยังคงใช้รุ่นนี้"
@@ -362,6 +391,7 @@ update.retry:
   pt-BR: Tentar novamente
   ja: 再試行
   ru: "Повторить"
+  uk: Повторити спробу
   fr: "Réessayer"
   ko: "다시 시도"
   th: "ลองอีกครั้ง"
@@ -374,6 +404,7 @@ update.failed_short:
   pt-BR: Não foi possível verificar
   ja: 確認できませんでした
   ru: "Не удалось проверить"
+  uk: Не вдалося перевірити
   fr: "Vérification impossible"
   ko: "확인할 수 없음"
   th: "ตรวจสอบไม่สำเร็จ"
@@ -386,6 +417,7 @@ update.managed:
   pt-BR: As atualizações vêm pelo %{manager}. Execute `%{command}` para atualizar.
   ja: 更新は %{manager} 経由で行われます。更新するには `%{command}` を実行してください。
   ru: "Обновления приходят через %{manager}. Выполните `%{command}`, чтобы обновить."
+  uk: Оновлення надходять через %{manager}. Щоб оновити, виконайте `%{command}`.
   fr: "Les mises à jour passent par %{manager}. Exécutez `%{command}` pour mettre à jour."
   ko: "업데이트는 %{manager}을(를) 통해 제공됩니다. 업데이트하려면 `%{command}`을(를) 실행하세요."
   th: "การอัปเดตมาจาก %{manager} เรียกใช้ `%{command}` เพื่ออัปเดต"
@@ -398,6 +430,7 @@ update.repository:
   pt-BR: "O %{manager} só vê novas versões do Arke depois que o repositório de pacotes do Arke for adicionado."
   ja: "Arke のパッケージリポジトリを追加すると、%{manager} で Arke の新しいバージョンを受け取れます。"
   ru: "%{manager} увидит новые версии Arke, когда будет добавлен репозиторий пакетов Arke."
+  uk: "%{manager} побачить нові версії Arke, коли буде додано репозиторій пакетів Arke."
   fr: "%{manager} voit les nouvelles versions d'Arke une fois le dépôt de paquets d'Arke ajouté."
   ko: "Arke 패키지 저장소를 추가해야 %{manager}에서 Arke의 새 버전을 받을 수 있습니다."
   th: "%{manager} จะเห็น Arke เวอร์ชันใหม่เมื่อเพิ่มที่เก็บแพ็กเกจของ Arke แล้ว"
@@ -410,6 +443,7 @@ update.repository_how:
   pt-BR: "Como adicionar"
   ja: "追加方法"
   ru: "Как добавить"
+  uk: Як його додати
   fr: "Comment l'ajouter"
   ko: "추가 방법"
   th: "วิธีเพิ่ม"
@@ -422,6 +456,7 @@ update.no_source:
   pt-BR: Esta compilação não tem fonte de atualização
   ja: このビルドには更新元がありません
   ru: "В этой сборке нет источника обновлений"
+  uk: Ця збірка не має джерела оновлень
   fr: "Ce build n'a pas de source de mise à jour"
   ko: "이 빌드에는 업데이트 소스가 없습니다"
   th: "บิลด์นี้ไม่มีแหล่งอัปเดต"
@@ -434,6 +469,7 @@ update.bad_hash:
   pt-BR: o download não corresponde à soma de verificação
   ja: ダウンロードしたファイルがチェックサムと一致しません
   ru: "скачанный файл не совпадает с контрольной суммой"
+  uk: завантажений файл не збігається з його контрольною сумою
   fr: "le téléchargement ne correspond pas à sa somme de contrôle"
   ko: "다운로드한 파일이 체크섬과 일치하지 않습니다"
   th: "ไฟล์ที่ดาวน์โหลดไม่ตรงกับค่าตรวจสอบ"
@@ -446,6 +482,7 @@ update.bad_signature:
   pt-BR: o download não está assinado pelo Arke, por isso não foi instalado
   ja: ダウンロードしたファイルに Arke の署名がないため、インストールしませんでした
   ru: "скачанный файл не подписан Arke, поэтому он не был установлен"
+  uk: завантажений файл не підписано Arke, тому його не встановлено
   fr: "le téléchargement n'est pas signé par Arke, il n'a donc pas été installé"
   ko: "다운로드한 파일에 Arke의 서명이 없어 설치하지 않았습니다"
   th: "ไฟล์ที่ดาวน์โหลดไม่ได้ลงนามโดย Arke จึงไม่ได้ติดตั้ง"
@@ -458,6 +495,7 @@ update.route:
   pt-BR: Rota de download
   ja: ダウンロード経路
   ru: "Маршрут скачивания"
+  uk: Маршрут завантаження
   fr: "Route de téléchargement"
   ko: "다운로드 경로"
   th: "เส้นทางดาวน์โหลด"
@@ -470,6 +508,7 @@ update.route_desc:
   pt-BR: Só para atualizações. Vazio usa o GitHub diretamente
   ja: 更新にだけ使います。空欄なら GitHub に直接接続します
   ru: "Только для обновлений. Если пусто, используется GitHub напрямую"
+  uk: Лише для оновлень. Порожнє значення — напряму через GitHub
   fr: "Uniquement pour les mises à jour. Vide : GitHub est utilisé directement"
   ko: "업데이트에만 사용됩니다. 비워 두면 GitHub에 직접 연결합니다"
   th: "ใช้กับการอัปเดตเท่านั้น หากเว้นว่างจะใช้ GitHub โดยตรง"
@@ -482,6 +521,7 @@ update.route_placeholder:
   pt-BR: "https://espelho/ ou host:porta"
   ja: "https://ミラー/ または ホスト:ポート"
   ru: "https://mirror/ или host:port"
+  uk: https://mirror/ або host:port
   fr: "https://miroir/ ou hôte:port"
   ko: "https://mirror/ 또는 host:port"
   th: "https://mirror/ หรือ host:port"
@@ -494,6 +534,7 @@ update.route_not_https:
   pt-BR: "Use um endereço https:// ou um proxy como host:porta"
   ja: "https:// で始まるアドレスか、「ホスト:ポート」形式のプロキシを入力してください"
   ru: "Используйте адрес https:// или прокси в виде host:port"
+  uk: Використовуйте адресу https:// або проксі у форматі host:port
   fr: "Utilisez une adresse https:// ou un proxy sous la forme hôte:port"
   ko: "https:// 주소 또는 host:port 형식의 프록시를 사용하세요"
   th: "ใช้ที่อยู่ https:// หรือพร็อกซีในรูปแบบ host:port"
@@ -506,6 +547,7 @@ update.route_socks:
   pt-BR: SOCKS não é compatível. Use a porta HTTP ou mista do proxy
   ja: SOCKS には対応していません。プロキシの HTTP ポートまたは混合ポートを使ってください
   ru: "SOCKS не поддерживается. Используйте HTTP- или смешанный порт прокси"
+  uk: SOCKS не підтримується. Використовуйте HTTP- або змішаний порт проксі
   fr: "SOCKS n'est pas pris en charge. Utilisez le port HTTP ou mixte du proxy"
   ko: "SOCKS는 지원되지 않습니다. 프록시의 HTTP 포트 또는 혼합 포트를 사용하세요"
   th: "ไม่รองรับ SOCKS ให้ใช้พอร์ต HTTP หรือพอร์ตแบบผสมของพร็อกซี"
@@ -518,6 +560,7 @@ update.route_bad:
   pt-BR: "Não é um endereço https:// nem host:porta"
   ja: "https:// のアドレスでも「ホスト:ポート」でもありません"
   ru: "Это не адрес https:// и не host:port"
+  uk: Це не адреса https:// і не host:port
   fr: "Ni une adresse https:// ni un hôte:port"
   ko: "https:// 주소도 host:port도 아닙니다"
   th: "ไม่ใช่ที่อยู่ https:// หรือ host:port"
@@ -530,6 +573,7 @@ update.route_used:
   pt-BR: "A última solicitação de atualização passou por %{host}"
   ja: "前回の更新の接続は %{host} を経由しました"
   ru: "Последний запрос обновления шел через %{host}"
+  uk: Останній запит на оновлення пройшов через %{host}
   fr: "La dernière requête de mise à jour est passée par %{host}"
   ko: "마지막 업데이트 요청은 %{host}을(를) 거쳤습니다"
   th: "คำขออัปเดตครั้งล่าสุดผ่าน %{host}"
@@ -542,6 +586,7 @@ update.route_fell_back:
   pt-BR: "%{host} não funcionou (%{error}), então o GitHub foi usado diretamente"
   ja: "%{host} に接続できなかったため（%{error}）、GitHub に直接接続しました"
   ru: "%{host} не сработал (%{error}), поэтому использован GitHub напрямую"
+  uk: "%{host} не працював (%{error}), тому використано GitHub напряму"
   fr: "%{host} n'a pas fonctionné (%{error}), GitHub a donc été utilisé directement"
   ko: "%{host}이(가) 작동하지 않아(%{error}) GitHub에 직접 연결했습니다"
   th: "%{host} ใช้งานไม่ได้ (%{error}) จึงใช้ GitHub โดยตรง"
@@ -554,6 +599,7 @@ update.cannot_replace:
   pt-BR: não foi possível substituir o arke.exe (%{error}); baixe-o na página de versões
   ja: arke.exe を置き換えられませんでした (%{error})。代わりにリリース ページからダウンロードしてください
   ru: "не удалось заменить arke.exe (%{error}); скачайте его со страницы выпуска"
+  uk: не вдалося замінити arke.exe (%{error}); натомість завантажте його зі сторінки випуску
   fr: "impossible de remplacer arke.exe (%{error}) ; téléchargez-le plutôt depuis la page de la version"
   ko: "arke.exe를 바꿀 수 없습니다(%{error}). 대신 릴리스 페이지에서 다운로드하세요"
   th: "แทนที่ arke.exe ไม่ได้ (%{error}) ให้ดาวน์โหลดจากหน้ารุ่นแทน"
@@ -566,6 +612,7 @@ update.badge:
   pt-BR: Atualizar
   ja: 更新
   ru: "Обновление"
+  uk: Оновлення
   fr: "Mise à jour"
   ko: "업데이트"
   th: "อัปเดต"
@@ -578,6 +625,7 @@ update.notice_body:
   pt-BR: Nada muda até você escolher atualizar; a nova versão inicia quando o Arke reiniciar
   ja: 更新を選ぶまで何も変わりません。新しいバージョンは Arke の再起動時に開始されます
   ru: "Ничего не изменится, пока вы не решите обновиться; новая версия запустится при перезапуске Arke"
+  uk: Нічого не зміниться, доки ви не виберете оновлення; нова версія почне працювати після перезапуску Arke
   fr: "Rien ne change tant que vous ne choisissez pas de mettre à jour ; la nouvelle version démarre au redémarrage d'Arke"
   ko: "업데이트를 선택하기 전까지는 아무것도 바뀌지 않습니다. 새 버전은 Arke를 다시 시작할 때 시작됩니다"
   th: "จะไม่มีอะไรเปลี่ยนแปลงจนกว่าคุณจะเลือกอัปเดต รุ่นใหม่จะเริ่มทำงานเมื่อเริ่ม Arke ใหม่"
@@ -590,6 +638,7 @@ whats_new.title:
   pt-BR: Novidades
   ja: 新機能
   ru: "Что нового"
+  uk: Що нового
   fr: "Nouveautés"
   ko: "새로운 기능"
   th: "มีอะไรใหม่"
@@ -602,6 +651,7 @@ whats_new.link:
   pt-BR: Novidades desta versão
   ja: このバージョンの新機能
   ru: "Что нового в этой версии"
+  uk: Що нового в цій версії
   fr: "Nouveautés de cette version"
   ko: "이 버전의 새로운 기능"
   th: "มีอะไรใหม่ในรุ่นนี้"
@@ -614,6 +664,7 @@ whats_new.auto:
   pt-BR: Mostrar novidades após atualizar
   ja: 更新後に新機能を表示
   ru: "Показывать, что нового, после обновления"
+  uk: Показувати, що нового, після оновлення
   fr: "Afficher les nouveautés après la mise à jour"
   ko: "업데이트 후 새로운 기능 표시"
   th: "แสดงรายการใหม่หลังอัปเดต"
@@ -626,6 +677,7 @@ whats_new.auto_desc:
   pt-BR: Após uma atualização, abre uma guia uma vez se a nova versão tiver destaques; as outras atualizações só mostram um aviso
   ja: 更新後、新しいバージョンにハイライトがあれば初回起動時にタブを一度だけ開きます。それ以外の更新では通知のみ表示します
   ru: "После обновления один раз открывает вкладку, если в новой версии есть главные изменения; для остальных обновлений показывается только уведомление"
+  uk: Після оновлення один раз відкриває вкладку, якщо в новій версії є головні зміни; інші оновлення лише показують сповіщення
   fr: "Après une mise à jour, ouvre un onglet une fois si la nouvelle version a des points forts ; les autres mises à jour n'affichent qu'une notification"
   ko: "업데이트 후 새 버전에 주요 변경 사항이 있으면 탭을 한 번 엽니다. 그 밖의 업데이트는 알림만 표시합니다"
   th: "หลังอัปเดต จะเปิดแท็บหนึ่งครั้งหากรุ่นใหม่มีไฮไลต์ การอัปเดตอื่นจะแสดงเพียงการแจ้งเตือน"
@@ -638,6 +690,7 @@ whats_new.updated:
   pt-BR: O Arke agora é %{version}
   ja: Arke は %{version} になりました
   ru: "Теперь Arke версии %{version}"
+  uk: Arke працює у версії %{version}
   fr: "Arke est maintenant en version %{version}"
   ko: "Arke가 %{version}이(가) 되었습니다"
   th: "Arke เป็นรุ่น %{version} แล้ว"
@@ -650,6 +703,7 @@ whats_new.since:
   pt-BR: O que mudou desde %{version}
   ja: "%{version} からの変更点"
   ru: "Что изменилось с версии %{version}"
+  uk: Що змінилося після %{version}
   fr: "Changements depuis %{version}"
   ko: "%{version} 이후 변경 사항"
   th: "มีอะไรเปลี่ยนแปลงตั้งแต่ %{version}"
@@ -662,6 +716,7 @@ whats_new.not_installed:
   pt-BR: Ainda não instalada. As notas vêm da página de versões, em inglês
   ja: まだインストールされていません。ノートはリリース ページの内容で、英語です
   ru: "Еще не установлено. Заметки берутся со страницы выпуска, на английском"
+  uk: Ще не встановлено. Примітки взято зі сторінки випуску англійською
   fr: "Pas encore installée. Les notes viennent de la page de la version, en anglais"
   ko: "아직 설치되지 않았습니다. 노트는 릴리스 페이지의 내용이며 영어입니다"
   th: "ยังไม่ได้ติดตั้ง บันทึกมาจากหน้ารุ่นและเป็นภาษาอังกฤษ"
@@ -674,6 +729,7 @@ whats_new.not_installed_tag:
   pt-BR: Disponível
   ja: 利用可能
   ru: "Доступно"
+  uk: Доступно
   fr: "Disponible"
   ko: "사용 가능"
   th: "พร้อมใช้งาน"
@@ -686,6 +742,7 @@ whats_new.testing:
   pt-BR: Em teste
   ja: テスト中
   ru: "Тестируется"
+  uk: Тестується
   fr: "En test"
   ko: "테스트 중"
   th: "กำลังทดสอบ"
@@ -698,6 +755,7 @@ whats_new.no_notes:
   pt-BR: Sem notas para esta versão
   ja: このバージョンのノートはありません
   ru: "Для этой версии нет заметок"
+  uk: Немає приміток для цієї версії
   fr: "Aucune note pour cette version"
   ko: "이 버전에 대한 노트가 없습니다"
   th: "ไม่มีบันทึกสำหรับรุ่นนี้"
@@ -710,6 +768,7 @@ whats_new.reopen:
   pt-BR: "Você pode abrir esta página novamente em Configurações › Sobre e atualizações"
   ja: "このページは [設定] › [バージョン情報と更新] からもう一度開けます"
   ru: "Эту страницу можно открыть снова: Параметры › О программе и обновления"
+  uk: Ви можете знову відкрити цю сторінку в розділі «Параметри › Про програму та оновлення»
   fr: "Vous pouvez rouvrir cette page depuis Paramètres › À propos et mises à jour"
   ko: "이 페이지는 설정 › 정보 및 업데이트에서 다시 열 수 있습니다"
   th: "คุณเปิดหน้านี้อีกครั้งได้จาก การตั้งค่า › เกี่ยวกับและการอัปเดต"
@@ -722,6 +781,7 @@ whats_new.changelog:
   pt-BR: Histórico de alterações completo
   ja: 変更履歴の全文
   ru: "Полный список изменений"
+  uk: Повний список змін
   fr: "Historique complet des modifications"
   ko: "전체 변경 내역"
   th: "บันทึกการเปลี่ยนแปลงทั้งหมด"
@@ -734,6 +794,7 @@ whats_new.star:
   pt-BR: "Se o Arke for útil para você, uma ⭐ no GitHub ajuda outras pessoas a encontrá-lo."
   ja: "Arke が役に立ったら、GitHub で ⭐ を付けると、ほかの人が見つけやすくなります。"
   ru: "Если Arke вам полезен, звезда ⭐ на GitHub поможет другим найти его."
+  uk: Якщо Arke вам корисний, ⭐ на GitHub допоможе іншим людям його знайти.
   fr: "Si Arke vous est utile, une ⭐ sur GitHub aide d'autres personnes à le trouver."
   ko: "Arke가 도움이 되었다면 GitHub에서 ⭐를 눌러 다른 사람들이 찾을 수 있게 도와주세요."
   th: "หาก Arke มีประโยชน์กับคุณ การกด ⭐ บน GitHub ช่วยให้คนอื่นพบ Arke ได้ง่ายขึ้น"
@@ -746,6 +807,7 @@ whats_new.others:
   pt-BR: Outras novidades e correções
   ja: その他の新機能と修正
   ru: "Другие новые возможности и исправления"
+  uk: Інші нові функції та виправлення
   fr: "Autres nouveautés et corrections"
   ko: "그 밖의 새로운 기능 및 수정 사항"
   th: "ฟีเจอร์ใหม่และการแก้ไขอื่น ๆ"
@@ -758,6 +820,7 @@ whats_new.group_count:
   pt-BR: "%{heading}: %{count}"
   ja: "%{heading} %{count} 件"
   ru: "%{heading} %{count}"
+  uk: "%{heading} %{count}"
   fr: "%{heading} %{count}"
   ko: "%{heading} %{count}개"
   th: "%{heading} %{count}"
@@ -770,6 +833,7 @@ whats_new.notice_title:
   pt-BR: Atualizado para %{version}
   ja: "%{version} に更新しました"
   ru: "Обновлено до %{version}"
+  uk: Оновлено до %{version}
   fr: "Mis à jour vers %{version}"
   ko: "%{version}(으)로 업데이트되었습니다"
   th: "อัปเดตเป็น %{version} แล้ว"
@@ -782,6 +846,7 @@ whats_new.notice_open:
   pt-BR: Ver o que mudou
   ja: 変更点を見る
   ru: "Посмотреть, что изменилось"
+  uk: Переглянути зміни
   fr: "Voir ce qui a changé"
   ko: "변경 사항 보기"
   th: "ดูสิ่งที่เปลี่ยนแปลง"
@@ -794,6 +859,7 @@ welcome.later_hint:
   pt-BR: "Você pode mudar isso depois em Configurações › Geral e Configurações › Integração"
   ja: "後から [設定] › [全般] と [設定] › [統合] で変更できます"
   ru: "Позже это можно изменить в разделах Параметры › Общие и Параметры › Интеграция"
+  uk: Це можна змінити пізніше в розділах «Параметри › Загальні» і «Параметри › Інтеграція»
   fr: "Vous pourrez les modifier plus tard dans Paramètres › Général et Paramètres › Intégration"
   ko: "나중에 설정 › 일반 및 설정 › 통합에서 변경할 수 있습니다"
   th: "คุณเปลี่ยนค่าเหล่านี้ภายหลังได้ใน การตั้งค่า › ทั่วไป และ การตั้งค่า › การผสานรวม"
@@ -807,6 +873,7 @@ onboarding.welcome:
   pt-BR: "Boas-vindas ao Arke"
   ja: "Arke へようこそ"
   ru: "Добро пожаловать в Arke"
+  uk: Ласкаво просимо до Arke
   fr: "Bienvenue dans Arke"
   ko: "Arke에 오신 것을 환영합니다"
   th: "ยินดีต้อนรับสู่ Arke"
@@ -819,6 +886,7 @@ onboarding.source_title:
   pt-BR: "Qual gerenciador de arquivos você usava?"
   ja: "これまで使っていたファイル マネージャーは?"
   ru: "Чем вы пользовались раньше?"
+  uk: Звідки ви переходите?
   fr: "D'où venez-vous ?"
   ko: "이전에 어떤 파일 관리자를 사용하셨나요?"
   th: "คุณย้ายมาจากโปรแกรมใด"
@@ -831,6 +899,7 @@ onboarding.source_desc:
   pt-BR: "O Arke pode funcionar do jeito que você está acostumado. Tudo pode ser mudado depois em Configurações."
   ja: "使い慣れた動作に合わせられます。あとから [設定] ですべて変更できます。"
   ru: "Arke может работать так, как вы привыкли. Все можно изменить позже в параметрах."
+  uk: Arke може працювати так, як ви звикли. Усе можна змінити пізніше в параметрах.
   fr: "Arke peut fonctionner comme vous en avez l'habitude. Tout peut être modifié plus tard dans les paramètres."
   ko: "Arke는 익숙한 방식대로 동작할 수 있습니다. 모든 항목은 나중에 설정에서 변경할 수 있습니다."
   th: "Arke ทำงานได้ตามแบบที่คุณคุ้นเคย เปลี่ยนทุกอย่างได้ภายหลังในการตั้งค่า"
@@ -843,6 +912,7 @@ onboarding.from_explorer:
   pt-BR: "Explorador de Arquivos"
   ja: "Windows エクスプローラー"
   ru: "Проводник Windows"
+  uk: Провідник Windows
   fr: "Explorateur de fichiers Windows"
   ko: "Windows 파일 탐색기"
   th: "File Explorer ของ Windows"
@@ -855,6 +925,7 @@ onboarding.changes:
   pt-BR: "Ao clicar em Começar, muda:"
   ja: "[始める] で変わる設定:"
   ru: "Что изменится при начале работы:"
+  uk: "Буде змінено:"
   fr: "Ce que « Commencer » modifie :"
   ko: "시작하기로 바뀌는 설정:"
   th: "สิ่งที่จะเปลี่ยนเมื่อเริ่มต้นใช้งาน:"
@@ -867,6 +938,7 @@ onboarding.no_changes:
   pt-BR: "O Arke já funciona assim."
   ja: "Arke はすでにこの設定です。"
   ru: "Arke уже работает так."
+  uk: Arke уже працює саме так.
   fr: "Arke fonctionne déjà ainsi."
   ko: "Arke는 이미 이렇게 동작합니다."
   th: "Arke ทำงานแบบนี้อยู่แล้ว"
@@ -879,6 +951,7 @@ onboarding.column:
   pt-BR: "Coluna %{name}"
   ja: "[%{name}] 列"
   ru: "Столбец «%{name}»"
+  uk: Стовпець «%{name}»
   fr: "Colonne %{name}"
   ko: "'%{name}' 열"
   th: "คอลัมน์%{name}"
@@ -891,6 +964,7 @@ onboarding.on:
   pt-BR: "Ativado"
   ja: "オン"
   ru: "Вкл."
+  uk: Увімкнено
   fr: "Activé"
   ko: "켜짐"
   th: "เปิด"
@@ -903,6 +977,7 @@ onboarding.off:
   pt-BR: "Desativado"
   ja: "オフ"
   ru: "Выкл."
+  uk: Вимкнено
   fr: "Désactivé"
   ko: "꺼짐"
   th: "ปิด"
@@ -915,6 +990,7 @@ onboarding.look_title:
   pt-BR: "Escolha a aparência"
   ja: "外観を選ぶ"
   ru: "Выберите оформление"
+  uk: Виберіть вигляд
   fr: "Choisissez une apparence"
   ko: "모양 선택"
   th: "เลือกรูปลักษณ์"
@@ -927,6 +1003,7 @@ onboarding.look_desc:
   pt-BR: "As mudanças aparecem na hora."
   ja: "選ぶとすぐに反映されます。"
   ru: "Изменения видны сразу."
+  uk: Зміни видно одразу.
   fr: "Les changements s'appliquent tout de suite."
   ko: "변경 사항이 바로 표시됩니다."
   th: "การเปลี่ยนแปลงจะแสดงทันที"
@@ -939,6 +1016,7 @@ onboarding.connect_title:
   pt-BR: "Abrir pastas no Arke?"
   ja: "フォルダーを Arke で開きますか?"
   ru: "Открывать папки в Arke?"
+  uk: Відкривати папки в Arke?
   fr: "Ouvrir les dossiers dans Arke ?"
   ko: "Arke에서 폴더를 여시겠습니까?"
   th: "เปิดโฟลเดอร์ใน Arke ไหม"
@@ -951,6 +1029,7 @@ onboarding.connect_desc:
   pt-BR: "Escolha quanto do trabalho do Explorador de Arquivos o Arke assume."
   ja: "エクスプローラーの役割をどこまで Arke に任せるかを選びます。"
   ru: "Выберите, какую часть работы Проводника возьмет на себя Arke."
+  uk: Виберіть, яку частину роботи Провідника перебере на себе Arke.
   fr: "Choisissez la part du travail de l'Explorateur de fichiers qu'Arke reprend."
   ko: "파일 탐색기의 역할을 Arke가 어디까지 맡을지 선택하세요."
   th: "เลือกว่าจะให้ Arke รับช่วงงานของ File Explorer มากน้อยเพียงใด"
@@ -963,6 +1042,7 @@ onboarding.takeover_off:
   pt-BR: "Manter o Explorador de Arquivos"
   ja: "エクスプローラーのまま"
   ru: "Оставить Проводник"
+  uk: Залишити Провідник
   fr: "Garder l'Explorateur de fichiers"
   ko: "파일 탐색기 유지"
   th: "ใช้ File Explorer ต่อไป"
@@ -977,6 +1057,7 @@ onboarding.takeover_off_linux:
   pt-BR: "Manter o gerenciador de arquivos atual"
   ja: "今のファイル マネージャーのまま"
   ru: "Оставить текущий файловый менеджер"
+  uk: Залишити поточний файловий менеджер
   fr: "Garder le gestionnaire de fichiers actuel"
   ko: "현재 파일 관리자 유지"
   th: "ใช้ตัวจัดการไฟล์ปัจจุบันต่อไป"
@@ -989,6 +1070,7 @@ onboarding.takeover_off_desc:
   pt-BR: "O Arke só abre quando você o inicia"
   ja: "Arke は自分で起動したときだけ開きます"
   ru: "Arke открывается только когда вы его запускаете"
+  uk: Arke відкривається, лише коли ви його запускаєте
   fr: "Arke ne s'ouvre que lorsque vous le lancez"
   ko: "Arke는 직접 실행할 때만 열립니다"
   th: "Arke จะเปิดเมื่อคุณเริ่มใช้งานเองเท่านั้น"
@@ -1001,6 +1083,7 @@ onboarding.takeover_folders_desc:
   pt-BR: "Pastas de outros apps abrem no Arke"
   ja: "ほかのアプリのフォルダーを Arke で開きます"
   ru: "Папки из других приложений открываются в Arke"
+  uk: Папки з інших програм відкриваються в Arke
   fr: "Les dossiers d'autres applications s'ouvrent dans Arke"
   ko: "다른 앱의 폴더를 Arke에서 엽니다"
   th: "โฟลเดอร์จากแอปอื่นจะเปิดใน Arke"
@@ -1013,6 +1096,7 @@ onboarding.takeover_all:
   pt-BR: "Também Win+E"
   ja: "Win+E も"
   ru: "И Win+E"
+  uk: Також Win+E
   fr: "Win+E aussi"
   ko: "Win+E도"
   th: "รวมถึง Win+E"
@@ -1025,6 +1109,7 @@ onboarding.takeover_all_desc:
   pt-BR: "Win+E e o ícone do Explorador também abrem o Arke"
   ja: "Win+E とエクスプローラーのアイコンでも Arke を開きます"
   ru: "Win+E и значок Проводника тоже открывают Arke"
+  uk: Win+E і значок Провідника теж відкривають Arke
   fr: "Win+E et l'icône de l'Explorateur de fichiers ouvrent aussi Arke"
   ko: "Win+E와 파일 탐색기 아이콘으로도 Arke를 엽니다"
   th: "Win+E และไอคอน File Explorer จะเปิด Arke ด้วย"
@@ -1037,6 +1122,7 @@ onboarding.registry_note:
   pt-BR: "O Arke se registra só para a sua conta, em HKEY_CURRENT_USER\\Software\\Classes. Ao desativar, tudo volta exatamente como estava."
   ja: "Arke は HKEY_CURRENT_USER\\Software\\Classes に、このアカウントだけを対象に登録します。オフにすると元の状態にそのまま戻ります。"
   ru: "Arke регистрируется только для вашей учетной записи, в HKEY_CURRENT_USER\\Software\\Classes. Если отключить, все возвращается точно как было."
+  uk: "Arke реєструє себе лише для вашого облікового запису в HKEY_CURRENT_USER\\Software\\Classes. Вимкнення повертає все точно як було."
   fr: "Arke s'enregistre uniquement pour votre compte, sous HKEY_CURRENT_USER\\Software\\Classes. Le désactiver remet exactement ce qui était là."
   ko: "Arke는 HKEY_CURRENT_USER\\Software\\Classes 아래에 현재 계정에 대해서만 등록됩니다. 끄면 원래 상태 그대로 되돌립니다."
   th: "Arke ลงทะเบียนเฉพาะบัญชีของคุณ ภายใต้ HKEY_CURRENT_USER\\Software\\Classes เมื่อปิดใช้งาน ระบบจะคืนค่าเดิมทุกประการ"
@@ -1049,6 +1135,7 @@ onboarding.registry_none:
   pt-BR: "Nada muda no Windows."
   ja: "Windows の設定は何も変わりません。"
   ru: "В Windows ничего не меняется."
+  uk: У Windows нічого не зміниться.
   fr: "Rien ne change dans Windows."
   ko: "Windows에서는 아무것도 바뀌지 않습니다."
   th: "ไม่มีการเปลี่ยนแปลงใน Windows"
@@ -1061,6 +1148,7 @@ onboarding.background_needed:
   pt-BR: "Necessário para abrir pastas no Arke"
   ja: "フォルダーを Arke で開くには必要です"
   ru: "Нужно, чтобы открывать папки в Arke"
+  uk: Потрібно для відкриття папок в Arke
   fr: "Nécessaire pour ouvrir les dossiers dans Arke"
   ko: "Arke에서 폴더를 열려면 필요합니다"
   th: "จำเป็นสำหรับการเปิดโฟลเดอร์ใน Arke"
@@ -1073,6 +1161,7 @@ onboarding.pins_title:
   pt-BR: "Traga suas pastas do Acesso rápido"
   ja: "クイック アクセスのフォルダーを取り込む"
   ru: "Перенести папки быстрого доступа"
+  uk: Перенесіть папки швидкого доступу
   fr: "Importer vos dossiers de l'Accès rapide"
   ko: "빠른 실행 폴더 가져오기"
   th: "นำโฟลเดอร์เข้าถึงด่วนของคุณมาด้วย"
@@ -1085,6 +1174,7 @@ onboarding.pins_desc:
   pt-BR: "Pastas fixadas no Explorador de Arquivos entram nos seus favoritos. O Explorador fica como está."
   ja: "エクスプローラーでピン留めしたフォルダーをお気に入りに追加します。エクスプローラーは変更しません。"
   ru: "Папки, закрепленные в Проводнике, добавляются в избранное. Проводник остается как есть."
+  uk: Папки, закріплені в Провіднику, буде додано до обраного. Провідник залишиться без змін.
   fr: "Les dossiers épinglés dans l'Explorateur de fichiers, ajoutés à vos favoris. L'Explorateur de fichiers reste tel quel."
   ko: "파일 탐색기에 고정한 폴더를 즐겨찾기에 추가합니다. 파일 탐색기는 그대로 유지됩니다."
   th: "โฟลเดอร์ที่ปักหมุดใน File Explorer จะถูกเพิ่มในรายการโปรดของคุณ File Explorer จะไม่เปลี่ยนแปลง"
@@ -1097,6 +1187,7 @@ onboarding.pins_reading:
   pt-BR: "Lendo o Acesso rápido…"
   ja: "クイック アクセスを読み込んでいます…"
   ru: "Чтение быстрого доступа…"
+  uk: Читання швидкого доступу…
   fr: "Lecture de l'Accès rapide…"
   ko: "빠른 실행을 읽는 중…"
   th: "กำลังอ่านเข้าถึงด่วน…"
@@ -1109,6 +1200,7 @@ onboarding.pins_failed:
   pt-BR: "Não foi possível ler o Acesso rápido do Explorador de Arquivos."
   ja: "エクスプローラーのクイック アクセスを読み込めませんでした。"
   ru: "Не удалось прочитать быстрый доступ Проводника."
+  uk: Не вдалося прочитати швидкий доступ Провідника.
   fr: "L'Accès rapide de l'Explorateur de fichiers n'a pas pu être lu."
   ko: "파일 탐색기의 빠른 실행을 읽을 수 없습니다."
   th: "อ่านเข้าถึงด่วนของ File Explorer ไม่ได้"
@@ -1123,6 +1215,7 @@ onboarding.pins_title_linux:
   pt-BR: "Traga as pastas dos seus marcadores"
   ja: "ブックマークのフォルダーを取り込む"
   ru: "Перенести папки из закладок"
+  uk: Перенесіть папки із закладками
   fr: "Importer vos dossiers des signets"
   ko: "북마크한 폴더 가져오기"
   th: "นำโฟลเดอร์ที่บุ๊กมาร์กไว้มาด้วย"
@@ -1135,6 +1228,7 @@ onboarding.pins_desc_linux:
   pt-BR: "As pastas dos marcadores do seu gerenciador de arquivos entram nos seus favoritos. O gerenciador fica como está."
   ja: "ファイル マネージャーのブックマークにあるフォルダーをお気に入りに追加します。ファイル マネージャーは変更しません。"
   ru: "Папки из закладок файлового менеджера добавляются в избранное. Файловый менеджер остается как есть."
+  uk: Папки, додані до закладок у вашому файловому менеджері, буде додано до обраного. Файловий менеджер залишиться без змін.
   fr: "Les dossiers des signets de votre gestionnaire de fichiers, ajoutés à vos favoris. Le gestionnaire de fichiers reste tel quel."
   ko: "파일 관리자 북마크의 폴더를 즐겨찾기에 추가합니다. 파일 관리자는 그대로 유지됩니다."
   th: "โฟลเดอร์ที่บุ๊กมาร์กไว้ในตัวจัดการไฟล์ของคุณจะถูกเพิ่มในรายการโปรด ตัวจัดการไฟล์จะยังคงเหมือนเดิม"
@@ -1147,6 +1241,7 @@ onboarding.pins_reading_linux:
   pt-BR: "Lendo os marcadores…"
   ja: "ブックマークを読み込んでいます…"
   ru: "Чтение закладок…"
+  uk: Читання закладок…
   fr: "Lecture des signets…"
   ko: "북마크를 읽는 중…"
   th: "กำลังอ่านบุ๊กมาร์ก…"
@@ -1159,6 +1254,7 @@ onboarding.pins_failed_linux:
   pt-BR: "Não foi possível ler os marcadores do gerenciador de arquivos."
   ja: "ファイル マネージャーのブックマークを読み込めませんでした。"
   ru: "Не удалось прочитать закладки файлового менеджера."
+  uk: Не вдалося прочитати закладки файлового менеджера.
   fr: "Les signets du gestionnaire de fichiers n'ont pas pu être lus."
   ko: "파일 관리자의 북마크를 읽을 수 없습니다."
   th: "ไม่สามารถอ่านบุ๊กมาร์กของตัวจัดการไฟล์ได้"
@@ -1171,6 +1267,7 @@ onboarding.pins_none:
   pt-BR: "Tudo o que está fixado lá já está nos seus favoritos."
   ja: "そこにピン留めされたフォルダーはすべてお気に入りにあります。"
   ru: "Все закрепленное там уже есть в вашем избранном."
+  uk: Усе закріплене там уже є в обраному.
   fr: "Tout ce qui y est épinglé est déjà dans vos favoris."
   ko: "고정된 폴더는 모두 이미 즐겨찾기에 있습니다."
   th: "ทุกอย่างที่ปักหมุดไว้ที่นั่นอยู่ในรายการโปรดของคุณแล้ว"
@@ -1183,6 +1280,7 @@ onboarding.whats_new_title:
   pt-BR: "Novo: a página de boas-vindas"
   ja: "新機能: ようこそページ"
   ru: "Новое: страница приветствия"
+  uk: "Нове: сторінка вітання"
   fr: "Nouveau : la page de bienvenue"
   ko: "새로운 기능: 시작 페이지"
   th: "ใหม่: หน้าต้อนรับ"
@@ -1195,6 +1293,7 @@ onboarding.whats_new_body:
   pt-BR: "Diga ao Arke qual gerenciador de arquivos você usava, escolha a aparência e onde ficam as guias, e decida se o Arke abre suas pastas."
   ja: "これまでのファイル マネージャーを選び、外観とタブの位置を決めて、フォルダーを Arke で開くかどうかを選べます。"
   ru: "Укажите Arke, каким файловым менеджером вы пользовались раньше, выберите оформление и расположение вкладок и решите, будет ли Arke открывать ваши папки."
+  uk: Розкажіть Arke, яким файловим менеджером ви користувалися раніше, виберіть вигляд і розташування вкладок, а також чи відкриватиме Arke ваші папки.
   fr: "Indiquez à Arke quel gestionnaire de fichiers vous utilisiez, choisissez une apparence et l'emplacement des onglets, puis décidez si Arke ouvre vos dossiers."
   ko: "이전에 사용하던 파일 관리자를 알려 주고, 모양과 탭 위치를 고르고, Arke에서 폴더를 열지 선택하세요."
   th: "บอก Arke ว่าก่อนหน้านี้คุณใช้โปรแกรมจัดการไฟล์ใด เลือกรูปลักษณ์และตำแหน่งของแท็บ และเลือกว่าจะให้ Arke เปิดโฟลเดอร์ของคุณหรือไม่"
@@ -1207,6 +1306,7 @@ onboarding.whats_new_open:
   pt-BR: "Abrir a página de boas-vindas"
   ja: "ようこそページを開く"
   ru: "Открыть страницу приветствия"
+  uk: Відкрити сторінку вітання
   fr: "Ouvrir la page de bienvenue"
   ko: "시작 페이지 열기"
   th: "เปิดหน้าต้อนรับ"
@@ -1219,6 +1319,7 @@ onboarding.settings_title:
   pt-BR: "Página de boas-vindas"
   ja: "ようこそページ"
   ru: "Страница приветствия"
+  uk: Сторінка вітання
   fr: "Page de bienvenue"
   ko: "시작 페이지"
   th: "หน้าต้อนรับ"
@@ -1231,6 +1332,7 @@ onboarding.settings_desc:
   pt-BR: "De onde você vem, a aparência e como o Arke abre pastas"
   ja: "以前のツール、外観、Arke でフォルダーを開く方法"
   ru: "Чем вы пользовались раньше, оформление и способ открытия папок в Arke"
+  uk: Звідки ви переходите, вигляд і те, як Arke відкриває папки
   fr: "D'où vous venez, l'apparence et la façon dont Arke ouvre les dossiers"
   ko: "이전에 사용하던 도구, 모양, Arke에서 폴더를 여는 방법"
   th: "โปรแกรมที่คุณย้ายมา รูปลักษณ์ และวิธีที่ Arke เปิดโฟลเดอร์"
@@ -1243,6 +1345,7 @@ onboarding.settings_open:
   pt-BR: "Reabrir"
   ja: "もう一度開く"
   ru: "Открыть снова"
+  uk: Відкрити знову
   fr: "Rouvrir"
   ko: "다시 열기"
   th: "เปิดอีกครั้ง"
@@ -1256,6 +1359,7 @@ welcome.lead:
   pt-BR: "Já está configurado como a maioria prefere: clique em Começar. Tudo pode ser mudado depois em Configurações."
   ja: "多くの人に合う設定を選んであります。[始める] を押すだけです。あとから [設定] でいつでも変更できます。"
   ru: "Уже настроено так, как нравится большинству: нажмите «Начать». Все это можно изменить позже в параметрах."
+  uk: "Уже налаштовано так, як подобається більшості: натисніть «Почати». Будь-що можна змінити пізніше в параметрах."
   fr: "Déjà réglé comme la plupart des gens l'aiment : appuyez sur Commencer. Vous pourrez tout modifier plus tard dans les Paramètres."
   ko: "대부분의 사람들이 선호하는 방식으로 이미 설정되어 있습니다. 시작하기를 누르세요. 나중에 설정에서 언제든지 변경할 수 있습니다."
   th: "ตั้งค่าตามที่คนส่วนใหญ่ชอบไว้แล้ว: กด เริ่มต้นใช้งาน คุณเปลี่ยนค่าใดก็ได้ภายหลังในการตั้งค่า"
@@ -1268,6 +1372,7 @@ welcome.start:
   pt-BR: "Começar"
   ja: "始める"
   ru: "Начать"
+  uk: Почати
   fr: "Commencer"
   ko: "시작하기"
   th: "เริ่มต้นใช้งาน"
@@ -1280,6 +1385,7 @@ welcome.customize:
   pt-BR: "Personalizar"
   ja: "カスタマイズ"
   ru: "Настроить"
+  uk: Налаштувати
   fr: "Personnaliser"
   ko: "사용자 지정"
   th: "กำหนดเอง"
@@ -1292,6 +1398,7 @@ welcome.sum_source:
   pt-BR: "Vindo de"
   ja: "以前のツール"
   ru: "Вы пришли из"
+  uk: Перехід з
   fr: "Vous venez de"
   ko: "이전 도구"
   th: "ย้ายมาจาก"
@@ -1304,6 +1411,7 @@ welcome.sum_look:
   pt-BR: "Aparência"
   ja: "外観"
   ru: "Оформление"
+  uk: Вигляд
   fr: "Apparence"
   ko: "모양"
   th: "รูปลักษณ์"
@@ -1316,6 +1424,7 @@ welcome.sum_connect:
   pt-BR: "Abrir pastas"
   ja: "フォルダーを開く"
   ru: "Открытие папок"
+  uk: Відкриття папок
   fr: "Ouverture des dossiers"
   ko: "폴더 열기"
   th: "การเปิดโฟลเดอร์"
@@ -1328,6 +1437,7 @@ welcome.sum_pins:
   pt-BR: "Acesso rápido"
   ja: "クイック アクセス"
   ru: "Быстрый доступ"
+  uk: Швидкий доступ
   fr: "Accès rapide"
   ko: "빠른 실행"
   th: "เข้าถึงด่วน"
@@ -1340,6 +1450,7 @@ welcome.source_arke:
   pt-BR: "O Arke como está"
   ja: "Arke のまま"
   ru: "Arke как есть"
+  uk: Arke як є
   fr: "Arke tel quel"
   ko: "Arke 그대로"
   th: "Arke ตามค่าเดิม"
@@ -1352,6 +1463,7 @@ welcome.source_keep:
   pt-BR: "As configurações do Arke ficam como estão."
   ja: "Arke の設定はそのままです。"
   ru: "Параметры Arke остаются как есть."
+  uk: Параметри Arke залишаться без змін.
   fr: "Les paramètres d'Arke restent inchangés."
   ko: "Arke의 설정은 그대로 유지됩니다."
   th: "การตั้งค่าของ Arke จะไม่เปลี่ยนแปลง"
@@ -1364,6 +1476,7 @@ welcome.source_sub_one:
   pt-BR: "1 configuração fica como funciona lá"
   ja: "%{count} 個の設定をそのツールに合わせます"
   ru: "1 параметр настроен так, как это работает там"
+  uk: 1 параметр налаштовано так, як у попередній програмі
   fr: "1 paramètre est réglé comme dans ce programme"
   ko: "설정 1개를 해당 도구에 맞춥니다"
   th: "ตั้งค่า 1 รายการให้ทำงานแบบเดียวกับที่นั่น"
@@ -1376,6 +1489,7 @@ welcome.source_sub_other:
   pt-BR: "%{count} configurações ficam como funciona lá"
   ja: "%{count} 個の設定をそのツールに合わせます"
   ru: "Параметров, настроенных так, как это работает там: %{count}"
+  uk: "Параметрів налаштовано так, як у попередній програмі: %{count}"
   fr: "%{count} paramètres sont réglés comme dans ce programme"
   ko: "설정 %{count}개를 해당 도구에 맞춥니다"
   th: "ตั้งค่า %{count} รายการให้ทำงานแบบเดียวกับที่นั่น"
@@ -1388,6 +1502,7 @@ welcome.pins_nothing:
   pt-BR: "Nenhuma pasta para trazer"
   ja: "取り込むフォルダーはありません"
   ru: "Нет папок для переноса"
+  uk: Немає папок для перенесення
   fr: "Aucun dossier à importer"
   ko: "가져올 폴더가 없습니다"
   th: "ไม่มีโฟลเดอร์ให้นำเข้า"
@@ -1400,6 +1515,7 @@ welcome.pins_value_one:
   pt-BR: "Trazer 1 pasta fixada para os favoritos"
   ja: "ピン留めしたフォルダー %{count} 個をお気に入りに取り込む"
   ru: "Перенести 1 закрепленную папку в избранное"
+  uk: Додати 1 закріплену папку до обраного
   fr: "Importer 1 dossier épinglé dans vos favoris"
   ko: "고정된 폴더 1개를 즐겨찾기로 가져오기"
   th: "นำโฟลเดอร์ที่ปักหมุด 1 โฟลเดอร์เข้าสู่รายการโปรด"
@@ -1412,6 +1528,7 @@ welcome.pins_value_other:
   pt-BR: "Trazer %{count} pastas fixadas para os favoritos"
   ja: "ピン留めしたフォルダー %{count} 個をお気に入りに取り込む"
   ru: "Перенести закрепленные папки в избранное: %{count}"
+  uk: "Додати закріплених папок до обраного: %{count}"
   fr: "Importer %{count} dossiers épinglés dans vos favoris"
   ko: "고정된 폴더 %{count}개를 즐겨찾기로 가져오기"
   th: "นำโฟลเดอร์ที่ปักหมุด %{count} โฟลเดอร์เข้าสู่รายการโปรด"
@@ -1424,6 +1541,7 @@ welcome.pins_sub:
   pt-BR: "%{names}. O Explorador fica como está."
   ja: "%{names}。エクスプローラーは変更しません。"
   ru: "%{names}. Проводник остается как есть."
+  uk: "%{names}. Провідник залишиться без змін."
   fr: "%{names}. L'Explorateur de fichiers reste tel quel."
   ko: "%{names}. 파일 탐색기는 그대로 유지됩니다."
   th: "%{names} File Explorer จะไม่เปลี่ยนแปลง"
@@ -1436,6 +1554,7 @@ welcome.pins_sub_linux:
   pt-BR: "%{names}. O gerenciador de arquivos fica como está."
   ja: "%{names}。ファイル マネージャーは変更しません。"
   ru: "%{names}. Файловый менеджер остается как есть."
+  uk: "%{names}. Файловий менеджер залишиться без змін."
   fr: "%{names}. Le gestionnaire de fichiers reste tel quel."
   ko: "%{names}. 파일 관리자는 그대로 유지됩니다."
   th: "%{names} ตัวจัดการไฟล์จะยังคงเหมือนเดิม"
@@ -1448,6 +1567,7 @@ welcome.sum_pins_linux:
   pt-BR: "Marcadores"
   ja: "ブックマーク"
   ru: "Закладки"
+  uk: Закладки
   fr: "Signets"
   ko: "북마크"
   th: "บุ๊กมาร์ก"
@@ -1460,6 +1580,7 @@ welcome.will_title:
   pt-BR: "Começar vai:"
   ja: "[始める] で次のようになります:"
   ru: "При нажатии «Начать»:"
+  uk: "Після натискання «Почати»:"
   fr: "« Commencer » va :"
   ko: "시작하기를 누르면:"
   th: "เมื่อกด เริ่มต้นใช้งาน จะ:"
@@ -1472,6 +1593,7 @@ welcome.will_nothing:
   pt-BR: "Começar não muda nada: todas as configurações ficam como estão."
   ja: "[始める] を押しても設定は何も変わりません。"
   ru: "«Начать» ничего не изменит: все параметры остаются как есть."
+  uk: "«Почати» нічого не змінить: усі параметри залишаться без змін."
   fr: "« Commencer » ne change rien : chaque paramètre reste tel quel."
   ko: "시작하기를 눌러도 아무것도 바뀌지 않습니다. 모든 설정이 그대로 유지됩니다."
   th: "เริ่มต้นใช้งานไม่เปลี่ยนแปลงอะไร: ทุกการตั้งค่าจะคงเดิม"
@@ -1484,6 +1606,7 @@ welcome.will_preset_one:
   pt-BR: "Ajustar 1 configuração como o %{program} funciona"
   ja: "%{count} 個の設定を %{program} に合わせる"
   ru: "Будет настроен 1 параметр так, как работает %{program}"
+  uk: Налаштувати 1 параметр так, як працює %{program}
   fr: "Régler 1 paramètre comme le fait %{program}"
   ko: "설정 1개를 %{program}에 맞추기"
   th: "ตั้งค่า 1 รายการให้ทำงานแบบ %{program}"
@@ -1496,6 +1619,7 @@ welcome.will_preset_other:
   pt-BR: "Ajustar %{count} configurações como o %{program} funciona"
   ja: "%{count} 個の設定を %{program} に合わせる"
   ru: "Будут настроены параметры (%{count}) так, как работает %{program}"
+  uk: "Налаштувати параметрів так, як працює %{program}: %{count}"
   fr: "Régler %{count} paramètres comme le fait %{program}"
   ko: "설정 %{count}개를 %{program}에 맞추기"
   th: "ตั้งค่า %{count} รายการให้ทำงานแบบ %{program}"
@@ -1508,6 +1632,7 @@ welcome.will_setting:
   pt-BR: "%{name}: %{value}"
   ja: "%{name}: %{value}"
   ru: "%{name}: %{value}"
+  uk: "%{name}: %{value}"
   fr: "%{name} : %{value}"
   ko: "%{name}: %{value}"
   th: "%{name}: %{value}"
@@ -1520,6 +1645,7 @@ welcome.will_pins_one:
   pt-BR: "Adicionar 1 pasta aos favoritos"
   ja: "%{count} 個のフォルダーをお気に入りに追加する"
   ru: "В избранное будет добавлена 1 папка"
+  uk: Додати 1 папку до обраного
   fr: "Ajouter 1 dossier à vos favoris"
   ko: "폴더 1개를 즐겨찾기에 추가"
   th: "เพิ่ม 1 โฟลเดอร์ในรายการโปรดของคุณ"
@@ -1532,6 +1658,7 @@ welcome.will_pins_other:
   pt-BR: "Adicionar %{count} pastas aos favoritos"
   ja: "%{count} 個のフォルダーをお気に入りに追加する"
   ru: "В избранное будут добавлены папки: %{count}"
+  uk: "Додати папок до обраного: %{count}"
   fr: "Ajouter %{count} dossiers à vos favoris"
   ko: "폴더 %{count}개를 즐겨찾기에 추가"
   th: "เพิ่ม %{count} โฟลเดอร์ในรายการโปรดของคุณ"
@@ -1544,6 +1671,7 @@ welcome.tip:
   pt-BR: "Você pode abrir a página de boas-vindas de novo em Configurações › Sobre e atualizações."
   ja: "ようこそページは [設定] › [バージョン情報と更新] からもう一度開けます。"
   ru: "Страницу приветствия можно открыть снова: Параметры › О программе и обновления."
+  uk: Ви можете знову відкрити сторінку вітання в розділі «Параметри › Про програму та оновлення».
   fr: "Vous pouvez rouvrir la page de bienvenue dans Paramètres › À propos et mises à jour."
   ko: "시작 페이지는 설정 › 정보 및 업데이트에서 다시 열 수 있습니다."
   th: "คุณเปิดหน้าต้อนรับอีกครั้งได้ใน การตั้งค่า › เกี่ยวกับและการอัปเดต"

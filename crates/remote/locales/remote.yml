@@ -8,6 +8,7 @@ remote.no_host:
   pt-BR: Não foi possível encontrar o servidor %{host}
   ja: サーバー %{host} が見つかりません
   ru: "Не удается найти сервер %{host}"
+  uk: Не вдалося знайти сервер %{host}
   fr: "Serveur %{host} introuvable"
   ko: "서버 %{host}을(를) 찾을 수 없습니다"
   th: "ไม่พบเซิร์ฟเวอร์ %{host}"
@@ -20,6 +21,7 @@ remote.unreachable:
   pt-BR: Não foi possível conectar a %{host}; verifique o endereço e a porta
   ja: "%{host} に接続できません。アドレスとポートを確認してください"
   ru: "Не удается подключиться к %{host}; проверьте адрес и порт"
+  uk: Не вдалося під’єднатися до %{host}; перевірте адресу та порт
   fr: "Impossible de se connecter à %{host} ; vérifiez l'adresse et le port"
   ko: "%{host}에 연결할 수 없습니다. 주소와 포트를 확인하세요"
   th: "เชื่อมต่อ %{host} ไม่ได้ ตรวจสอบที่อยู่และพอร์ต"
@@ -32,6 +34,7 @@ remote.elsewhere:
   pt-BR: "O servidor encaminha isto para outro servidor, %{host}"
   ja: "サーバーがこれを別のサーバー %{host} に転送しています"
   ru: "Сервер перенаправляет это на другой сервер, %{host}"
+  uk: Сервер переспрямовує це на інший сервер, %{host}
   fr: "Le serveur renvoie ceci vers un autre serveur, %{host}"
   ko: "서버가 이것을 다른 서버 %{host}(으)로 보냅니다"
   th: "เซิร์ฟเวอร์ส่งต่อรายการนี้ไปยังเซิร์ฟเวอร์อื่น %{host}"
@@ -44,6 +47,7 @@ remote.timeout:
   pt-BR: O servidor não está respondendo
   ja: サーバーが応答しません
   ru: "Сервер не отвечает"
+  uk: Сервер не відповідає
   fr: "Le serveur ne répond pas"
   ko: "서버가 응답하지 않습니다"
   th: "เซิร์ฟเวอร์ไม่ตอบสนอง"
@@ -56,6 +60,7 @@ remote.lost:
   pt-BR: A conexão com o servidor foi perdida
   ja: サーバーとの接続が切断されました
   ru: "Подключение к серверу потеряно"
+  uk: З’єднання із сервером втрачено
   fr: "La connexion au serveur a été perdue"
   ko: "서버와의 연결이 끊어졌습니다"
   th: "การเชื่อมต่อกับเซิร์ฟเวอร์ขาดหาย"
@@ -68,6 +73,7 @@ remote.needs_login:
   pt-BR: É preciso entrar neste servidor
   ja: このサーバーにサインインする必要があります
   ru: "Нужно войти на этот сервер"
+  uk: Потрібно ввійти на цей сервер
   fr: "Vous devez vous connecter à ce serveur"
   ko: "이 서버에 로그인해야 합니다"
   th: "คุณต้องลงชื่อเข้าใช้เซิร์ฟเวอร์นี้"
@@ -80,6 +86,7 @@ remote.login_failed:
   pt-BR: O nome de usuário ou a senha está incorreto
   ja: ユーザー名またはパスワードが正しくありません
   ru: "Неверное имя пользователя или пароль"
+  uk: Неправильне ім’я користувача або пароль
   fr: "Le nom d'utilisateur ou le mot de passe est incorrect"
   ko: "사용자 이름 또는 암호가 올바르지 않습니다"
   th: "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
@@ -92,6 +99,7 @@ remote.host_unknown:
   pt-BR: Primeira conexão com este servidor. Confirme que a impressão digital da chave é %{fingerprint}
   ja: このサーバーへの初回接続です。キーのフィンガープリントが %{fingerprint} であることを確認してください
   ru: "Первое подключение к этому серверу. Убедитесь, что отпечаток его ключа — %{fingerprint}"
+  uk: Перше підключення до цього сервера. Перевірте, що відбиток його ключа — %{fingerprint}
   fr: "Première connexion à ce serveur. Vérifiez que l'empreinte de sa clé est %{fingerprint}"
   ko: "이 서버에 처음 연결합니다. 키 지문이 %{fingerprint}인지 확인하세요"
   th: "การเชื่อมต่อเซิร์ฟเวอร์นี้ครั้งแรก ตรวจสอบว่าลายนิ้วมือคีย์คือ %{fingerprint}"
@@ -104,6 +112,7 @@ remote.host_changed:
   pt-BR: A chave de %{host} mudou. Alguém pode estar interceptando a conexão; o Arke não se conectou
   ja: "%{host} のキーが変更されました。接続が傍受されている可能性があるため、Arke は接続しませんでした"
   ru: "Ключ %{host} изменился. Возможно, кто-то перехватывает подключение; Arke не подключился"
+  uk: Ключ сервера %{host} змінився. Можливе перехоплення з’єднання; Arke не підключився
   fr: "La clé de %{host} a changé. Quelqu'un intercepte peut-être la connexion ; Arke ne s'est pas connecté"
   ko: "%{host}의 키가 변경되었습니다. 누군가 연결을 가로채고 있을 수 있으므로 Arke는 연결하지 않았습니다"
   th: "คีย์ของ %{host} เปลี่ยนไป อาจมีผู้แอบดักการเชื่อมต่อ Arke จึงไม่ได้เชื่อมต่อ"
@@ -116,6 +125,7 @@ remote.insecure:
   pt-BR: A senha iria sem criptografia por http; entre para permitir
   ja: パスワードが http で暗号化されずに送信されます。許可するにはサインインしてください
   ru: "Пароль будет передан в незашифрованном виде по http; войдите, чтобы разрешить это"
+  uk: Пароль буде передано незашифрованим через http; увійдіть, щоб дозволити це
   fr: "Le mot de passe passerait non chiffré via http ; connectez-vous pour l'autoriser"
   ko: "암호가 http를 통해 암호화되지 않은 상태로 전송됩니다. 허용하려면 로그인하세요"
   th: "รหัสผ่านจะถูกส่งผ่าน http โดยไม่เข้ารหัส ลงชื่อเข้าใช้เพื่ออนุญาต"
@@ -128,6 +138,7 @@ remote.bad_key:
   pt-BR: "Não foi possível usar o arquivo de chave: %{reason}"
   ja: "キー ファイルを使用できません: %{reason}"
   ru: "Не удается использовать файл ключа: %{reason}"
+  uk: "Не вдалося використати файл ключа: %{reason}"
   fr: "Impossible d'utiliser le fichier de clé : %{reason}"
   ko: "키 파일을 사용할 수 없습니다: %{reason}"
   th: "ใช้ไฟล์คีย์ไม่ได้: %{reason}"
@@ -140,6 +151,7 @@ remote.not_found:
   pt-BR: O item não foi encontrado no servidor
   ja: サーバー上に項目が見つかりません
   ru: "Элемент не найден на сервере"
+  uk: Елемент не знайдено на сервері
   fr: "Élément introuvable sur le serveur"
   ko: "서버에서 항목을 찾을 수 없습니다"
   th: "ไม่พบรายการบนเซิร์ฟเวอร์"
@@ -152,6 +164,7 @@ remote.denied:
   pt-BR: O servidor negou o acesso
   ja: サーバーがアクセスを拒否しました
   ru: "Сервер отказал в доступе"
+  uk: Сервер відмовив у доступі
   fr: "Le serveur a refusé l'accès"
   ko: "서버가 액세스를 거부했습니다"
   th: "เซิร์ฟเวอร์ปฏิเสธการเข้าถึง"
@@ -164,6 +177,7 @@ remote.exists:
   pt-BR: Já existe um item com esse nome
   ja: その名前の項目が既に存在します
   ru: "Элемент с таким именем уже существует"
+  uk: Елемент із таким іменем уже існує
   fr: "Un élément portant ce nom existe déjà"
   ko: "이름이 같은 항목이 이미 있습니다"
   th: "มีรายการชื่อนี้อยู่แล้ว"
@@ -176,6 +190,7 @@ remote.too_large:
   pt-BR: Grande demais para visualizar a partir do servidor
   ja: 大きすぎてサーバーからプレビューできません
   ru: "Слишком большой для предварительного просмотра с сервера"
+  uk: Завеликий розмір для перегляду з сервера
   fr: "Trop volumineux pour un aperçu depuis le serveur"
   ko: "너무 커서 서버에서 미리 볼 수 없습니다"
   th: "ใหญ่เกินกว่าจะแสดงตัวอย่างจากเซิร์ฟเวอร์"
@@ -188,6 +203,7 @@ remote.cancelled:
   pt-BR: Cancelado
   ja: キャンセルしました
   ru: "Отменено"
+  uk: Скасовано
   fr: "Annulé"
   ko: "취소됨"
   th: "ยกเลิกแล้ว"
@@ -200,6 +216,7 @@ remote.server:
   pt-BR: "O servidor relatou um erro: %{reason}"
   ja: "サーバーがエラーを報告しました: %{reason}"
   ru: "Сервер сообщил об ошибке: %{reason}"
+  uk: "Сервер повідомив про помилку: %{reason}"
   fr: "Le serveur a signalé une erreur : %{reason}"
   ko: "서버에서 오류가 보고되었습니다: %{reason}"
   th: "เซิร์ฟเวอร์รายงานข้อผิดพลาด: %{reason}"
@@ -212,6 +229,7 @@ remote.cert:
   pt-BR: O certificado do servidor não é confiável
   ja: サーバーの証明書は信頼されていません
   ru: "Сертификат сервера не является доверенным"
+  uk: Сертифікат сервера не є довіреним
   fr: "Le certificat du serveur n'est pas approuvé"
   ko: "서버의 인증서를 신뢰할 수 없습니다"
   th: "ใบรับรองของเซิร์ฟเวอร์ไม่น่าเชื่อถือ"
@@ -224,6 +242,7 @@ remote.read_only:
   pt-BR: Por enquanto o Arke só consegue ler de celulares
   ja: 現在、Arke はスマートフォンからの読み取りにのみ対応しています
   ru: "Пока Arke может только читать данные с телефонов"
+  uk: Зараз Arke може лише читати дані з телефонів
   fr: "Arke ne peut que lire depuis les téléphones pour l'instant"
   ko: "현재 Arke는 휴대폰에서 읽기만 지원합니다"
   th: "ตอนนี้ Arke อ่านจากโทรศัพท์ได้อย่างเดียว"
@@ -236,6 +255,7 @@ remote.locked:
   pt-BR: O celular negou o acesso. Desbloqueie-o e escolha Transferência de arquivos nele
   ja: スマートフォンがアクセスを拒否しました。ロックを解除し、スマートフォンで「ファイル転送」を選んでください
   ru: "Телефон отказал в доступе. Разблокируйте его и выберите на нем «Передача файлов»"
+  uk: Телефон заборонив доступ. Розблокуйте його та виберіть на ньому передавання файлів
   fr: "Le téléphone a refusé l'accès. Déverrouillez-le et choisissez Transfert de fichiers dessus"
   ko: "휴대폰이 액세스를 거부했습니다. 잠금을 해제하고 휴대폰에서 '파일 전송'을 선택하세요"
   th: "โทรศัพท์ปฏิเสธการเข้าถึง ปลดล็อกแล้วเลือก \"การถ่ายโอนไฟล์\" บนโทรศัพท์"
@@ -248,6 +268,7 @@ remote.device_gone:
   pt-BR: O dispositivo foi desconectado
   ja: デバイスの接続が切れました
   ru: "Устройство было отключено"
+  uk: Пристрій від’єднано
   fr: "L'appareil a été déconnecté"
   ko: "장치 연결이 끊어졌습니다"
   th: "อุปกรณ์ถูกตัดการเชื่อมต่อ"

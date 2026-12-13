@@ -9,6 +9,7 @@ type.folder:
   pt-BR: Pasta
   ja: ファイル フォルダー
   ru: "Папка с файлами"
+  uk: Папка
   fr: "Dossier de fichiers"
   ko: "파일 폴더"
   th: "โฟลเดอร์"
@@ -21,6 +22,7 @@ type.folder_link:
   pt-BR: Atalho de pasta
   ja: フォルダー ショートカット
   ru: "Ярлык папки"
+  uk: Ярлик папки
   fr: "Raccourci de dossier"
   ko: "폴더 바로 가기"
   th: "ทางลัดโฟลเดอร์"
@@ -33,6 +35,7 @@ type.file:
   pt-BR: Arquivo
   ja: ファイル
   ru: "Файл"
+  uk: Файл
   fr: "Fichier"
   ko: "파일"
   th: "ไฟล์"
@@ -45,6 +48,7 @@ type.ext_file:
   pt-BR: Arquivo %{ext}
   ja: "%{ext} ファイル"
   ru: "Файл «%{ext}»"
+  uk: Файл %{ext}
   fr: "Fichier %{ext}"
   ko: "%{ext} 파일"
   th: "ไฟล์ %{ext}"
@@ -57,6 +61,7 @@ type.text:
   pt-BR: Documento de Texto
   ja: テキスト ドキュメント
   ru: "Текстовый документ"
+  uk: Текстовий документ
   fr: "Document texte"
   ko: "텍스트 문서"
   th: "เอกสารข้อความ"
@@ -69,6 +74,7 @@ type.markdown:
   pt-BR: Documento Markdown
   ja: Markdown ドキュメント
   ru: "Документ Markdown"
+  uk: Документ Markdown
   fr: "Document Markdown"
   ko: "Markdown 문서"
   th: "เอกสาร Markdown"
@@ -81,6 +87,7 @@ type.exe:
   pt-BR: Aplicativo
   ja: アプリケーション
   ru: "Приложение"
+  uk: Програма
   fr: "Application"
   ko: "응용 프로그램"
   th: "แอปพลิเคชัน"
@@ -93,6 +100,7 @@ type.msi:
   pt-BR: Windows Installer
   ja: Windows インストーラー
   ru: "Windows Installer"
+  uk: Інсталятор Windows
   fr: "Windows Installer"
   ko: "Windows Installer"
   th: "Windows Installer"
@@ -105,6 +113,7 @@ type.dll:
   pt-BR: Extensão de aplicativo
   ja: アプリケーションの拡張
   ru: "Расширение приложения"
+  uk: Розширення програми
   fr: "Extension de l'application"
   ko: "응용 프로그램 확장"
   th: "ส่วนขยายแอปพลิเคชัน"
@@ -117,6 +126,7 @@ type.lnk:
   pt-BR: Atalho
   ja: ショートカット
   ru: "Ярлык"
+  uk: Ярлик
   fr: "Raccourci"
   ko: "바로 가기"
   th: "ทางลัด"
@@ -129,6 +139,7 @@ type.url:
   pt-BR: Atalho da Internet
   ja: インターネット ショートカット
   ru: "Интернет-ярлык"
+  uk: Інтернет-ярлик
   fr: "Raccourci Internet"
   ko: "인터넷 바로 가기"
   th: "ทางลัดอินเทอร์เน็ต"
@@ -141,6 +152,7 @@ type.batch:
   pt-BR: Arquivo em lotes
   ja: バッチ ファイル
   ru: "Пакетный файл"
+  uk: Пакетний файл
   fr: "Fichier de commandes"
   ko: "배치 파일"
   th: "ไฟล์แบตช์"
@@ -153,6 +165,7 @@ type.ps1:
   pt-BR: Script do PowerShell
   ja: PowerShell スクリプト
   ru: "Сценарий PowerShell"
+  uk: Сценарій PowerShell
   fr: "Script PowerShell"
   ko: "PowerShell 스크립트"
   th: "สคริปต์ PowerShell"
@@ -165,6 +178,7 @@ type.zip:
   pt-BR: Arquivo compactado ZIP
   ja: ZIP アーカイブ
   ru: "Архив ZIP"
+  uk: Архів ZIP
   fr: "Archive ZIP"
   ko: "ZIP 압축 파일"
   th: "ไฟล์บีบอัด ZIP"
@@ -177,6 +191,7 @@ type.7z:
   pt-BR: Arquivo compactado 7-Zip
   ja: 7-Zip アーカイブ
   ru: "Архив 7-Zip"
+  uk: Архів 7-Zip
   fr: "Archive 7-Zip"
   ko: "7-Zip 압축 파일"
   th: "ไฟล์บีบอัด 7-Zip"
@@ -189,6 +204,7 @@ type.rar:
   pt-BR: Arquivo compactado RAR
   ja: RAR アーカイブ
   ru: "Архив RAR"
+  uk: Архів RAR
   fr: "Archive RAR"
   ko: "RAR 압축 파일"
   th: "ไฟล์บีบอัด RAR"
@@ -201,6 +217,7 @@ type.jpeg:
   pt-BR: Imagem JPEG
   ja: JPEG 画像
   ru: "Изображение JPEG"
+  uk: Зображення JPEG
   fr: "Image JPEG"
   ko: "JPEG 이미지"
   th: "รูปภาพ JPEG"
@@ -213,6 +230,7 @@ type.png:
   pt-BR: Imagem PNG
   ja: PNG 画像
   ru: "Изображение PNG"
+  uk: Зображення PNG
   fr: "Image PNG"
   ko: "PNG 이미지"
   th: "รูปภาพ PNG"
@@ -225,6 +243,7 @@ type.gif:
   pt-BR: Imagem GIF
   ja: GIF 画像
   ru: "Изображение GIF"
+  uk: Зображення GIF
   fr: "Image GIF"
   ko: "GIF 이미지"
   th: "รูปภาพ GIF"
@@ -237,6 +256,7 @@ type.webp:
   pt-BR: Imagem WebP
   ja: WebP 画像
   ru: "Изображение WebP"
+  uk: Зображення WebP
   fr: "Image WebP"
   ko: "WebP 이미지"
   th: "รูปภาพ WebP"
@@ -249,6 +269,7 @@ type.svg:
   pt-BR: Imagem SVG
   ja: SVG 画像
   ru: "Изображение SVG"
+  uk: Зображення SVG
   fr: "Image SVG"
   ko: "SVG 이미지"
   th: "รูปภาพ SVG"
@@ -261,6 +282,7 @@ type.ico:
   pt-BR: Ícone
   ja: アイコン
   ru: "Значок"
+  uk: Значок
   fr: "Icône"
   ko: "아이콘"
   th: "ไอคอน"
@@ -273,6 +295,7 @@ type.mp3:
   pt-BR: Áudio MP3
   ja: MP3 オーディオ
   ru: "Аудио MP3"
+  uk: Аудіо MP3
   fr: "Audio MP3"
   ko: "MP3 오디오"
   th: "เสียง MP3"
@@ -285,6 +308,7 @@ type.wav:
   pt-BR: Áudio WAV
   ja: WAV オーディオ
   ru: "Аудио WAV"
+  uk: Аудіо WAV
   fr: "Audio WAV"
   ko: "WAV 오디오"
   th: "เสียง WAV"
@@ -297,6 +321,7 @@ type.flac:
   pt-BR: Áudio FLAC
   ja: FLAC オーディオ
   ru: "Аудио FLAC"
+  uk: Аудіо FLAC
   fr: "Audio FLAC"
   ko: "FLAC 오디오"
   th: "เสียง FLAC"
@@ -309,6 +334,7 @@ type.mp4:
   pt-BR: Vídeo MP4
   ja: MP4 ビデオ
   ru: "Видео MP4"
+  uk: Відео MP4
   fr: "Vidéo MP4"
   ko: "MP4 비디오"
   th: "วิดีโอ MP4"
@@ -321,6 +347,7 @@ type.mkv:
   pt-BR: Vídeo MKV
   ja: MKV ビデオ
   ru: "Видео MKV"
+  uk: Відео MKV
   fr: "Vidéo MKV"
   ko: "MKV 비디오"
   th: "วิดีโอ MKV"
@@ -333,6 +360,7 @@ type.mov:
   pt-BR: Vídeo QuickTime
   ja: QuickTime ビデオ
   ru: "Видео QuickTime"
+  uk: Відео QuickTime
   fr: "Vidéo QuickTime"
   ko: "QuickTime 비디오"
   th: "วิดีโอ QuickTime"
@@ -345,6 +373,7 @@ type.pdf:
   pt-BR: Documento PDF
   ja: PDF ドキュメント
   ru: "Документ PDF"
+  uk: Документ PDF
   fr: "Document PDF"
   ko: "PDF 문서"
   th: "เอกสาร PDF"
@@ -357,6 +386,7 @@ type.word:
   pt-BR: Documento do Word
   ja: Word ドキュメント
   ru: "Документ Word"
+  uk: Документ Word
   fr: "Document Word"
   ko: "Word 문서"
   th: "เอกสาร Word"
@@ -369,6 +399,7 @@ type.excel:
   pt-BR: Planilha do Excel
   ja: Excel ワークシート
   ru: "Таблица Excel"
+  uk: Таблиця Excel
   fr: "Feuille de calcul Excel"
   ko: "Excel 워크시트"
   th: "สเปรดชีต Excel"
@@ -381,6 +412,7 @@ type.powerpoint:
   pt-BR: Apresentação do PowerPoint
   ja: PowerPoint プレゼンテーション
   ru: "Презентация PowerPoint"
+  uk: Презентація PowerPoint
   fr: "Présentation PowerPoint"
   ko: "PowerPoint 프레젠테이션"
   th: "งานนำเสนอ PowerPoint"
@@ -393,6 +425,7 @@ type.csv:
   pt-BR: Arquivo CSV
   ja: CSV ファイル
   ru: "Файл CSV"
+  uk: Файл CSV
   fr: "Fichier CSV"
   ko: "CSV 파일"
   th: "ไฟล์ CSV"
@@ -405,6 +438,7 @@ type.json:
   pt-BR: Arquivo JSON
   ja: JSON ファイル
   ru: "Файл JSON"
+  uk: Файл JSON
   fr: "Fichier JSON"
   ko: "JSON 파일"
   th: "ไฟล์ JSON"
@@ -417,6 +451,7 @@ type.xml:
   pt-BR: Arquivo XML
   ja: XML ファイル
   ru: "Файл XML"
+  uk: Файл XML
   fr: "Fichier XML"
   ko: "XML 파일"
   th: "ไฟล์ XML"
@@ -429,6 +464,7 @@ type.html:
   pt-BR: Documento HTML
   ja: HTML ドキュメント
   ru: "Документ HTML"
+  uk: Документ HTML
   fr: "Document HTML"
   ko: "HTML 문서"
   th: "เอกสาร HTML"
@@ -441,6 +477,7 @@ type.rust:
   pt-BR: Código-fonte Rust
   ja: Rust ソース
   ru: "Исходный код Rust"
+  uk: Код Rust
   fr: "Source Rust"
   ko: "Rust 소스"
   th: "ซอร์สโค้ด Rust"
@@ -453,6 +490,7 @@ type.python:
   pt-BR: Código-fonte Python
   ja: Python ソース
   ru: "Исходный код Python"
+  uk: Код Python
   fr: "Source Python"
   ko: "Python 소스"
   th: "ซอร์สโค้ด Python"
@@ -465,6 +503,7 @@ type.javascript:
   pt-BR: Arquivo JavaScript
   ja: JavaScript ファイル
   ru: "Файл JavaScript"
+  uk: Файл JavaScript
   fr: "Fichier JavaScript"
   ko: "JavaScript 파일"
   th: "ไฟล์ JavaScript"
@@ -477,6 +516,7 @@ type.typescript:
   pt-BR: Arquivo TypeScript
   ja: TypeScript ファイル
   ru: "Файл TypeScript"
+  uk: Файл TypeScript
   fr: "Fichier TypeScript"
   ko: "TypeScript 파일"
   th: "ไฟล์ TypeScript"
@@ -489,6 +529,7 @@ type.toml:
   pt-BR: Arquivo TOML
   ja: TOML ファイル
   ru: "Файл TOML"
+  uk: Файл TOML
   fr: "Fichier TOML"
   ko: "TOML 파일"
   th: "ไฟล์ TOML"
@@ -501,6 +542,7 @@ type.yaml:
   pt-BR: Arquivo YAML
   ja: YAML ファイル
   ru: "Файл YAML"
+  uk: Файл YAML
   fr: "Fichier YAML"
   ko: "YAML 파일"
   th: "ไฟล์ YAML"
@@ -513,6 +555,7 @@ type.iso:
   pt-BR: Imagem de disco
   ja: ディスク イメージ
   ru: "Образ диска"
+  uk: Образ диска
   fr: "Image disque"
   ko: "디스크 이미지"
   th: "อิมเมจดิสก์"
@@ -526,6 +569,7 @@ name.empty:
   pt-BR: O nome não pode ficar vazio
   ja: 名前を空にすることはできません
   ru: "Имя не может быть пустым"
+  uk: Ім’я не може бути порожнім
   fr: "Le nom ne peut pas être vide"
   ko: "이름을 비워 둘 수 없습니다"
   th: "ชื่อต้องไม่ว่างเปล่า"
@@ -538,6 +582,7 @@ name.bad_chars:
   pt-BR: "Um nome não pode conter nenhum destes caracteres: \\ / : * ? \" < > |"
   ja: "名前に次の文字は使えません: \\ / : * ? \" < > |"
   ru: "Имя не может содержать ни один из следующих знаков: \\ / : * ? \" < > |"
+  uk: "Ім’я не може містити жодного з цих символів: \\ / : * ? \" < > |"
   fr: "Un nom ne peut contenir aucun des caractères suivants : \\ / : * ? \" < > |"
   ko: "이름에 다음 문자를 사용할 수 없습니다: \\ / : * ? \" < > |"
   th: 'ชื่อต้องไม่มีอักขระเหล่านี้: \ / : * ? " < > |'
@@ -550,6 +595,7 @@ name.trailing:
   pt-BR: Um nome não pode terminar com ponto ou espaço
   ja: 名前の末尾にピリオドやスペースは使えません
   ru: "Имя не может заканчиваться точкой или пробелом"
+  uk: Ім’я не може закінчуватися крапкою або пробілом
   fr: "Un nom ne peut pas se terminer par un point ou un espace"
   ko: "이름은 마침표나 공백으로 끝날 수 없습니다"
   th: "ชื่อต้องไม่ลงท้ายด้วยจุดหรือช่องว่าง"
@@ -562,6 +608,7 @@ name.too_long:
   pt-BR: O nome é longo demais
   ja: 名前が長すぎます
   ru: "Имя слишком длинное"
+  uk: Ім’я задовге
   fr: "Le nom est trop long"
   ko: "이름이 너무 깁니다"
   th: "ชื่อยาวเกินไป"
@@ -574,6 +621,7 @@ name.reserved:
   pt-BR: Este nome é reservado pelo Windows
   ja: この名前は Windows で予約されています
   ru: "Это имя зарезервировано Windows"
+  uk: Це ім’я зарезервовано Windows
   fr: "Ce nom est réservé par Windows"
   ko: "이 이름은 Windows에서 예약되어 있습니다"
   th: "ชื่อนี้ถูกสงวนไว้โดย Windows"
@@ -587,6 +635,7 @@ io.internal:
   pt-BR: Erro interno (registrado); por favor, relate-o
   ja: 内部エラー（ログに記録済み）。報告してください
   ru: "Внутренняя ошибка (записана в журнал); сообщите о ней"
+  uk: Внутрішня помилка (записано в журнал); повідомте про неї
   fr: "Erreur interne (journalisée) ; merci de la signaler"
   ko: "내부 오류가 발생했습니다(로그에 기록됨). 보고해 주세요"
   th: "เกิดข้อผิดพลาดภายใน (บันทึกไว้แล้ว) โปรดรายงาน"
@@ -599,6 +648,7 @@ io.not_found:
   pt-BR: Este local não foi encontrado
   ja: この場所が見つかりません
   ru: "Это расположение не найдено"
+  uk: Це розташування не знайдено
   fr: "Cet emplacement est introuvable"
   ko: "이 위치를 찾을 수 없습니다"
   th: "ไม่พบตำแหน่งนี้"
@@ -611,6 +661,7 @@ io.denied:
   pt-BR: Acesso negado
   ja: アクセスが拒否されました
   ru: "Отказано в доступе"
+  uk: Доступ заборонено
   fr: "Accès refusé"
   ko: "액세스가 거부되었습니다"
   th: "การเข้าถึงถูกปฏิเสธ"
@@ -623,6 +674,7 @@ io.not_dir:
   pt-BR: Isto não é uma pasta
   ja: フォルダーではありません
   ru: "Это не папка"
+  uk: Це не папка
   fr: "Ce n'est pas un dossier"
   ko: "폴더가 아닙니다"
   th: "นี่ไม่ใช่โฟลเดอร์"
@@ -635,6 +687,7 @@ io.too_large:
   pt-BR: O arquivo é grande demais
   ja: ファイルが大きすぎます
   ru: "Файл слишком большой"
+  uk: Файл завеликий
   fr: "Le fichier est trop volumineux"
   ko: "파일이 너무 큽니다"
   th: "ไฟล์ใหญ่เกินไป"
@@ -648,6 +701,7 @@ archive.folder_fallback:
   pt-BR: Extraído
   ja: 展開済み
   ru: "Извлечено"
+  uk: Розпаковано
   fr: "Extrait"
   ko: "압축 해제됨"
   th: "แตกไฟล์แล้ว"
@@ -660,6 +714,7 @@ archive.exists:
   pt-BR: "%{path} já existe"
   ja: "%{path} は既に存在します"
   ru: "%{path} уже существует"
+  uk: "%{path} уже існує"
   fr: "%{path} existe déjà"
   ko: "%{path}이(가) 이미 있습니다"
   th: "มี %{path} อยู่แล้ว"
@@ -672,6 +727,7 @@ archive.zip_failed:
   pt-BR: "Não foi possível criar o arquivo zip: %{error}"
   ja: "zip ファイルを作成できませんでした: %{error}"
   ru: "Не удалось создать ZIP-файл: %{error}"
+  uk: "Не вдалося створити ZIP-файл: %{error}"
   fr: "Impossible de créer le fichier zip : %{error}"
   ko: "zip 파일을 만들 수 없습니다: %{error}"
   th: "สร้างไฟล์ zip ไม่ได้: %{error}"
@@ -684,6 +740,7 @@ archive.create_failed:
   pt-BR: "Não foi possível criar %{path}: %{error}"
   ja: "%{path} を作成できませんでした: %{error}"
   ru: "Не удалось создать %{path}: %{error}"
+  uk: "Не вдалося створити %{path}: %{error}"
   fr: "Impossible de créer %{path} : %{error}"
   ko: "%{path}을(를) 만들 수 없습니다: %{error}"
   th: "สร้าง %{path} ไม่ได้: %{error}"
@@ -696,6 +753,7 @@ archive.open_failed:
   pt-BR: "Não foi possível abrir o arquivo compactado: %{error}"
   ja: "アーカイブを開けませんでした: %{error}"
   ru: "Не удалось открыть архив: %{error}"
+  uk: "Не вдалося відкрити архів: %{error}"
   fr: "Impossible d'ouvrir l'archive : %{error}"
   ko: "압축 파일을 열 수 없습니다: %{error}"
   th: "เปิดไฟล์บีบอัดไม่ได้: %{error}"
@@ -708,6 +766,7 @@ archive.write_failed:
   pt-BR: "Não foi possível gravar %{path}: %{error}"
   ja: "%{path} に書き込めませんでした: %{error}"
   ru: "Не удалось записать %{path}: %{error}"
+  uk: "Не вдалося записати %{path}: %{error}"
   fr: "Impossible d'écrire %{path} : %{error}"
   ko: "%{path}에 쓸 수 없습니다: %{error}"
   th: "เขียน %{path} ไม่ได้: %{error}"
@@ -720,6 +779,7 @@ archive.read_failed:
   pt-BR: "Não foi possível ler o arquivo compactado (%{name}): %{error}"
   ja: "アーカイブ (%{name}) を読み取れませんでした: %{error}"
   ru: "Не удалось прочитать архив (%{name}): %{error}"
+  uk: "Не вдалося прочитати архів (%{name}): %{error}"
   fr: "Impossible de lire l'archive (%{name}) : %{error}"
   ko: "압축 파일(%{name})을 읽을 수 없습니다: %{error}"
   th: "อ่านไฟล์บีบอัด (%{name}) ไม่ได้: %{error}"
@@ -732,6 +792,7 @@ archive.not_zip:
   pt-BR: "Não é um arquivo zip válido: %{error}"
   ja: "有効な zip ファイルではありません: %{error}"
   ru: "Недопустимый ZIP-файл: %{error}"
+  uk: "Це не придатний файл ZIP: %{error}"
   fr: "Fichier zip non valide : %{error}"
   ko: "올바른 zip 파일이 아닙니다: %{error}"
   th: "ไม่ใช่ไฟล์ zip ที่ถูกต้อง: %{error}"
@@ -744,6 +805,7 @@ archive.not_tar:
   pt-BR: "Não é um arquivo tar válido: %{error}"
   ja: "有効な tar ファイルではありません: %{error}"
   ru: "Недопустимый TAR-файл: %{error}"
+  uk: "Це не придатний файл TAR: %{error}"
   fr: "Fichier tar non valide : %{error}"
   ko: "올바른 tar 파일이 아닙니다: %{error}"
   th: "ไม่ใช่ไฟล์ tar ที่ถูกต้อง: %{error}"
@@ -756,6 +818,7 @@ archive.corrupt:
   pt-BR: "O arquivo compactado está danificado: %{error}"
   ja: "アーカイブが破損しています: %{error}"
   ru: "Архив поврежден: %{error}"
+  uk: "Архів пошкоджено: %{error}"
   fr: "L'archive est endommagée : %{error}"
   ko: "압축 파일이 손상되었습니다: %{error}"
   th: "ไฟล์บีบอัดเสียหาย: %{error}"
@@ -768,6 +831,7 @@ archive.not_format:
   pt-BR: "Não é um arquivo %{format} válido: %{error}"
   ja: "有効な %{format} ファイルではありません: %{error}"
   ru: "Недопустимый файл %{format}: %{error}"
+  uk: "Це не придатний файл %{format}: %{error}"
   fr: "Fichier %{format} non valide : %{error}"
   ko: "올바른 %{format} 파일이 아닙니다: %{error}"
   th: "ไม่ใช่ไฟล์ %{format} ที่ถูกต้อง: %{error}"
@@ -780,6 +844,7 @@ archive.encrypted:
   pt-BR: Este arquivo compactado é protegido por senha
   ja: このアーカイブはパスワードで保護されています
   ru: "Этот архив защищен паролем"
+  uk: Цей архів захищено паролем
   fr: "Cette archive est protégée par mot de passe"
   ko: "이 압축 파일은 암호로 보호되어 있습니다"
   th: "ไฟล์บีบอัดนี้ป้องกันด้วยรหัสผ่าน"
@@ -792,6 +857,7 @@ archive.wrong_password:
   pt-BR: A senha está incorreta
   ja: パスワードが正しくありません
   ru: "Неверный пароль"
+  uk: Неправильний пароль
   fr: "Le mot de passe est incorrect"
   ko: "암호가 올바르지 않습니다"
   th: "รหัสผ่านไม่ถูกต้อง"
@@ -804,6 +870,7 @@ archive.unsupported_method:
   pt-BR: Compactado com %{method}, que o Arke não consegue ler
   ja: "%{method} で圧縮されており、Arke では読み取れません"
   ru: "Сжато методом %{method}, который Arke не может прочитать"
+  uk: Стиснуто методом %{method}, який Arke не може прочитати
   fr: "Compressé avec %{method}, qu'Arke ne peut pas lire"
   ko: "%{method}(으)로 압축되어 있어 Arke에서 읽을 수 없습니다"
   th: "บีบอัดด้วย %{method} ซึ่ง Arke อ่านไม่ได้"
@@ -816,6 +883,7 @@ archive.system_missing:
   pt-BR: Abrir arquivos %{format} requer o Windows 11 versão 23H2 ou posterior
   ja: "%{format} ファイルを開くには Windows 11 バージョン 23H2 以降が必要です"
   ru: "Для открытия файлов %{format} требуется Windows 11 версии 23H2 или новее"
+  uk: Для відкриття файлів %{format} потрібна Windows 11 версії 23H2 або новіша
   fr: "L'ouverture des fichiers %{format} nécessite Windows 11 version 23H2 ou ultérieure"
   ko: "%{format} 파일을 열려면 Windows 11 버전 23H2 이상이 필요합니다"
   th: "การเปิดไฟล์ %{format} ต้องใช้ Windows 11 เวอร์ชัน 23H2 ขึ้นไป"
@@ -828,6 +896,7 @@ archive.system_unsupported:
   pt-BR: Esta versão do Windows não consegue ler este arquivo %{format} (%{error}). O arquivo pode estar danificado ou exigir o Windows 11 versão 23H2 ou posterior.
   ja: このバージョンの Windows では、この %{format} ファイルを読み取れません (%{error})。ファイルが破損しているか、Windows 11 バージョン 23H2 以降が必要な可能性があります。
   ru: "Эта версия Windows не может прочитать файл %{format} (%{error}). Файл может быть поврежден или для него требуется Windows 11 версии 23H2 или новее."
+  uk: Ця версія Windows не може прочитати цей файл %{format} (%{error}). Файл може бути пошкоджений або потребувати Windows 11 версії 23H2 чи новішої.
   fr: "Cette version de Windows ne peut pas lire ce fichier %{format} (%{error}). Le fichier est peut-être endommagé, ou il nécessite Windows 11 version 23H2 ou ultérieure."
   ko: "이 버전의 Windows에서는 이 %{format} 파일을 읽을 수 없습니다(%{error}). 파일이 손상되었거나 Windows 11 버전 23H2 이상이 필요할 수 있습니다."
   th: "Windows เวอร์ชันนี้อ่านไฟล์ %{format} นี้ไม่ได้ (%{error}) ไฟล์อาจเสียหาย หรืออาจต้องใช้ Windows 11 เวอร์ชัน 23H2 ขึ้นไป"
@@ -840,6 +909,7 @@ archive.system_names:
   pt-BR: Esta versão do Windows não consegue lidar com alguns nomes de arquivo neste arquivo compactado (caracteres fora do idioma do sistema). Os arquivos anteriores foram mantidos; o Windows 11 versão 23H2 ou posterior consegue extrair tudo.
   ja: このバージョンの Windows では、このアーカイブ内の一部のファイル名（システム言語以外の文字）を処理できません。それより前のファイルは保持されました。Windows 11 バージョン 23H2 以降なら、すべて展開できます。
   ru: "Эта версия Windows не может обработать некоторые имена файлов в этом архиве (знаки вне языка системы). Файлы до них сохранены; Windows 11 версии 23H2 или новее может извлечь все."
+  uk: Ця версія Windows не може обробити деякі імена файлів у цьому архіві (символи поза мовою системи). Файли перед ними збережено; Windows 11 версії 23H2 або новішої може розпакувати все.
   fr: "Cette version de Windows ne peut pas gérer certains noms de fichiers de cette archive (caractères hors de la langue du système). Les fichiers qui les précèdent ont été conservés ; Windows 11 version 23H2 ou ultérieure peut tout extraire."
   ko: "이 버전의 Windows에서는 이 압축 파일의 일부 파일 이름(시스템 언어 외의 문자)을 처리할 수 없습니다. 그 앞의 파일은 유지되었으며, Windows 11 버전 23H2 이상에서는 모두 압축을 풀 수 있습니다."
   th: "Windows เวอร์ชันนี้จัดการชื่อไฟล์บางชื่อในไฟล์บีบอัดนี้ไม่ได้ (อักขระนอกภาษาของระบบ) ไฟล์ก่อนหน้านั้นยังคงอยู่ Windows 11 เวอร์ชัน 23H2 ขึ้นไปสามารถแตกไฟล์ได้ทั้งหมด"
@@ -852,6 +922,7 @@ archive.tar_failed:
   pt-BR: "O tar.exe do Windows falhou: %{error}"
   ja: "Windows の tar.exe が失敗しました: %{error}"
   ru: "Ошибка tar.exe из Windows: %{error}"
+  uk: "Збій tar.exe у Windows: %{error}"
   fr: "Échec de tar.exe de Windows : %{error}"
   ko: "Windows의 tar.exe가 실패했습니다: %{error}"
   th: "tar.exe ของ Windows ล้มเหลว: %{error}"
@@ -864,6 +935,7 @@ archive.run_failed:
   pt-BR: "Não foi possível executar %{path}: %{error}"
   ja: "%{path} を実行できませんでした: %{error}"
   ru: "Не удалось запустить %{path}: %{error}"
+  uk: "Не вдалося виконати %{path}: %{error}"
   fr: "Impossible d'exécuter %{path} : %{error}"
   ko: "%{path}을(를) 실행할 수 없습니다: %{error}"
   th: "เรียกใช้ %{path} ไม่ได้: %{error}"
@@ -876,6 +948,7 @@ archive.needs_file:
   pt-BR: Arquivos compactados %{format} só podem ser lidos a partir de um arquivo em disco
   ja: "%{format} アーカイブは、ディスク上のファイルからのみ読み取れます"
   ru: "Архивы %{format} можно читать только из файла на диске"
+  uk: Архіви %{format} можна читати лише з файлу на диску
   fr: "Les archives %{format} ne peuvent être lues qu'à partir d'un fichier sur le disque"
   ko: "%{format} 압축 파일은 디스크에 있는 파일에서만 읽을 수 있습니다"
   th: "ไฟล์บีบอัด %{format} อ่านได้จากไฟล์บนดิสก์เท่านั้น"
@@ -888,6 +961,7 @@ archive.missing_part:
   pt-BR: "Falta uma parte deste arquivo compactado dividido: %{name}"
   ja: "この分割アーカイブのパーツが見つかりません: %{name}"
   ru: "Не хватает части этого многотомного архива: %{name}"
+  uk: "Відсутня частина цього розділеного архіву: %{name}"
   fr: "Une partie de cette archive fractionnée est introuvable : %{name}"
   ko: "이 분할 압축 파일의 일부가 없습니다: %{name}"
   th: "ไฟล์บีบอัดแบบแบ่งส่วนนี้ขาดบางส่วน: %{name}"
@@ -901,6 +975,7 @@ query.dm.today:
   pt-BR: hoje
   ja: 今日
   ru: "сегодня"
+  uk: сьогодні
   fr: "aujourdhui"
   ko: "오늘"
   th: "วันนี้"
@@ -913,6 +988,7 @@ query.dm.yesterday:
   pt-BR: ontem
   ja: 昨日
   ru: "вчера"
+  uk: учора
   fr: "hier"
   ko: "어제"
   th: "เมื่อวาน"
@@ -925,6 +1001,7 @@ query.dm.thisweek:
   pt-BR: estasemana
   ja: 今週
   ru: "этанеделя"
+  uk: цього тижня
   fr: "cettesemaine"
   ko: "이번주,이번 주"
   th: "สัปดาห์นี้,อาทิตย์นี้"
@@ -937,6 +1014,7 @@ query.dm.thismonth:
   pt-BR: estemes
   ja: 今月
   ru: "этотмесяц"
+  uk: цього місяця
   fr: "cemois"
   ko: "이번달,이번 달"
   th: "เดือนนี้"
@@ -949,6 +1027,7 @@ query.dm.thisyear:
   pt-BR: esteano
   ja: 今年
   ru: "этотгод"
+  uk: цього року
   fr: "cetteannée,cetteannee"
   ko: "올해"
   th: "ปีนี้"
@@ -962,6 +1041,7 @@ io.net_not_found:
   pt-BR: Não foi possível encontrar o caminho de rede; verifique o nome do servidor e se ele está ligado
   ja: ネットワーク パスが見つかりません。サーバー名とサーバーの電源を確認してください
   ru: "Не удается найти сетевой путь; проверьте имя сервера и убедитесь, что сервер включен"
+  uk: Не вдається знайти мережевий шлях; перевірте ім’я сервера та чи він увімкнений
   fr: "Chemin réseau introuvable ; vérifiez le nom du serveur et que le serveur est allumé"
   ko: "네트워크 경로를 찾을 수 없습니다. 서버 이름과 서버 전원을 확인하세요"
   th: "ไม่พบเส้นทางเครือข่าย ตรวจสอบชื่อเซิร์ฟเวอร์และว่าเซิร์ฟเวอร์เปิดอยู่"
@@ -974,6 +1054,7 @@ io.net_offline:
   pt-BR: O servidor não está respondendo; verifique sua rede ou conexão VPN
   ja: サーバーが応答しません。ネットワークまたは VPN の接続を確認してください
   ru: "Сервер не отвечает; проверьте подключение к сети или VPN"
+  uk: Сервер не відповідає; перевірте підключення до мережі або VPN
   fr: "Le serveur ne répond pas ; vérifiez votre connexion réseau ou VPN"
   ko: "서버가 응답하지 않습니다. 네트워크 또는 VPN 연결을 확인하세요"
   th: "เซิร์ฟเวอร์ไม่ตอบสนอง ตรวจสอบการเชื่อมต่อเครือข่ายหรือ VPN"
@@ -986,6 +1067,7 @@ io.net_no_share:
   pt-BR: O servidor não tem pasta compartilhada com este nome
   ja: サーバーにこの名前の共有フォルダーがありません
   ru: "На сервере нет общей папки с таким именем"
+  uk: На сервері немає спільної папки з цим іменем
   fr: "Le serveur n'a aucun dossier partagé portant ce nom"
   ko: "서버에 이 이름의 공유 폴더가 없습니다"
   th: "เซิร์ฟเวอร์ไม่มีโฟลเดอร์ที่แชร์ชื่อนี้"
@@ -998,6 +1080,7 @@ io.net_other_account:
   pt-BR: Você já está conectado a este servidor com outra conta; desconecte-a primeiro
   ja: このサーバーには既に別のアカウントで接続されています。先に切断してください
   ru: "Вы уже подключены к этому серверу под другой учетной записью; сначала отключитесь"
+  uk: Ви вже підключені до цього сервера з іншим обліковим записом; спершу від’єднайте його
   fr: "Vous êtes déjà connecté à ce serveur avec un autre compte ; déconnectez-le d'abord"
   ko: "이미 다른 계정으로 이 서버에 연결되어 있습니다. 먼저 연결을 끊으세요"
   th: "คุณเชื่อมต่อกับเซิร์ฟเวอร์นี้ด้วยบัญชีอื่นอยู่แล้ว ตัดการเชื่อมต่อก่อน"
@@ -1010,6 +1093,7 @@ io.net_login:
   pt-BR: É preciso entrar neste servidor
   ja: このサーバーにサインインする必要があります
   ru: "Нужно войти на этот сервер"
+  uk: Потрібно увійти на цей сервер
   fr: "Vous devez vous connecter à ce serveur"
   ko: "이 서버에 로그인해야 합니다"
   th: "คุณต้องลงชื่อเข้าใช้เซิร์ฟเวอร์นี้"
@@ -1022,6 +1106,7 @@ io.net_account:
   pt-BR: O servidor não aceitou sua conta (senha expirada, conta bloqueada ou restrita)
   ja: サーバーがアカウントを受け付けませんでした（パスワードの期限切れ、アカウントのロック、または制限）
   ru: "Сервер не принял вашу учетную запись (срок действия пароля истек, учетная запись заблокирована или ограничена)"
+  uk: Сервер не прийняв ваш обліковий запис (термін дії пароля минув, запис заблоковано або обмежено)
   fr: "Le serveur n'a pas accepté votre compte (mot de passe expiré, compte verrouillé ou restreint)"
   ko: "서버가 계정을 허용하지 않았습니다(암호 만료, 계정 잠김 또는 제한)"
   th: "เซิร์ฟเวอร์ไม่ยอมรับบัญชีของคุณ (รหัสผ่านหมดอายุ บัญชีถูกล็อก หรือถูกจำกัด)"
@@ -1034,6 +1119,7 @@ io.net_denied:
   pt-BR: Acesso negado; talvez seja preciso entrar com outra conta
   ja: アクセスが拒否されました。別のアカウントでサインインする必要があるかもしれません
   ru: "Отказано в доступе; возможно, нужно войти под другой учетной записью"
+  uk: Доступ заборонено; можливо, потрібно увійти з іншим обліковим записом
   fr: "Accès refusé ; vous devez peut-être vous connecter avec un autre compte"
   ko: "액세스가 거부되었습니다. 다른 계정으로 로그인해야 할 수 있습니다"
   th: "การเข้าถึงถูกปฏิเสธ คุณอาจต้องลงชื่อเข้าใช้ด้วยบัญชีอื่น"
@@ -1046,6 +1132,7 @@ io.net_no_host:
   pt-BR: Não foi possível encontrar um servidor chamado %{server}
   ja: "%{server} というサーバーが見つかりません"
   ru: "Не удается найти сервер с именем %{server}"
+  uk: Не вдається знайти сервер з іменем %{server}
   fr: "Serveur nommé %{server} introuvable"
   ko: "%{server}(이)라는 서버를 찾을 수 없습니다"
   th: "ไม่พบเซิร์ฟเวอร์ชื่อ %{server}"
@@ -1058,6 +1145,7 @@ io.net_down:
   pt-BR: Não foi possível acessar %{server} (pode estar desligado, ou a rede ou a VPN está fora do ar)
   ja: "%{server} に接続できません（電源が切れているか、ネットワークまたは VPN が停止している可能性があります）"
   ru: "Не удается подключиться к %{server} (возможно, он выключен или сеть либо VPN не работает)"
+  uk: Не вдається досягти %{server} (можливо, він вимкнений або мережа чи VPN не працює)
   fr: "Impossible d'atteindre %{server} (il est peut-être éteint, ou le réseau ou le VPN est coupé)"
   ko: "%{server}에 연결할 수 없습니다(전원이 꺼져 있거나 네트워크 또는 VPN이 중단되었을 수 있습니다)"
   th: "เข้าถึง %{server} ไม่ได้ (อาจปิดอยู่ หรือเครือข่ายหรือ VPN ใช้งานไม่ได้)"

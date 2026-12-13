@@ -15,6 +15,7 @@ place.profile:
   pt-BR: Pasta do usuário
   ja: ユーザーフォルダー
   ru: "Папка пользователя"
+  uk: Папка користувача
   fr: "Dossier utilisateur"
   ko: "사용자 폴더"
   th: "โฟลเดอร์ผู้ใช้"
@@ -27,6 +28,7 @@ place.desktop:
   pt-BR: Área de Trabalho
   ja: デスクトップ
   ru: "Рабочий стол"
+  uk: Робочий стіл
   fr: "Bureau"
   ko: "바탕 화면"
   th: "เดสก์ท็อป"
@@ -39,6 +41,7 @@ place.downloads:
   pt-BR: Downloads
   ja: ダウンロード
   ru: "Загрузки"
+  uk: Завантаження
   fr: "Téléchargements"
   ko: "다운로드"
   th: "ดาวน์โหลด"
@@ -51,6 +54,7 @@ place.documents:
   pt-BR: Documentos
   ja: ドキュメント
   ru: "Документы"
+  uk: Документи
   fr: "Documents"
   ko: "문서"
   th: "เอกสาร"
@@ -63,6 +67,7 @@ place.pictures:
   pt-BR: Imagens
   ja: ピクチャ
   ru: "Изображения"
+  uk: Зображення
   fr: "Images"
   ko: "사진"
   th: "รูปภาพ"
@@ -75,6 +80,7 @@ place.music:
   pt-BR: Músicas
   ja: ミュージック
   ru: "Музыка"
+  uk: Музика
   fr: "Musique"
   ko: "음악"
   th: "เพลง"
@@ -87,6 +93,7 @@ place.videos:
   pt-BR: Vídeos
   ja: ビデオ
   ru: "Видео"
+  uk: Відео
   fr: "Vidéos"
   ko: "동영상"
   th: "วิดีโอ"
@@ -100,6 +107,7 @@ nav.back:
   pt-BR: Voltar (Alt+←)
   ja: 戻る (Alt+←)
   ru: "Назад (Alt+←)"
+  uk: Назад (Alt+←)
   fr: "Précédent (Alt+←)"
   ko: "뒤로 (Alt+←)"
   th: "ย้อนกลับ (Alt+←)"
@@ -112,6 +120,7 @@ nav.forward:
   pt-BR: Avançar (Alt+→)
   ja: 進む (Alt+→)
   ru: "Вперед (Alt+→)"
+  uk: Уперед (Alt+→)
   fr: "Suivant (Alt+→)"
   ko: "앞으로 (Alt+→)"
   th: "ไปข้างหน้า (Alt+→)"
@@ -124,6 +133,7 @@ nav.back_to:
   pt-BR: "Voltar para %{folder} (Alt+←)"
   ja: "%{folder} に戻る (Alt+←)"
   ru: "Назад в «%{folder}» (Alt+←)"
+  uk: Назад до %{folder} (Alt+←)
   fr: "Retour à %{folder} (Alt+←)"
   ko: "%{folder}(으)로 뒤로 (Alt+←)"
   th: "ย้อนกลับไปที่ %{folder} (Alt+←)"
@@ -136,6 +146,7 @@ nav.forward_to:
   pt-BR: "Avançar para %{folder} (Alt+→)"
   ja: "%{folder} に進む (Alt+→)"
   ru: "Вперед в «%{folder}» (Alt+→)"
+  uk: Уперед до %{folder} (Alt+→)
   fr: "Avancer à %{folder} (Alt+→)"
   ko: "%{folder}(으)로 앞으로 (Alt+→)"
   th: "ไปข้างหน้าที่ %{folder} (Alt+→)"
@@ -148,6 +159,7 @@ nav.up:
   pt-BR: Acima (Alt+↑)
   ja: 上へ (Alt+↑)
   ru: "Вверх (Alt+↑)"
+  uk: Вгору (Alt+↑)
   fr: "Monter d'un niveau (Alt+↑)"
   ko: "위로 (Alt+↑)"
   th: "ขึ้นไปหนึ่งระดับ (Alt+↑)"
@@ -160,6 +172,7 @@ nav.refresh:
   pt-BR: Atualizar (F5)
   ja: 最新の情報に更新 (F5)
   ru: "Обновить (F5)"
+  uk: Оновити (F5)
   fr: "Actualiser (F5)"
   ko: "새로 고침 (F5)"
   th: "รีเฟรช (F5)"
@@ -172,6 +185,7 @@ path.placeholder:
   pt-BR: "Digite um caminho, por exemplo C:\\Windows ou %USERPROFILE%"
   ja: "パスを入力（例: C:\\Windows、%USERPROFILE%）"
   ru: "Введите путь, например C:\\Windows или %USERPROFILE%"
+  uk: "Введіть шлях, наприклад C:\\Windows або %USERPROFILE%"
   fr: "Saisissez un chemin, par ex. C:\\Windows ou %USERPROFILE%"
   ko: "경로 입력(예: C:\\Windows, %USERPROFILE%)"
   th: "พิมพ์พาธ เช่น C:\\Windows หรือ %USERPROFILE%"
@@ -184,6 +198,7 @@ filter.placeholder:
   pt-BR: Pesquisar (Ctrl+F)
   ja: 検索 (Ctrl+F)
   ru: "Поиск (Ctrl+F)"
+  uk: Пошук (Ctrl+F)
   fr: "Rechercher (Ctrl+F)"
   ko: "검색 (Ctrl+F)"
   th: "ค้นหา (Ctrl+F)"
@@ -196,6 +211,7 @@ filter.placeholder_in:
   pt-BR: "Pesquisar em %{folder} (Ctrl+F)"
   ja: "%{folder} を検索 (Ctrl+F)"
   ru: "Поиск в «%{folder}» (Ctrl+F)"
+  uk: Пошук у папці %{folder} (Ctrl+F)
   fr: "Rechercher dans %{folder} (Ctrl+F)"
   ko: "%{folder} 검색 (Ctrl+F)"
   th: "ค้นหาใน %{folder} (Ctrl+F)"
@@ -208,6 +224,7 @@ filter.chip_tip:
   pt-BR: Mostrar este filtro na caixa de pesquisa
   ja: このフィルターを検索ボックスに表示
   ru: "Показать этот фильтр в поле поиска"
+  uk: Показати цей фільтр у полі пошуку
   fr: "Afficher ce filtre dans la zone de recherche"
   ko: "이 필터를 검색 상자에 표시"
   th: "แสดงตัวกรองนี้ในกล่องค้นหา"
@@ -220,6 +237,7 @@ filter.search_placeholder:
   pt-BR: Pesquisar nas subpastas
   ja: サブフォルダーを検索
   ru: "Поиск в подпапках"
+  uk: Шукати у вкладених папках
   fr: "Rechercher dans les sous-dossiers"
   ko: "하위 폴더 검색"
   th: "ค้นหาในโฟลเดอร์ย่อย"
@@ -232,6 +250,7 @@ filter.search_in_placeholder:
   pt-BR: "Pesquisar nas subpastas de %{name}"
   ja: "%{name} のサブフォルダーを検索"
   ru: "Поиск в подпапках «%{name}»"
+  uk: "Шукати у вкладених папках: %{name}"
   fr: "Rechercher dans les sous-dossiers de %{name}"
   ko: "%{name}의 하위 폴더 검색"
   th: "ค้นหาในโฟลเดอร์ย่อยของ %{name}"
@@ -244,6 +263,7 @@ filter.computer_placeholder:
   pt-BR: Pesquisar neste computador
   ja: PC を検索
   ru: "Поиск на этом компьютере"
+  uk: Шукати на цьому комп’ютері
   fr: "Rechercher dans ce PC"
   ko: "내 PC 검색"
   th: "ค้นหาพีซีเครื่องนี้"
@@ -256,6 +276,7 @@ search.results_in:
   pt-BR: "Resultados da pesquisa em %{place}"
   ja: "%{place} の検索結果"
   ru: "Результаты поиска: %{place}"
+  uk: "Результати пошуку: %{place}"
   fr: "Résultats de la recherche dans %{place}"
   ko: "%{place}의 검색 결과"
   th: "ผลการค้นหาใน %{place}"
@@ -268,6 +289,7 @@ scope.here:
   pt-BR: Esta pasta
   ja: このフォルダー
   ru: "Эта папка"
+  uk: Ця папка
   fr: "Ce dossier"
   ko: "이 폴더"
   th: "โฟลเดอร์นี้"
@@ -280,6 +302,7 @@ scope.subfolders:
   pt-BR: Subpastas
   ja: サブフォルダー
   ru: "Подпапки"
+  uk: Вкладені папки
   fr: "Sous-dossiers"
   ko: "하위 폴더"
   th: "โฟลเดอร์ย่อย"
@@ -292,6 +315,7 @@ scope.computer:
   pt-BR: Este Computador
   ja: PC
   ru: "Этот компьютер"
+  uk: Цей комп’ютер
   fr: "Ce PC"
   ko: "내 PC"
   th: "พีซีเครื่องนี้"
@@ -304,6 +328,7 @@ scope.here_hint:
   pt-BR: Filtra enquanto você digita
   ja: 入力に合わせて絞り込みます
   ru: "Фильтрует по мере ввода"
+  uk: Фільтрує під час введення
   fr: "Filtre pendant la saisie"
   ko: "입력하는 대로 필터링합니다"
   th: "กรองขณะพิมพ์"
@@ -316,6 +341,7 @@ scope.subfolders_hint:
   pt-BR: Esta pasta e tudo dentro dela
   ja: このフォルダーとその下のすべて
   ru: "Эта папка и все, что в ней"
+  uk: Ця папка та все, що в ній
   fr: "Ce dossier et tout ce qu'il contient"
   ko: "이 폴더와 그 아래의 모든 항목"
   th: "โฟลเดอร์นี้และทุกอย่างภายใน"
@@ -328,6 +354,7 @@ scope.search_in_hint:
   pt-BR: "%{name} e tudo dentro dela"
   ja: "%{name} とその下のすべて"
   ru: "«%{name}» и все, что в ней"
+  uk: "%{name} і все, що в ній"
   fr: "%{name} et tout ce qu'il contient"
   ko: "%{name}과(와) 그 아래의 모든 항목"
   th: "%{name} และทุกอย่างภายใน"
@@ -340,6 +367,7 @@ scope.chip_tip:
   pt-BR: Opções de pesquisa (Alt+↓)
   ja: 検索オプション (Alt+↓)
   ru: "Параметры поиска (Alt+↓)"
+  uk: Параметри пошуку (Alt+↓)
   fr: "Options de recherche (Alt+↓)"
   ko: "검색 옵션 (Alt+↓)"
   th: "ตัวเลือกการค้นหา (Alt+↓)"
@@ -352,6 +380,7 @@ scope.open_hint:
   pt-BR: Alt+↓ para opções
   ja: Alt+↓ でオプション
   ru: "Alt+↓ — параметры"
+  uk: Alt+↓ — параметри пошуку
   fr: "Alt+↓ pour les options"
   ko: "Alt+↓: 옵션"
   th: "กด Alt+↓ เพื่อดูตัวเลือก"
@@ -364,6 +393,7 @@ scope.keys_hint:
   pt-BR: Setas para mover · Enter para escolher · Esc para fechar
   ja: 矢印キーで移動 · Enter で選択 · Esc で閉じる
   ru: "Стрелки — перемещение · Enter — выбор · Esc — закрыть"
+  uk: Стрілки — переміщення · Enter — вибір · Esc — закрити
   fr: "Flèches pour se déplacer · Entrée pour choisir · Échap pour fermer"
   ko: "화살표: 이동 · Enter: 선택 · Esc: 닫기"
   th: "ลูกศรเพื่อเลื่อน · Enter เพื่อเลือก · Esc เพื่อปิด"
@@ -376,6 +406,7 @@ scope.section:
   pt-BR: Pesquisar em
   ja: 検索場所
   ru: "Где искать"
+  uk: Шукати в
   fr: "Rechercher dans"
   ko: "검색 위치"
   th: "ค้นหาใน"
@@ -388,6 +419,7 @@ search.panel:
   pt-BR: Opções de pesquisa
   ja: 検索オプション
   ru: "Параметры поиска"
+  uk: Параметри пошуку
   fr: "Options de recherche"
   ko: "검색 옵션"
   th: "ตัวเลือกการค้นหา"
@@ -400,6 +432,7 @@ search.in_place:
   pt-BR: "Pesquisar em %{place}"
   ja: "%{place} 内を検索"
   ru: "Поиск: %{place}"
+  uk: "Пошук: %{place}"
   fr: "Rechercher dans %{place}"
   ko: "%{place}에서 검색"
   th: "ค้นหาใน %{place}"
@@ -412,6 +445,7 @@ search.close_to_path:
   pt-BR: Limpar a pesquisa e mostrar o caminho
   ja: 検索をクリアしてパスを表示
   ru: "Очистить поиск и показать путь"
+  uk: Очистити пошук і показати шлях
   fr: "Effacer la recherche et afficher le chemin"
   ko: "검색을 지우고 경로 표시"
   th: "ล้างการค้นหาและแสดงพาธ"
@@ -424,6 +458,7 @@ scope.computer_off:
   pt-BR: A pesquisa neste computador está desativada
   ja: PC の検索はオフです
   ru: "Поиск на этом компьютере выключен"
+  uk: Пошук на цьому комп’ютері вимкнено
   fr: "La recherche dans ce PC est désactivée"
   ko: "내 PC 검색이 꺼져 있습니다"
   th: "การค้นหาพีซีเครื่องนี้ปิดอยู่"
@@ -436,6 +471,7 @@ scope.enable:
   pt-BR: Ativar
   ja: オンにする
   ru: "Включить"
+  uk: Увімкнути
   fr: "Activer"
   ko: "켜기"
   th: "เปิด"
@@ -448,6 +484,7 @@ scope.computer_prompt:
   pt-BR: Digite um nome para pesquisar neste computador
   ja: 名前を入力して PC を検索
   ru: "Введите имя для поиска на этом компьютере"
+  uk: Введіть ім’я для пошуку на цьому комп’ютері
   fr: "Saisissez un nom pour rechercher dans ce PC"
   ko: "이름을 입력하여 내 PC 검색"
   th: "พิมพ์ชื่อเพื่อค้นหาพีซีเครื่องนี้"
@@ -460,6 +497,7 @@ scope.results_incomplete:
   pt-BR: os resultados podem estar incompletos durante a indexação
   ja: インデックス作成中のため、結果が不完全な可能性があります
   ru: "результаты могут быть неполными, пока идет индексирование"
+  uk: результати можуть бути неповними, поки триває індексування
   fr: "les résultats peuvent être incomplets pendant l'indexation"
   ko: "인덱싱하는 동안에는 결과가 불완전할 수 있습니다"
   th: "ผลลัพธ์อาจไม่ครบถ้วนขณะกำลังสร้างดัชนี"
@@ -472,6 +510,7 @@ scope.building_hint:
   pt-BR: Os resultados aparecem quando o índice estiver pronto
   ja: インデックスの準備ができると結果が表示されます
   ru: "Результаты появятся, когда индекс будет готов"
+  uk: Результати з’являться, коли індекс буде готовий
   fr: "Les résultats apparaîtront quand l'index sera prêt"
   ko: "인덱스가 준비되면 결과가 표시됩니다"
   th: "ผลลัพธ์จะแสดงเมื่อดัชนีพร้อม"
@@ -484,6 +523,7 @@ scope.widen_subfolders:
   pt-BR: Pesquisar nas subpastas
   ja: サブフォルダーを検索
   ru: "Искать в подпапках"
+  uk: Шукати у вкладених папках
   fr: "Rechercher dans les sous-dossiers"
   ko: "하위 폴더 검색"
   th: "ค้นหาโฟลเดอร์ย่อย"
@@ -496,6 +536,7 @@ scope.top_hits:
   pt-BR: Principais %{count} resultados
   ja: 上位 %{count} 件
   ru: "Лучшие совпадения: %{count}"
+  uk: "Кращі збіги: %{count}"
   fr: "%{count} meilleurs résultats"
   ko: "상위 %{count}개 일치 항목"
   th: "%{count} รายการที่ตรงที่สุด"
@@ -508,6 +549,7 @@ scope.widen_computer:
   pt-BR: Pesquisar neste computador
   ja: PC を検索
   ru: "Искать на этом компьютере"
+  uk: Шукати на цьому комп’ютері
   fr: "Rechercher dans ce PC"
   ko: "내 PC 검색"
   th: "ค้นหาพีซีเครื่องนี้"
@@ -520,6 +562,7 @@ scope.search_here:
   pt-BR: Pesquisar nesta pasta
   ja: このフォルダーを検索
   ru: "Искать в этой папке"
+  uk: Шукати в цій папці
   fr: "Rechercher dans ce dossier"
   ko: "이 폴더 검색"
   th: "ค้นหาโฟลเดอร์นี้"
@@ -532,6 +575,7 @@ scope.contents_unavailable:
   pt-BR: Este computador não pesquisa dentro de arquivos
   ja: PC ではファイルの中身を検索できません
   ru: "Поиск внутри файлов на этом компьютере недоступен"
+  uk: Цей комп’ютер не може шукати всередині файлів
   fr: "Ce PC ne peut pas rechercher dans les fichiers"
   ko: "내 PC에서는 파일 내용을 검색할 수 없습니다"
   th: "พีซีเครื่องนี้ไม่สามารถค้นหาภายในไฟล์ได้"
@@ -544,6 +588,7 @@ scope.contents_unavailable_hint:
   pt-BR: O índice só conhece nomes. Pesquise nesta pasta ou nas subpastas para procurar dentro dos arquivos.
   ja: インデックスには名前しかありません。ファイルの中身を検索するには、このフォルダーまたはサブフォルダーを検索してください。
   ru: "Индекс знает только имена. Чтобы искать внутри файлов, выполните поиск в этой папке или ее подпапках."
+  uk: Індекс знає лише імена. Щоб шукати всередині файлів, виберіть цю папку або її вкладені папки.
   fr: "L'index ne connaît que les noms. Recherchez dans ce dossier ou ses sous-dossiers pour regarder à l'intérieur des fichiers."
   ko: "인덱스에는 이름만 있습니다. 파일 내용을 검색하려면 이 폴더 또는 하위 폴더를 검색하세요."
   th: "ดัชนีรู้จักเฉพาะชื่อ ให้ค้นหาโฟลเดอร์นี้หรือโฟลเดอร์ย่อยเพื่อค้นหาภายในไฟล์"
@@ -556,6 +601,7 @@ filter.type:
   pt-BR: Tipo
   ja: 種類
   ru: "Тип"
+  uk: Тип
   fr: "Type"
   ko: "종류"
   th: "ชนิด"
@@ -568,6 +614,7 @@ filter.size:
   pt-BR: Tamanho
   ja: サイズ
   ru: "Размер"
+  uk: Розмір
   fr: "Taille"
   ko: "크기"
   th: "ขนาด"
@@ -580,6 +627,7 @@ filter.date:
   pt-BR: Data de modificação
   ja: 更新日時
   ru: "Дата изменения"
+  uk: Дата змінення
   fr: "Date de modification"
   ko: "수정한 날짜"
   th: "วันที่แก้ไข"
@@ -592,6 +640,7 @@ filter.contents:
   pt-BR: Conteúdo
   ja: 内容
   ru: "Содержимое"
+  uk: Вміст
   fr: "Contenu"
   ko: "내용"
   th: "เนื้อหา"
@@ -604,6 +653,7 @@ filter.contents_tip:
   pt-BR: Pesquisar no conteúdo dos arquivos
   ja: ファイルの内容を検索
   ru: "Поиск по содержимому файлов"
+  uk: Шукати у вмісті файлів
   fr: "Rechercher dans le contenu des fichiers"
   ko: "파일 내용에서 검색"
   th: "ค้นหาในเนื้อหาของไฟล์"
@@ -616,6 +666,7 @@ filter.contents_unavailable:
   pt-BR: "Indisponível em Este Computador: o índice só conhece nomes"
   ja: "PC では使えません: インデックスには名前しかありません"
   ru: "Недоступно для этого компьютера: индекс знает только имена"
+  uk: "Недоступно для цього комп’ютера: індекс знає лише імена"
   fr: "Indisponible pour Ce PC : l'index ne connaît que les noms"
   ko: "내 PC에서는 사용할 수 없습니다. 인덱스에는 이름만 있습니다"
   th: "ใช้ไม่ได้กับพีซีเครื่องนี้: ดัชนีรู้จักเฉพาะชื่อ"
@@ -628,6 +679,7 @@ filter.contents_remote:
   pt-BR: "Indisponível em servidores: todos os arquivos seriam baixados"
   ja: "サーバーでは使えません: すべてのファイルをダウンロードすることになります"
   ru: "Недоступно на серверах: пришлось бы скачать каждый файл"
+  uk: "Недоступно на серверах: довелося б завантажувати кожен файл"
   fr: "Indisponible sur les serveurs : chaque fichier serait téléchargé"
   ko: "서버에서는 사용할 수 없습니다. 모든 파일을 다운로드해야 합니다"
   th: "ใช้ไม่ได้กับเซิร์ฟเวอร์: ต้องดาวน์โหลดทุกไฟล์"
@@ -640,6 +692,7 @@ filter.remove:
   pt-BR: Remover filtro
   ja: フィルターを削除
   ru: "Удалить фильтр"
+  uk: Вилучити фільтр
   fr: "Supprimer le filtre"
   ko: "필터 제거"
   th: "เอาตัวกรองออก"
@@ -652,6 +705,7 @@ filter.type_folder:
   pt-BR: Pastas
   ja: フォルダー
   ru: "Папки"
+  uk: Папки
   fr: "Dossiers"
   ko: "폴더"
   th: "โฟลเดอร์"
@@ -664,6 +718,7 @@ filter.type_document:
   pt-BR: Documentos
   ja: ドキュメント
   ru: "Документы"
+  uk: Документи
   fr: "Documents"
   ko: "문서"
   th: "เอกสาร"
@@ -676,6 +731,7 @@ filter.type_image:
   pt-BR: Imagens
   ja: 画像
   ru: "Изображения"
+  uk: Зображення
   fr: "Images"
   ko: "이미지"
   th: "รูปภาพ"
@@ -688,6 +744,7 @@ filter.type_audio:
   pt-BR: Áudio
   ja: オーディオ
   ru: "Аудио"
+  uk: Аудіо
   fr: "Audio"
   ko: "오디오"
   th: "เสียง"
@@ -700,6 +757,7 @@ filter.type_video:
   pt-BR: Vídeo
   ja: ビデオ
   ru: "Видео"
+  uk: Відео
   fr: "Vidéo"
   ko: "비디오"
   th: "วิดีโอ"
@@ -712,6 +770,7 @@ filter.type_archive:
   pt-BR: Arquivos compactados
   ja: アーカイブ
   ru: "Архивы"
+  uk: Архіви
   fr: "Archives"
   ko: "압축 파일"
   th: "ไฟล์บีบอัด"
@@ -724,6 +783,7 @@ filter.type_code:
   pt-BR: Código
   ja: コード
   ru: "Код"
+  uk: Код
   fr: "Code"
   ko: "코드"
   th: "โค้ด"
@@ -736,6 +796,7 @@ filter.type_app:
   pt-BR: Aplicativos
   ja: アプリ
   ru: "Приложения"
+  uk: Програми
   fr: "Applications"
   ko: "앱"
   th: "แอป"
@@ -748,6 +809,7 @@ filter.size_over:
   pt-BR: Acima de %{size}
   ja: "%{size} 以上"
   ru: "Более %{size}"
+  uk: Більше ніж %{size}
   fr: "Plus de %{size}"
   ko: "%{size} 이상"
   th: "มากกว่า %{size}"
@@ -760,6 +822,7 @@ filter.size_empty:
   pt-BR: Vazio
   ja: 空
   ru: "Пустые"
+  uk: Порожні
   fr: "Vide"
   ko: "비어 있음"
   th: "ว่างเปล่า"
@@ -772,6 +835,7 @@ filter.date_today:
   pt-BR: Hoje
   ja: 今日
   ru: "Сегодня"
+  uk: Сьогодні
   fr: "Aujourd'hui"
   ko: "오늘"
   th: "วันนี้"
@@ -784,6 +848,7 @@ filter.date_week:
   pt-BR: Esta semana
   ja: 今週
   ru: "На этой неделе"
+  uk: Цього тижня
   fr: "Cette semaine"
   ko: "이번 주"
   th: "สัปดาห์นี้"
@@ -796,6 +861,7 @@ filter.date_month:
   pt-BR: Este mês
   ja: 今月
   ru: "В этом месяце"
+  uk: Цього місяця
   fr: "Ce mois-ci"
   ko: "이번 달"
   th: "เดือนนี้"
@@ -808,6 +874,7 @@ filter.date_year:
   pt-BR: Este ano
   ja: 今年
   ru: "В этом году"
+  uk: Цього року
   fr: "Cette année"
   ko: "올해"
   th: "ปีนี้"
@@ -820,6 +887,7 @@ filter.section:
   pt-BR: Filtros
   ja: フィルター
   ru: "Фильтры"
+  uk: Фільтри
   fr: "Filtres"
   ko: "필터"
   th: "ตัวกรอง"
@@ -832,6 +900,7 @@ filter.clear_all:
   pt-BR: Limpar filtros
   ja: フィルターをクリア
   ru: "Сбросить фильтры"
+  uk: Очистити фільтри
   fr: "Effacer les filtres"
   ko: "필터 지우기"
   th: "ล้างตัวกรอง"
@@ -844,6 +913,7 @@ filter.any_type:
   pt-BR: Qualquer tipo
   ja: すべての種類
   ru: "Любой тип"
+  uk: Будь-який тип
   fr: "Tous les types"
   ko: "모든 종류"
   th: "ทุกชนิด"
@@ -856,6 +926,7 @@ filter.any_size:
   pt-BR: Qualquer tamanho
   ja: すべてのサイズ
   ru: "Любой размер"
+  uk: Будь-який розмір
   fr: "Toutes les tailles"
   ko: "모든 크기"
   th: "ทุกขนาด"
@@ -868,6 +939,7 @@ filter.any_date:
   pt-BR: Qualquer data
   ja: すべての期間
   ru: "Любая дата"
+  uk: Будь-коли
   fr: "Toutes les dates"
   ko: "모든 기간"
   th: "ทุกเวลา"
@@ -880,6 +952,7 @@ filter.custom:
   pt-BR: "Personalizado: %{term}"
   ja: "カスタム: %{term}"
   ru: "Свой: %{term}"
+  uk: "Довільний: %{term}"
   fr: "Personnalisé : %{term}"
   ko: "사용자 지정: %{term}"
   th: "กำหนดเอง: %{term}"
@@ -892,6 +965,7 @@ filter.contents_desc:
   pt-BR: "Encontra texto dentro de arquivos, inclusive PDFs e documentos do Office, digitado após content:"
   ja: "content: の後に入力すると、PDF や Office ドキュメントを含むファイル内のテキストを検索します"
   ru: "Ищет текст внутри файлов, включая PDF и документы Office; вводится после content:"
+  uk: "Шукає текст у файлах, зокрема в PDF і документах Office; вводьте після content:"
   fr: "Trouve du texte dans les fichiers, PDF et documents Office compris, saisi après content:"
   ko: "content: 뒤에 입력하면 PDF와 Office 문서를 포함한 파일 안의 텍스트를 찾습니다"
   th: "ค้นหาข้อความภายในไฟล์ รวมถึง PDF และเอกสาร Office โดยพิมพ์หลัง content:"
@@ -904,6 +978,7 @@ search.content_match:
   pt-BR: "Correspondência no conteúdo: %{line}"
   ja: "内容の一致: %{line}"
   ru: "Совпадение в содержимом: %{line}"
+  uk: "Збіг у вмісті: %{line}"
   fr: "Correspondance dans le contenu : %{line}"
   ko: "내용 일치: %{line}"
   th: "เนื้อหาที่ตรงกัน: %{line}"
@@ -916,6 +991,7 @@ filter.remove_named:
   pt-BR: Remover filtro %{name}
   ja: フィルター %{name} を削除
   ru: "Удалить фильтр «%{name}»"
+  uk: Вилучити фільтр %{name}
   fr: "Supprimer le filtre %{name}"
   ko: "%{name} 필터 제거"
   th: "เอาตัวกรอง %{name} ออก"
@@ -928,6 +1004,7 @@ filter.conditions_one:
   pt-BR: "1 filtro"
   ja: "フィルター %{count} 個"
   ru: "1 фильтр"
+  uk: 1 фільтр
   fr: "1 filtre"
   ko: "필터 1개"
   th: "1 ตัวกรอง"
@@ -940,6 +1017,7 @@ filter.conditions_other:
   pt-BR: "%{count} filtros"
   ja: "フィルター %{count} 個"
   ru: "Фильтров: %{count}"
+  uk: "Фільтрів: %{count}"
   fr: "%{count} filtres"
   ko: "필터 %{count}개"
   th: "%{count} ตัวกรอง"
@@ -952,6 +1030,7 @@ view.options:
   pt-BR: Opções de exibição
   ja: 表示オプション
   ru: "Параметры вида"
+  uk: Параметри вигляду
   fr: "Options d'affichage"
   ko: "보기 옵션"
   th: "ตัวเลือกมุมมอง"
@@ -964,6 +1043,7 @@ view.sort:
   pt-BR: Ordenar
   ja: 並べ替え
   ru: "Сортировка"
+  uk: Сортувати
   fr: "Trier"
   ko: "정렬"
   th: "เรียงลำดับ"
@@ -976,6 +1056,7 @@ view.layout:
   pt-BR: Layout
   ja: レイアウト
   ru: "Макет"
+  uk: Макет
   fr: "Disposition"
   ko: "레이아웃"
   th: "เค้าโครง"
@@ -988,6 +1069,7 @@ view.icons:
   pt-BR: Ícones
   ja: アイコン
   ru: "Значки"
+  uk: Значки
   fr: "Icônes"
   ko: "아이콘"
   th: "ไอคอน"
@@ -1000,6 +1082,7 @@ view.icon_size:
   pt-BR: Tamanho do ícone
   ja: アイコンのサイズ
   ru: "Размер значков"
+  uk: Розмір значка
   fr: "Taille des icônes"
   ko: "아이콘 크기"
   th: "ขนาดไอคอน"
@@ -1012,6 +1095,7 @@ view.icon_px:
   pt-BR: "%{px} px"
   ja: "%{px} px"
   ru: "%{px} px"
+  uk: "%{px} px"
   fr: "%{px} px"
   ko: "%{px}px"
   th: "%{px} px"
@@ -1025,6 +1109,7 @@ view.photos:
   pt-BR: "Fotos"
   ja: "写真"
   ru: "Фото"
+  uk: Фото
   fr: "Photos"
   ko: "사진"
   th: "รูปภาพ"
@@ -1037,6 +1122,7 @@ view.photo_size:
   pt-BR: "Tamanho das fotos"
   ja: "写真のサイズ"
   ru: "Размер фото"
+  uk: Розмір зображення
   fr: "Taille des photos"
   ko: "사진 크기"
   th: "ขนาดรูปภาพ"
@@ -1051,6 +1137,7 @@ view.list:
   pt-BR: "Lista"
   ja: "一覧"
   ru: "Список"
+  uk: Список
   fr: "Liste"
   ko: "목록"
   th: "รายการ"
@@ -1064,6 +1151,7 @@ photos.month_year:
   pt-BR: "%{month} de %{year}"
   ja: "%{year}年%{month}"
   ru: "%{month} %{year}"
+  uk: "%{month} %{year}"
   fr: "%{month} %{year}"
   ko: "%{year}년 %{month}"
   th: "%{month} %{year}"
@@ -1077,6 +1165,7 @@ photos.day_month_year:
   pt-BR: "%{day} de %{month} de %{year}"
   ja: "%{year}年%{month}%{day}日"
   ru: "%{day} %{month} %{year}"
+  uk: "%{day} %{month} %{year}"
   fr: "%{day} %{month} %{year}"
   ko: "%{year}년 %{month} %{day}일"
   th: "%{day} %{month} %{year}"
@@ -1090,6 +1179,7 @@ photos.months:
   pt-BR: "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro"
   ja: "1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月,12月"
   ru: "январь,февраль,март,апрель,май,июнь,июль,август,сентябрь,октябрь,ноябрь,декабрь"
+  uk: січень,лютий,березень,квітень,травень,червень,липень,серпень,вересень,жовтень,листопад,грудень
   fr: "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre"
   ko: "1월,2월,3월,4월,5월,6월,7월,8월,9월,10월,11월,12월"
   th: "มกราคม,กุมภาพันธ์,มีนาคม,เมษายน,พฤษภาคม,มิถุนายน,กรกฎาคม,สิงหาคม,กันยายน,ตุลาคม,พฤศจิกายน,ธันวาคม"
@@ -1103,6 +1193,7 @@ photos.months_of:
   pt-BR: "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro"
   ja: "1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月,12月"
   ru: "января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря"
+  uk: січня,лютого,березня,квітня,травня,червня,липня,серпня,вересня,жовтня,листопада,грудня
   fr: "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre"
   ko: "1월,2월,3월,4월,5월,6월,7월,8월,9월,10월,11월,12월"
   th: "มกราคม,กุมภาพันธ์,มีนาคม,เมษายน,พฤษภาคม,มิถุนายน,กรกฎาคม,สิงหาคม,กันยายน,ตุลาคม,พฤศจิกายน,ธันวาคม"
@@ -1116,6 +1207,7 @@ photos.months_short:
   pt-BR: "jan,fev,mar,abr,mai,jun,jul,ago,set,out,nov,dez"
   ja: "1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月,12月"
   ru: "янв,фев,мар,апр,май,июн,июл,авг,сен,окт,ноя,дек"
+  uk: січ,лют,бер,кві,тра,чер,лип,сер,вер,жов,лис,гру
   fr: "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc."
   ko: "1월,2월,3월,4월,5월,6월,7월,8월,9월,10월,11월,12월"
   th: "ม.ค.,ก.พ.,มี.ค.,เม.ย.,พ.ค.,มิ.ย.,ก.ค.,ส.ค.,ก.ย.,ต.ค.,พ.ย.,ธ.ค."
@@ -1128,6 +1220,7 @@ photos.undated:
   pt-BR: "Sem data"
   ja: "日付なし"
   ru: "Без даты"
+  uk: Без дати
   fr: "Sans date"
   ko: "날짜 없음"
   th: "ไม่มีวันที่"
@@ -1140,6 +1233,7 @@ photos.jump:
   pt-BR: "Ir para um mês"
   ja: "月へ移動"
   ru: "Перейти к месяцу"
+  uk: Перейти до місяця
   fr: "Aller à un mois"
   ko: "월로 이동"
   th: "ไปยังเดือน"
@@ -1152,6 +1246,7 @@ photos.timeline:
   pt-BR: "Linha do tempo"
   ja: "タイムライン"
   ru: "Хронология"
+  uk: Хронологія
   fr: "Chronologie"
   ko: "타임라인"
   th: "ไทม์ไลน์"
@@ -1164,6 +1259,7 @@ photos.sort_by_date:
   pt-BR: "Ordenar por data para ver a linha do tempo"
   ja: "日付順に並べてタイムラインを表示"
   ru: "Сортировать по дате, чтобы показать хронологию"
+  uk: Сортувати за датою для хронології
   fr: "Trier par date pour afficher la chronologie"
   ko: "타임라인을 보려면 날짜순으로 정렬"
   th: "เรียงตามวันที่เพื่อใช้ไทม์ไลน์"
@@ -1176,6 +1272,7 @@ view.density:
   pt-BR: Densidade
   ja: 密度
   ru: "Плотность"
+  uk: Щільність
   fr: "Densité"
   ko: "밀도"
   th: "ความหนาแน่น"
@@ -1188,6 +1285,7 @@ view.tree_desc:
   pt-BR: Clique na seta ao lado de uma pasta para ver o conteúdo aqui
   ja: フォルダーの横の矢印をクリックすると、ここに中身が表示されます
   ru: "Нажмите стрелку рядом с папкой, чтобы увидеть ее содержимое здесь"
+  uk: Клацніть стрілку біля папки, щоб побачити її вміст тут
   fr: "Cliquez sur la flèche à côté d'un dossier pour voir son contenu ici"
   ko: "폴더 옆의 화살표를 클릭하면 여기에 내용이 표시됩니다"
   th: "คลิกลูกศรข้างโฟลเดอร์เพื่อดูเนื้อหาที่นี่"
@@ -1200,6 +1298,7 @@ sel.count:
   pt-BR: "%{count} selecionados"
   ja: "%{count} 個選択"
   ru: "Выбрано: %{count}"
+  uk: "Вибрано: %{count}"
   fr: "%{count} sélectionné(s)"
   ko: "%{count}개 선택됨"
   th: "เลือกแล้ว %{count} รายการ"
@@ -1212,6 +1311,7 @@ sel.left_out_one:
   pt-BR: " (sem contar 1 pasta)"
   ja: （1 個のフォルダーを除く）
   ru: " (без 1 папки)"
+  uk: " (не враховуючи 1 папку)"
   fr: " (sans 1 dossier)"
   ko: " (폴더 1개 제외)"
   th: " (ไม่รวม 1 โฟลเดอร์)"
@@ -1224,6 +1324,7 @@ sel.left_out_other:
   pt-BR: " (sem contar %{count} pastas)"
   ja: （%{count} 個のフォルダーを除く）
   ru: " (без папок: %{count})"
+  uk: " (не враховуючи папок: %{count})"
   fr: " (sans %{count} dossiers)"
   ko: " (폴더 %{count}개 제외)"
   th: " (ไม่รวม %{count} โฟลเดอร์)"
@@ -1236,6 +1337,7 @@ sel.calculate_size:
   pt-BR: Calcular tamanho
   ja: サイズを計算
   ru: "Вычислить размер"
+  uk: Обчислити розмір
   fr: "Calculer la taille"
   ko: "크기 계산"
   th: "คำนวณขนาด"
@@ -1248,6 +1350,7 @@ sel.calculate:
   pt-BR: Calcular
   ja: 計算
   ru: "Вычислить"
+  uk: Обчислити
   fr: "Calculer"
   ko: "계산"
   th: "คำนวณ"
@@ -1260,6 +1363,7 @@ sel.modified:
   pt-BR: "Modificado %{date}"
   ja: "更新 %{date}"
   ru: "Изменён: %{date}"
+  uk: "Змінено: %{date}"
   fr: "Modifié %{date}"
   ko: "수정 %{date}"
   th: "แก้ไขเมื่อ %{date}"
@@ -1272,6 +1376,7 @@ sel.created:
   pt-BR: "Criado %{date}"
   ja: "作成 %{date}"
   ru: "Создан: %{date}"
+  uk: "Створено: %{date}"
   fr: "Créé %{date}"
   ko: "생성 %{date}"
   th: "สร้างเมื่อ %{date}"
@@ -1284,6 +1389,7 @@ sel.copy_to:
   pt-BR: Copiar para %{name}
   ja: "%{name} にコピー"
   ru: "Копировать в «%{name}»"
+  uk: Копіювати до %{name}
   fr: "Copier vers %{name}"
   ko: "%{name}(으)로 복사"
   th: "คัดลอกไปที่ %{name}"
@@ -1296,6 +1402,7 @@ sel.move_to:
   pt-BR: Mover para %{name}
   ja: "%{name} に移動"
   ru: "Переместить в «%{name}»"
+  uk: Перемістити до %{name}
   fr: "Déplacer vers %{name}"
   ko: "%{name}(으)로 이동"
   th: "ย้ายไปที่ %{name}"
@@ -1308,6 +1415,7 @@ sel.open:
   pt-BR: Abrir
   ja: 開く
   ru: "Открыть"
+  uk: Відкрити
   fr: "Ouvrir"
   ko: "열기"
   th: "เปิด"
@@ -1320,6 +1428,7 @@ sel.cut:
   pt-BR: Recortar
   ja: 切り取り
   ru: "Вырезать"
+  uk: Вирізати
   fr: "Couper"
   ko: "잘라내기"
   th: "ตัด"
@@ -1332,6 +1441,7 @@ sel.copy:
   pt-BR: Copiar
   ja: コピー
   ru: "Копировать"
+  uk: Копіювати
   fr: "Copier"
   ko: "복사"
   th: "คัดลอก"
@@ -1344,6 +1454,7 @@ sel.rename:
   pt-BR: Renomear
   ja: 名前の変更
   ru: "Переименовать"
+  uk: Перейменувати
   fr: "Renommer"
   ko: "이름 바꾸기"
   th: "เปลี่ยนชื่อ"
@@ -1356,6 +1467,7 @@ sel.more:
   pt-BR: Mais ações
   ja: その他の操作
   ru: "Другие действия"
+  uk: Інші дії
   fr: "Plus d'actions"
   ko: "기타 작업"
   th: "การทำงานเพิ่มเติม"
@@ -1368,6 +1480,7 @@ sel.delete:
   pt-BR: Excluir
   ja: 削除
   ru: "Удалить"
+  uk: Видалити
   fr: "Supprimer"
   ko: "삭제"
   th: "ลบ"
@@ -1380,6 +1493,7 @@ info.matched_one:
   pt-BR: 1 resultado
   ja: 1 件一致
   ru: "1 совпадение"
+  uk: 1 збіг
   fr: "1 résultat"
   ko: "1개 일치"
   th: "ตรงกัน 1 รายการ"
@@ -1392,6 +1506,7 @@ info.matched_other:
   pt-BR: "%{count} resultados"
   ja: "%{count} 件一致"
   ru: "Совпадений: %{count}"
+  uk: "Збігів: %{count}"
   fr: "%{count} résultats"
   ko: "%{count}개 일치"
   th: "ตรงกัน %{count} รายการ"
@@ -1404,6 +1519,7 @@ info.showing_first:
   pt-BR: " (mostrando os primeiros %{count})"
   ja: "（先頭の %{count} 件を表示）"
   ru: " (показаны первые %{count})"
+  uk: " (показано перших: %{count})"
   fr: " (affichage des %{count} premiers)"
   ko: " (처음 %{count}개 표시)"
   th: " (แสดง %{count} รายการแรก)"
@@ -1416,6 +1532,7 @@ info.scanned:
   pt-BR: "%{count} itens verificados"
   ja: "%{count} 個の項目をスキャンしました"
   ru: "Просмотрено элементов: %{count}"
+  uk: "Проскановано об’єктів: %{count}"
   fr: "%{count} éléments analysés"
   ko: "%{count}개 항목을 검사했습니다"
   th: "สแกนแล้ว %{count} รายการ"
@@ -1428,6 +1545,7 @@ info.content_read_one:
   pt-BR: 1 arquivo lido
   ja: 1 個のファイルを読み取りました
   ru: "Прочитан 1 файл"
+  uk: Прочитано 1 файл
   fr: "1 fichier lu"
   ko: "파일 1개를 읽었습니다"
   th: "อ่านแล้ว 1 ไฟล์"
@@ -1440,6 +1558,7 @@ info.content_read_other:
   pt-BR: "%{count} arquivos lidos"
   ja: "%{count} 個のファイルを読み取りました"
   ru: "Прочитано файлов: %{count}"
+  uk: "Прочитано файлів: %{count}"
   fr: "%{count} fichiers lus"
   ko: "파일 %{count}개를 읽었습니다"
   th: "อ่านแล้ว %{count} ไฟล์"
@@ -1452,6 +1571,7 @@ info.content_reading:
   pt-BR: Pesquisando conteúdo… %{read} de %{total} arquivos
   ja: 内容を検索中… %{read} / %{total} ファイル
   ru: "Поиск по содержимому… файлов: %{read} из %{total}"
+  uk: Пошук у вмісті… %{read} з %{total} файлів
   fr: "Recherche dans le contenu… %{read} fichiers sur %{total}"
   ko: "내용 검색 중… 파일 %{total}개 중 %{read}개"
   th: "กำลังค้นหาเนื้อหา… %{read} จาก %{total} ไฟล์"
@@ -1464,6 +1584,7 @@ info.searching:
   pt-BR: Pesquisando… %{scanned}
   ja: 検索中… %{scanned}
   ru: "Поиск… %{scanned}"
+  uk: Пошук… %{scanned}
   fr: "Recherche… %{scanned}"
   ko: "검색 중… %{scanned}"
   th: "กำลังค้นหา… %{scanned}"
@@ -1476,6 +1597,7 @@ info.truncated:
   pt-BR: Resultados demais; refine a pesquisa
   ja: 結果が多すぎます。検索を絞り込んでください
   ru: "Слишком много результатов; уточните поиск"
+  uk: Забагато результатів; уточніть пошук
   fr: "Trop de résultats ; affinez la recherche"
   ko: "결과가 너무 많습니다. 검색 범위를 좁혀 주세요"
   th: "ผลลัพธ์มากเกินไป โปรดจำกัดการค้นหาให้แคบลง"
@@ -1488,6 +1610,7 @@ info.unreadable_one:
   pt-BR: 1 pasta não pôde ser lida
   ja: 1 個のフォルダーを読み取れませんでした
   ru: "Не удалось прочитать 1 папку"
+  uk: 1 папку не вдалося прочитати
   fr: "1 dossier n'a pas pu être lu"
   ko: "폴더 1개를 읽을 수 없습니다"
   th: "อ่านโฟลเดอร์ไม่ได้ 1 โฟลเดอร์"
@@ -1500,6 +1623,7 @@ info.unreadable_other:
   pt-BR: "%{count} pastas não puderam ser lidas"
   ja: "%{count} 個のフォルダーを読み取れませんでした"
   ru: "Не удалось прочитать папок: %{count}"
+  uk: "Не вдалося прочитати папок: %{count}"
   fr: "%{count} dossiers n'ont pas pu être lus"
   ko: "폴더 %{count}개를 읽을 수 없습니다"
   th: "อ่านโฟลเดอร์ไม่ได้ %{count} โฟลเดอร์"
@@ -1512,6 +1636,7 @@ info.filtered:
   pt-BR: "%{shown} de %{total} itens correspondem"
   ja: "%{total} 個中 %{shown} 個が一致"
   ru: "Подходит элементов: %{shown} из %{total}"
+  uk: "Відповідає об’єктів: %{shown} з %{total}"
   fr: "%{shown} éléments sur %{total} correspondent"
   ko: "%{total}개 항목 중 %{shown}개 일치"
   th: "ตรงกัน %{shown} จาก %{total} รายการ"
@@ -1524,6 +1649,7 @@ info.items_one:
   pt-BR: 1 item
   ja: 1 個の項目
   ru: "1 элемент"
+  uk: 1 об’єкт
   fr: "1 élément"
   ko: "1개 항목"
   th: "1 รายการ"
@@ -1536,6 +1662,7 @@ info.items_other:
   pt-BR: "%{count} itens"
   ja: "%{count} 個の項目"
   ru: "Элементов: %{count}"
+  uk: "Об’єктів: %{count}"
   fr: "%{count} éléments"
   ko: "%{count}개 항목"
   th: "%{count} รายการ"
@@ -1548,6 +1675,7 @@ time.today:
   pt-BR: Hoje %{time}
   ja: 今日 %{time}
   ru: "Сегодня %{time}"
+  uk: Сьогодні, %{time}
   fr: "Aujourd'hui, %{time}"
   ko: "오늘 %{time}"
   th: "วันนี้ %{time}"
@@ -1560,6 +1688,7 @@ time.yesterday:
   pt-BR: Ontem %{time}
   ja: 昨日 %{time}
   ru: "Вчера %{time}"
+  uk: Учора, %{time}
   fr: "Hier, %{time}"
   ko: "어제 %{time}"
   th: "เมื่อวาน %{time}"
@@ -1572,6 +1701,7 @@ time.this_year:
   pt-BR: "%{day}/%{month}"
   ja: "%{month}/%{day}"
   ru: "%{day}.%{month}"
+  uk: "%{day}.%{month}"
   fr: "%{day}/%{month}"
   ko: "%{month}/%{day}"
   th: "%{day}/%{month}"
@@ -1584,6 +1714,7 @@ time.date:
   pt-BR: "%{day}/%{month}/%{year}"
   ja: "%{year}/%{month}/%{day}"
   ru: "%{day}.%{month}.%{year}"
+  uk: "%{day}.%{month}.%{year}"
   fr: "%{day}/%{month}/%{year}"
   ko: "%{year}/%{month}/%{day}"
   th: "%{day}/%{month}/%{year}"
@@ -1596,6 +1727,7 @@ path.edit_tip:
   pt-BR: Clique para digitar um caminho (Ctrl+L)
   ja: クリックしてパスを入力 (Ctrl+L)
   ru: "Нажмите, чтобы ввести путь (Ctrl+L)"
+  uk: Клацніть, щоб ввести шлях (Ctrl+L)
   fr: "Cliquez pour saisir un chemin (Ctrl+L)"
   ko: "클릭하여 경로 입력 (Ctrl+L)"
   th: "คลิกเพื่อพิมพ์พาธ (Ctrl+L)"
@@ -1608,6 +1740,7 @@ path.no_folders:
   pt-BR: Nenhuma pasta
   ja: フォルダーがありません
   ru: "Нет папок"
+  uk: Немає папок
   fr: "Aucun dossier"
   ko: "폴더 없음"
   th: "ไม่มีโฟลเดอร์"
@@ -1620,6 +1753,7 @@ path.history:
   pt-BR: Locais recentes
   ja: 最近の場所
   ru: "Недавние расположения"
+  uk: Нещодавні розташування
   fr: "Emplacements récents"
   ko: "최근 위치"
   th: "ตำแหน่งล่าสุด"
@@ -1632,6 +1766,7 @@ path.no_history:
   pt-BR: Nenhum local recente
   ja: 最近の場所はありません
   ru: "Нет недавних расположений"
+  uk: Немає нещодавніх розташувань
   fr: "Aucun emplacement récent"
   ko: "최근 위치 없음"
   th: "ไม่มีตำแหน่งล่าสุด"
@@ -1644,6 +1779,7 @@ path.suggest_hint:
   pt-BR: "↑↓ escolher · Tab completar · Enter ir"
   ja: "↑↓ 選択 · Tab 補完 · Enter 移動"
   ru: "↑↓ — выбор · Tab — дополнить · Enter — перейти"
+  uk: "↑↓ — вибір · Tab — доповнення · Enter — перехід"
   fr: "↑↓ choisir · Tab compléter · Entrée valider"
   ko: "↑↓ 선택 · Tab 완성 · Enter 이동"
   th: "↑↓ เลือก · Tab เติมให้ครบ · Enter ไป"
@@ -1656,6 +1792,7 @@ group.today:
   pt-BR: Hoje
   ja: 今日
   ru: "Сегодня"
+  uk: Сьогодні
   fr: "Aujourd'hui"
   ko: "오늘"
   th: "วันนี้"
@@ -1668,6 +1805,7 @@ group.yesterday:
   pt-BR: Ontem
   ja: 昨日
   ru: "Вчера"
+  uk: Учора
   fr: "Hier"
   ko: "어제"
   th: "เมื่อวาน"
@@ -1680,6 +1818,7 @@ group.this_week:
   pt-BR: Início desta semana
   ja: 今週前半
   ru: "Ранее на этой неделе"
+  uk: Раніше цього тижня
   fr: "Plus tôt cette semaine"
   ko: "이번 주 초"
   th: "ก่อนหน้านี้ในสัปดาห์นี้"
@@ -1692,6 +1831,7 @@ group.last_week:
   pt-BR: Semana passada
   ja: 先週
   ru: "На прошлой неделе"
+  uk: Минулого тижня
   fr: "La semaine dernière"
   ko: "지난주"
   th: "สัปดาห์ที่แล้ว"
@@ -1704,6 +1844,7 @@ group.this_month:
   pt-BR: Início deste mês
   ja: 今月前半
   ru: "Ранее в этом месяце"
+  uk: Раніше цього місяця
   fr: "Plus tôt ce mois-ci"
   ko: "이번 달 초"
   th: "ก่อนหน้านี้ในเดือนนี้"
@@ -1716,6 +1857,7 @@ group.last_month:
   pt-BR: Mês passado
   ja: 先月
   ru: "В прошлом месяце"
+  uk: Минулого місяця
   fr: "Le mois dernier"
   ko: "지난달"
   th: "เดือนที่แล้ว"
@@ -1728,6 +1870,7 @@ group.this_year:
   pt-BR: Início deste ano
   ja: 今年前半
   ru: "Ранее в этом году"
+  uk: Раніше цього року
   fr: "Plus tôt cette année"
   ko: "올해 초"
   th: "ก่อนหน้านี้ในปีนี้"
@@ -1740,6 +1883,7 @@ group.year:
   pt-BR: "%{year}"
   ja: "%{year}"
   ru: "%{year}"
+  uk: "%{year}"
   fr: "%{year}"
   ko: "%{year}"
   th: "%{year}"
@@ -1752,6 +1896,7 @@ group.future:
   pt-BR: No futuro
   ja: 将来
   ru: "В будущем"
+  uk: У майбутньому
   fr: "Dans le futur"
   ko: "미래"
   th: "ในอนาคต"
@@ -1764,6 +1909,7 @@ group.unknown:
   pt-BR: Desconhecido
   ja: 不明
   ru: "Неизвестно"
+  uk: Невідомо
   fr: "Inconnu"
   ko: "알 수 없음"
   th: "ไม่ทราบ"
@@ -1776,6 +1922,7 @@ group.other:
   pt-BR: Outros
   ja: その他
   ru: "Другое"
+  uk: Інші
   fr: "Autre"
   ko: "기타"
   th: "อื่นๆ"
@@ -1788,6 +1935,7 @@ group.no_extension:
   pt-BR: Sem extensão
   ja: 拡張子なし
   ru: "Без расширения"
+  uk: Без розширення
   fr: "Sans extension"
   ko: "확장명 없음"
   th: "ไม่มีนามสกุล"
@@ -1800,6 +1948,7 @@ group.no_attributes:
   pt-BR: Sem atributos
   ja: 属性なし
   ru: "Без атрибутов"
+  uk: Без атрибутів
   fr: "Sans attributs"
   ko: "특성 없음"
   th: "ไม่มีแอตทริบิวต์"
@@ -1812,6 +1961,7 @@ group.size_empty:
   pt-BR: Vazio (0 KB)
   ja: 空 (0 KB)
   ru: "Пустые (0 КБ)"
+  uk: Порожні (0 КБ)
   fr: "Vide (0 Ko)"
   ko: "비어 있음 (0 KB)"
   th: "ว่างเปล่า (0 KB)"
@@ -1824,6 +1974,7 @@ group.size_tiny:
   pt-BR: Minúsculo (0 – 16 KB)
   ja: 極小 (0 – 16 KB)
   ru: "Крошечные (0 – 16 КБ)"
+  uk: Крихітні (0–16 КБ)
   fr: "Minuscule (0 – 16 Ko)"
   ko: "아주 작음 (0 – 16 KB)"
   th: "เล็กมาก (0 – 16 KB)"
@@ -1836,6 +1987,7 @@ group.size_small:
   pt-BR: Pequeno (16 KB – 1 MB)
   ja: 小 (16 KB – 1 MB)
   ru: "Маленькие (16 КБ – 1 МБ)"
+  uk: Малі (16 КБ–1 МБ)
   fr: "Petit (16 Ko – 1 Mo)"
   ko: "작음 (16 KB – 1 MB)"
   th: "เล็ก (16 KB – 1 MB)"
@@ -1848,6 +2000,7 @@ group.size_medium:
   pt-BR: Médio (1 – 128 MB)
   ja: 中 (1 – 128 MB)
   ru: "Средние (1 – 128 МБ)"
+  uk: Середні (1–128 МБ)
   fr: "Moyen (1 – 128 Mo)"
   ko: "보통 (1 – 128 MB)"
   th: "กลาง (1 – 128 MB)"
@@ -1860,6 +2013,7 @@ group.size_large:
   pt-BR: Grande (128 MB – 1 GB)
   ja: 大 (128 MB – 1 GB)
   ru: "Большие (128 МБ – 1 ГБ)"
+  uk: Великі (128 МБ–1 ГБ)
   fr: "Grand (128 Mo – 1 Go)"
   ko: "큼 (128 MB – 1 GB)"
   th: "ใหญ่ (128 MB – 1 GB)"
@@ -1872,6 +2026,7 @@ group.size_huge:
   pt-BR: Enorme (1 – 4 GB)
   ja: 特大 (1 – 4 GB)
   ru: "Огромные (1 – 4 ГБ)"
+  uk: Дуже великі (1–4 ГБ)
   fr: "Énorme (1 – 4 Go)"
   ko: "아주 큼 (1 – 4 GB)"
   th: "ใหญ่มาก (1 – 4 GB)"
@@ -1884,6 +2039,7 @@ group.size_gigantic:
   pt-BR: Gigante (> 4 GB)
   ja: 超特大 (> 4 GB)
   ru: "Гигантские (> 4 ГБ)"
+  uk: Гігантські (> 4 ГБ)
   fr: "Gigantesque (> 4 Go)"
   ko: "거대 (> 4 GB)"
   th: "ใหญ่มหึมา (> 4 GB)"
@@ -1896,6 +2052,7 @@ info.hidden:
   pt-BR: "%{count} ocultos (Ctrl+H para mostrar)"
   ja: "%{count} 個非表示 (Ctrl+H で表示)"
   ru: "Скрыто: %{count} (Ctrl+H — показать)"
+  uk: "Приховано: %{count} (Ctrl+H — показати)"
   fr: "%{count} masqués (Ctrl+H pour afficher)"
   ko: "%{count}개 숨김 (Ctrl+H로 표시)"
   th: "ซ่อนอยู่ %{count} รายการ (กด Ctrl+H เพื่อแสดง)"
@@ -1908,6 +2065,7 @@ info.hidden_short:
   pt-BR: "%{count} ocultos"
   ja: "%{count} 個非表示"
   ru: "Скрыто: %{count}"
+  uk: "Приховано: %{count}"
   fr: "%{count} masqués"
   ko: "%{count}개 숨김"
   th: "ซ่อนอยู่ %{count} รายการ"
@@ -1920,6 +2078,7 @@ info.size_files:
   pt-BR: "%{size} em arquivos"
   ja: "ファイル %{size}"
   ru: "В файлах: %{size}"
+  uk: "%{size} у файлах"
   fr: "%{size} dans les fichiers"
   ko: "파일 %{size}"
   th: "%{size} ในไฟล์"
@@ -1932,6 +2091,7 @@ info.size_total:
   pt-BR: "%{size} com subpastas"
   ja: "サブフォルダーを含め %{size}"
   ru: "С вложенными папками: %{size}"
+  uk: "%{size} з вкладеними папками"
   fr: "%{size} avec les sous-dossiers"
   ko: "하위 폴더 포함 %{size}"
   th: "%{size} รวมโฟลเดอร์ย่อย"
@@ -1944,6 +2104,7 @@ info.size_show:
   pt-BR: Mostrar o tamanho da pasta
   ja: フォルダーのサイズを表示
   ru: "Показать размер папки"
+  uk: Показати розмір папки
   fr: "Afficher la taille du dossier"
   ko: "폴더 크기 표시"
   th: "แสดงขนาดของโฟลเดอร์"
@@ -1956,6 +2117,7 @@ info.size_hide:
   pt-BR: Ocultar o tamanho da pasta
   ja: フォルダーのサイズを非表示
   ru: "Скрыть размер папки"
+  uk: Приховати розмір папки
   fr: "Masquer la taille du dossier"
   ko: "폴더 크기 숨기기"
   th: "ซ่อนขนาดของโฟลเดอร์"
@@ -1968,6 +2130,7 @@ info.loading:
   pt-BR: Carregando…
   ja: 読み込み中…
   ru: "Загрузка…"
+  uk: Завантаження…
   fr: "Chargement…"
   ko: "로드하는 중…"
   th: "กำลังโหลด…"
@@ -1981,6 +2144,7 @@ col.name:
   pt-BR: Nome
   ja: 名前
   ru: "Имя"
+  uk: Ім’я
   fr: "Nom"
   ko: "이름"
   th: "ชื่อ"
@@ -1993,6 +2157,7 @@ col.location:
   pt-BR: Local
   ja: 場所
   ru: "Расположение"
+  uk: Розташування
   fr: "Emplacement"
   ko: "위치"
   th: "ตำแหน่งที่ตั้ง"
@@ -2005,6 +2170,7 @@ col.created:
   pt-BR: Data de criação
   ja: 作成日時
   ru: "Дата создания"
+  uk: Дата створення
   fr: "Date de création"
   ko: "만든 날짜"
   th: "วันที่สร้าง"
@@ -2017,6 +2183,7 @@ col.modified:
   pt-BR: Data de modificação
   ja: 更新日時
   ru: "Дата изменения"
+  uk: Дата змінення
   fr: "Modifié le"
   ko: "수정한 날짜"
   th: "วันที่แก้ไข"
@@ -2029,6 +2196,7 @@ col.type:
   pt-BR: Tipo
   ja: 種類
   ru: "Тип"
+  uk: Тип
   fr: "Type"
   ko: "종류"
   th: "ชนิด"
@@ -2041,6 +2209,7 @@ col.size:
   pt-BR: Tamanho
   ja: サイズ
   ru: "Размер"
+  uk: Розмір
   fr: "Taille"
   ko: "크기"
   th: "ขนาด"
@@ -2053,6 +2222,7 @@ col.extension:
   pt-BR: Extensão
   ja: 拡張子
   ru: "Расширение"
+  uk: Розширення
   fr: "Extension"
   ko: "확장명"
   th: "นามสกุล"
@@ -2065,6 +2235,7 @@ col.attributes:
   pt-BR: Atributos
   ja: 属性
   ru: "Атрибуты"
+  uk: Атрибути
   fr: "Attributs"
   ko: "특성"
   th: "แอตทริบิวต์"
@@ -2078,6 +2249,7 @@ col.permissions:
   pt-BR: Permissões
   ja: アクセス権
   ru: "Права"
+  uk: Дозволи
   fr: "Permissions"
   ko: "권한"
   th: "สิทธิ์"
@@ -2090,6 +2262,7 @@ col.link_target:
   pt-BR: Destino do link
   ja: リンク先
   ru: "Объект ссылки"
+  uk: Ціль посилання
   fr: "Cible du lien"
   ko: "링크 대상"
   th: "เป้าหมายของลิงก์"
@@ -2102,6 +2275,7 @@ col.dimensions:
   pt-BR: Dimensões
   ja: 大きさ
   ru: "Размеры"
+  uk: Розміри
   fr: "Dimensions"
   ko: "치수"
   th: "ขนาดภาพ"
@@ -2114,6 +2288,7 @@ col.sort_hint:
   pt-BR: Shift+clique para ordenar também por esta
   ja: Shift+クリックでこの列も並べ替えに追加
   ru: "Shift+щелчок — добавить сортировку по этому столбцу"
+  uk: Shift+клацання — додаткове сортування за цим
   fr: "Shift+clic pour trier aussi par cette colonne"
   ko: "Shift+클릭하면 이 열도 정렬에 추가됩니다"
   th: "กด Shift ค้างแล้วคลิกเพื่อเรียงลำดับตามคอลัมน์นี้ด้วย"
@@ -2126,6 +2301,7 @@ list.here:
   pt-BR: "(esta pasta)"
   ja: "（このフォルダー）"
   ru: "(эта папка)"
+  uk: "(ця папка)"
   fr: "(ce dossier)"
   ko: "(이 폴더)"
   th: "(โฟลเดอร์นี้)"
@@ -2138,6 +2314,7 @@ list.search_prompt:
   pt-BR: Digite um nome para pesquisar nesta pasta e nas subpastas
   ja: 名前を入力して、このフォルダーとサブフォルダーを検索
   ru: "Введите имя для поиска в этой папке и ее подпапках"
+  uk: Введіть ім’я для пошуку в цій папці та її вкладених папках
   fr: "Saisissez un nom pour rechercher dans ce dossier et ses sous-dossiers"
   ko: "이름을 입력하여 이 폴더와 하위 폴더 검색"
   th: "พิมพ์ชื่อเพื่อค้นหาในโฟลเดอร์นี้และโฟลเดอร์ย่อย"
@@ -2150,6 +2327,7 @@ list.search_in_prompt:
   pt-BR: Digite um nome para pesquisar em %{name} e nas subpastas
   ja: 名前を入力して、%{name} とサブフォルダーを検索
   ru: "Введите имя для поиска в «%{name}» и его подпапках"
+  uk: Введіть ім’я для пошуку в папці %{name} та її вкладених папках
   fr: "Saisissez un nom pour rechercher dans %{name} et ses sous-dossiers"
   ko: "이름을 입력하여 %{name}과(와) 하위 폴더 검색"
   th: "พิมพ์ชื่อเพื่อค้นหาใน %{name} และโฟลเดอร์ย่อย"
@@ -2162,6 +2340,7 @@ list.no_match:
   pt-BR: Nenhum item correspondente
   ja: 一致する項目はありません
   ru: "Нет подходящих элементов"
+  uk: Немає збігів
   fr: "Aucun élément correspondant"
   ko: "일치하는 항목이 없습니다"
   th: "ไม่มีรายการที่ตรงกัน"
@@ -2174,6 +2353,7 @@ list.similar:
   pt-BR: Resultados semelhantes
   ja: 類似の結果
   ru: "Похожие результаты"
+  uk: Схожі результати
   fr: "Résultats similaires"
   ko: "비슷한 결과"
   th: "ผลลัพธ์ที่คล้ายกัน"
@@ -2186,6 +2366,7 @@ list.similar_only:
   pt-BR: Nenhuma correspondência exata; mostrando resultados semelhantes
   ja: 完全に一致する項目はありません。類似の結果を表示しています
   ru: "Точных совпадений нет; показаны похожие результаты"
+  uk: Точних збігів немає; показано схожі результати
   fr: "Aucune correspondance exacte ; affichage de résultats similaires"
   ko: "정확히 일치하는 항목이 없습니다. 비슷한 결과를 표시합니다"
   th: "ไม่มีรายการที่ตรงทั้งหมด แสดงผลลัพธ์ที่คล้ายกัน"
@@ -2198,6 +2379,7 @@ list.searching:
   pt-BR: Pesquisando…
   ja: 検索中…
   ru: "Поиск…"
+  uk: Пошук…
   fr: "Recherche…"
   ko: "검색하는 중…"
   th: "กำลังค้นหา…"
@@ -2210,6 +2392,7 @@ list.searching_contents:
   pt-BR: Pesquisando no conteúdo dos arquivos…
   ja: ファイルの内容を検索中…
   ru: "Поиск по содержимому файлов…"
+  uk: Пошук у вмісті файлів…
   fr: "Recherche dans le contenu des fichiers…"
   ko: "파일 내용 검색하는 중…"
   th: "กำลังค้นหาเนื้อหาของไฟล์…"
@@ -2222,6 +2405,7 @@ list.no_filter_match:
   pt-BR: Nenhum item corresponde ao filtro
   ja: フィルターに一致する項目はありません
   ru: "Нет элементов, подходящих под фильтр"
+  uk: Жоден об’єкт не відповідає фільтру
   fr: "Aucun élément ne correspond au filtre"
   ko: "필터와 일치하는 항목이 없습니다"
   th: "ไม่มีรายการที่ตรงกับตัวกรอง"
@@ -2234,6 +2418,7 @@ list.no_filter_hint:
   pt-BR: Pressione Esc para limpar o filtro
   ja: Esc キーでフィルターをクリア
   ru: "Нажмите Esc, чтобы сбросить фильтр"
+  uk: Натисніть Esc, щоб очистити фільтр
   fr: "Appuyez sur Échap pour effacer le filtre"
   ko: "Esc 키를 눌러 필터 지우기"
   th: "กด Esc เพื่อล้างตัวกรอง"
@@ -2246,6 +2431,7 @@ list.empty:
   pt-BR: Esta pasta está vazia
   ja: このフォルダーは空です
   ru: "Эта папка пуста"
+  uk: Ця папка порожня
   fr: "Ce dossier est vide"
   ko: "이 폴더는 비어 있습니다"
   th: "โฟลเดอร์นี้ว่างเปล่า"
@@ -2258,6 +2444,7 @@ list.blank_disc:
   pt-BR: Este disco está em branco
   ja: このディスクは空白です
   ru: "Этот диск пуст"
+  uk: Цей диск порожній
   fr: "Ce disque est vierge"
   ko: "이 디스크는 비어 있습니다"
   th: "ดิสก์นี้ว่างเปล่า"
@@ -2270,6 +2457,7 @@ list.blank_disc_hint:
   pt-BR: O Arke ainda não consegue gravar discos.
   ja: Arke はまだディスクに書き込めません。
   ru: "Arke пока не умеет записывать диски."
+  uk: Arke поки не вміє записувати диски.
   fr: "Arke ne peut pas encore graver de disques."
   ko: "Arke는 아직 디스크에 쓸 수 없습니다."
   th: "Arke ยังไม่สามารถเขียนดิสก์ได้"
@@ -2282,6 +2470,7 @@ list.burn_in_explorer:
   pt-BR: Gravar com o Explorador de Arquivos
   ja: エクスプローラーで書き込む
   ru: "Записать с помощью Проводника"
+  uk: Записати за допомогою Провідника
   fr: "Graver avec l'Explorateur de fichiers"
   ko: "파일 탐색기로 디스크에 쓰기"
   th: "เขียนดิสก์ด้วย File Explorer"
@@ -2294,6 +2483,7 @@ list.no_shares:
   pt-BR: Nenhuma pasta compartilhada
   ja: 共有フォルダーはありません
   ru: "Нет общих папок"
+  uk: Немає спільних папок
   fr: "Aucun dossier partagé"
   ko: "공유 폴더가 없습니다"
   th: "ไม่มีโฟลเดอร์ที่แชร์"
@@ -2306,6 +2496,7 @@ list.empty_hint:
   pt-BR: Arraste arquivos para cá ou pressione Ctrl+Shift+N para uma nova pasta
   ja: ここにファイルをドラッグするか、Ctrl+Shift+N で新しいフォルダーを作成
   ru: "Перетащите сюда файлы или нажмите Ctrl+Shift+N, чтобы создать папку"
+  uk: Перетягніть файли сюди або натисніть Ctrl+Shift+N, щоб створити папку
   fr: "Faites glisser des fichiers ici ou appuyez sur Ctrl+Shift+N pour créer un dossier"
   ko: "여기로 파일을 끌어 놓거나 Ctrl+Shift+N을 눌러 새 폴더를 만드세요"
   th: "ลากไฟล์มาวางที่นี่ หรือกด Ctrl+Shift+N เพื่อสร้างโฟลเดอร์ใหม่"
@@ -2318,6 +2509,7 @@ list.failed_title:
   pt-BR: Não foi possível abrir “%{name}”
   ja: "「%{name}」を開けませんでした"
   ru: "Не удалось открыть «%{name}»"
+  uk: Не вдалося відкрити «%{name}»
   fr: "Impossible d'ouvrir « %{name} »"
   ko: "“%{name}”을(를) 열 수 없습니다"
   th: "ไม่สามารถเปิด “%{name}”"
@@ -2330,6 +2522,7 @@ list.failed_edit:
   pt-BR: Editar caminho (Ctrl+L)
   ja: パスを編集 (Ctrl+L)
   ru: "Изменить путь (Ctrl+L)"
+  uk: Змінити шлях (Ctrl+L)
   fr: "Modifier le chemin (Ctrl+L)"
   ko: "경로 편집 (Ctrl+L)"
   th: "แก้ไขพาธ (Ctrl+L)"
@@ -2344,6 +2537,7 @@ list.get_access:
   pt-BR: "Obter acesso permanente…"
   ja: "永続的にアクセス許可を取得…"
   ru: "Получить постоянный доступ…"
+  uk: Отримати постійний доступ…
   fr: "Obtenir l'accès de façon permanente…"
   ko: "영구적으로 액세스 권한 얻기…"
   th: "รับสิทธิ์เข้าถึงแบบถาวร…"
@@ -2356,6 +2550,7 @@ list.access_title:
   pt-BR: "Você precisa de permissão para abrir “%{name}”"
   ja: "「%{name}」を開くにはアクセス許可が必要です"
   ru: "Нужно разрешение, чтобы открыть «%{name}»"
+  uk: Потрібен дозвіл, щоб відкрити «%{name}»
   fr: "Une autorisation est nécessaire pour ouvrir « %{name} »"
   ko: "“%{name}”을(를) 열려면 권한이 필요합니다"
   th: "ต้องมีสิทธิ์จึงจะเปิด “%{name}” ได้"
@@ -2368,6 +2563,7 @@ list.access_continue:
   pt-BR: Continuar
   ja: 続行
   ru: Продолжить
+  uk: Продовжити
   fr: Continuer
   ko: 계속
   th: ดำเนินการต่อ
@@ -2380,6 +2576,7 @@ list.access_body:
   pt-BR: "Você ainda não tem acesso a esta pasta. Clique em Continuar para obter acesso permanente; o Windows pede permissão de administrador antes."
   ja: このフォルダーへのアクセス許可がまだありません。[続行] を押すと永続的にアクセスできるようになります。先に Windows が管理者の承認を求めます。
   ru: "У вас пока нет доступа к этой папке. Нажмите «Продолжить», чтобы получить постоянный доступ; сначала Windows запросит права администратора."
+  uk: У вас ще немає доступу до цієї папки. Натисніть «Продовжити», щоб отримати постійний доступ; спочатку Windows запитає дозвіл адміністратора.
   fr: "Vous n'avez pas encore accès à ce dossier. Continuez pour en obtenir l'accès permanent ; Windows demande d'abord l'autorisation d'un administrateur."
   ko: 아직 이 폴더에 액세스할 권한이 없습니다. [계속]을 누르면 영구적으로 액세스할 수 있으며, Windows에서 먼저 관리자 승인을 요청합니다.
   th: คุณยังไม่มีสิทธิ์เข้าถึงโฟลเดอร์นี้ กด “ดำเนินการต่อ” เพื่อรับสิทธิ์เข้าถึงแบบถาวร โดย Windows จะขอสิทธิ์ผู้ดูแลระบบก่อน
@@ -2392,6 +2589,7 @@ list.cannot_show:
   pt-BR: Este local não pode ser exibido
   ja: この場所は表示できません
   ru: "Это расположение нельзя показать"
+  uk: Це розташування не вдається показати
   fr: "Cet emplacement ne peut pas être affiché"
   ko: "이 위치는 표시할 수 없습니다"
   th: "ไม่สามารถแสดงตำแหน่งนี้ได้"
@@ -2404,6 +2602,7 @@ preview.encoding:
   pt-BR: Codificação
   ja: エンコード
   ru: "Кодировка"
+  uk: Кодування
   fr: "Encodage"
   ko: "인코딩"
   th: "การเข้ารหัส"
@@ -2416,6 +2615,7 @@ preview.encoding_legacy:
   pt-BR: Padrão do sistema (ANSI)
   ja: システム既定 (ANSI)
   ru: "Системная по умолчанию (ANSI)"
+  uk: Системне за замовчуванням (ANSI)
   fr: "Par défaut du système (ANSI)"
   ko: "시스템 기본값 (ANSI)"
   th: "ค่าเริ่มต้นของระบบ (ANSI)"
@@ -2428,6 +2628,7 @@ preview.archive_summary:
   pt-BR: "%{files}, %{dirs} · %{size} descompactados"
   ja: "%{files}、%{dirs} · 展開後 %{size}"
   ru: "%{files}, %{dirs} · %{size} в распакованном виде"
+  uk: "%{files}, %{dirs} · %{size} розпаковано"
   fr: "%{files}, %{dirs} · %{size} décompressés"
   ko: "%{files}, %{dirs} · 압축 해제 시 %{size}"
   th: "%{files}, %{dirs} · %{size} เมื่อแตกไฟล์"
@@ -2440,6 +2641,7 @@ preview.archive_partial:
   pt-BR: " (somente a primeira parte)"
   ja: "（先頭部分のみ）"
   ru: " (только начало)"
+  uk: " (лише перша частина)"
   fr: " (première partie seulement)"
   ko: " (앞부분만)"
   th: " (เฉพาะส่วนแรก)"
@@ -2452,6 +2654,7 @@ preview.more_unknown:
   pt-BR: Mais itens não exibidos
   ja: 表示されていない項目がほかにもあります
   ru: "Другие элементы не показаны"
+  uk: Інші об’єкти не показано
   fr: "D'autres éléments ne sont pas affichés"
   ko: "표시되지 않은 항목이 더 있습니다"
   th: "ไม่ได้แสดงรายการเพิ่มเติม"
@@ -2464,6 +2667,7 @@ preview.taken:
   pt-BR: Tirada em
   ja: 撮影日時
   ru: "Снято"
+  uk: Знято
   fr: "Pris le"
   ko: "촬영한 날짜"
   th: "ถ่ายเมื่อ"
@@ -2476,6 +2680,7 @@ preview.camera:
   pt-BR: Câmera
   ja: カメラ
   ru: "Камера"
+  uk: Камера
   fr: "Appareil photo"
   ko: "카메라"
   th: "กล้อง"
@@ -2488,6 +2693,7 @@ preview.lens:
   pt-BR: Lente
   ja: レンズ
   ru: "Объектив"
+  uk: Об’єктив
   fr: "Objectif"
   ko: "렌즈"
   th: "เลนส์"
@@ -2500,6 +2706,7 @@ preview.exposure:
   pt-BR: Exposição
   ja: 露出
   ru: "Экспозиция"
+  uk: Експозиція
   fr: "Exposition"
   ko: "노출"
   th: "การรับแสง"
@@ -2512,6 +2719,7 @@ preview.range:
   pt-BR: "%{from} – %{to}"
   ja: "%{from} – %{to}"
   ru: "%{from} – %{to}"
+  uk: "%{from}–%{to}"
   fr: "%{from} – %{to}"
   ko: "%{from} – %{to}"
   th: "%{from} – %{to}"
@@ -2524,6 +2732,7 @@ preview.selected_one:
   pt-BR: 1 item selecionado
   ja: 1 個の項目を選択
   ru: "Выбран 1 элемент"
+  uk: Вибрано 1 об’єкт
   fr: "1 élément sélectionné"
   ko: "항목 1개 선택됨"
   th: "เลือก 1 รายการ"
@@ -2536,6 +2745,7 @@ preview.selected_other:
   pt-BR: "%{count} itens selecionados"
   ja: "%{count} 個の項目を選択"
   ru: "Выбрано элементов: %{count}"
+  uk: "Вибрано об’єктів: %{count}"
   fr: "%{count} éléments sélectionnés"
   ko: "항목 %{count}개 선택됨"
   th: "เลือก %{count} รายการ"
@@ -2548,6 +2758,7 @@ preview.selected_parts:
   pt-BR: "%{files}, %{dirs}"
   ja: "%{files}、%{dirs}"
   ru: "%{files}, %{dirs}"
+  uk: "%{files}, %{dirs}"
   fr: "%{files}, %{dirs}"
   ko: "%{files}, %{dirs}"
   th: "%{files}, %{dirs}"
@@ -2560,6 +2771,7 @@ preview.files_only_one:
   pt-BR: 1 arquivo
   ja: 1 個のファイル
   ru: "1 файл"
+  uk: 1 файл
   fr: "1 fichier"
   ko: "파일 1개"
   th: "1 ไฟล์"
@@ -2572,6 +2784,7 @@ preview.files_only_other:
   pt-BR: "%{count} arquivos"
   ja: "%{count} 個のファイル"
   ru: "Файлов: %{count}"
+  uk: "Файлів: %{count}"
   fr: "%{count} fichiers"
   ko: "파일 %{count}개"
   th: "%{count} ไฟล์"
@@ -2584,6 +2797,7 @@ preview.dirs_only_one:
   pt-BR: 1 pasta
   ja: 1 個のフォルダー
   ru: "1 папка"
+  uk: 1 папка
   fr: "1 dossier"
   ko: "폴더 1개"
   th: "1 โฟลเดอร์"
@@ -2596,6 +2810,7 @@ preview.dirs_only_other:
   pt-BR: "%{count} pastas"
   ja: "%{count} 個のフォルダー"
   ru: "Папок: %{count}"
+  uk: "Папок: %{count}"
   fr: "%{count} dossiers"
   ko: "폴더 %{count}개"
   th: "%{count} โฟลเดอร์"
@@ -2608,6 +2823,7 @@ preview.total_size:
   pt-BR: Tamanho total
   ja: 合計サイズ
   ru: "Общий размер"
+  uk: Загальний розмір
   fr: "Taille totale"
   ko: "총 크기"
   th: "ขนาดรวม"
@@ -2620,6 +2836,7 @@ preview.modified_range:
   pt-BR: Modificado
   ja: 更新日時
   ru: "Изменено"
+  uk: Змінено
   fr: "Modifié"
   ko: "수정한 날짜"
   th: "แก้ไขเมื่อ"
@@ -2632,6 +2849,7 @@ preview.by_type:
   pt-BR: Por tipo
   ja: 種類別
   ru: "По типам"
+  uk: За типом
   fr: "Par type"
   ko: "종류별"
   th: "ตามชนิด"
@@ -2644,6 +2862,7 @@ preview.other_types:
   pt-BR: "Outros tipos: %{count}"
   ja: "その他の種類: %{count}"
   ru: "Другие типы: %{count}"
+  uk: "Інші типи: %{count}"
   fr: "Autres types : %{count}"
   ko: "기타 종류: %{count}"
   th: "ชนิดอื่น: %{count}"
@@ -2656,6 +2875,7 @@ preview.too_many:
   pt-BR: Itens demais para resumir
   ja: 多すぎて集計できません
   ru: "Слишком много для сводки"
+  uk: Забагато для підсумку
   fr: "Trop d'éléments pour un résumé"
   ko: "너무 많아 요약할 수 없습니다"
   th: "มีมากเกินกว่าจะสรุปได้"
@@ -2668,6 +2888,7 @@ preview.more_items:
   pt-BR: mais %{count}
   ja: ほか %{count} 個
   ru: "Еще %{count}"
+  uk: "Ще: %{count}"
   fr: "%{count} de plus"
   ko: "%{count}개 더 있음"
   th: "อีก %{count} รายการ"
@@ -2680,6 +2901,7 @@ search.index_network_total_one:
   pt-BR: "Rede: 1 item"
   ja: "ネットワーク: 1 個の項目"
   ru: "Сеть: 1 элемент"
+  uk: "Мережа: 1 об’єкт"
   fr: "Réseau : 1 élément"
   ko: "네트워크: 항목 1개"
   th: "เครือข่าย: 1 รายการ"
@@ -2692,6 +2914,7 @@ search.index_network_total_other:
   pt-BR: "Rede: %{count} itens"
   ja: "ネットワーク: %{count} 個の項目"
   ru: "Сеть: элементов — %{count}"
+  uk: "Мережа: об’єктів — %{count}"
   fr: "Réseau : %{count} éléments"
   ko: "네트워크: 항목 %{count}개"
   th: "เครือข่าย: %{count} รายการ"
@@ -2704,6 +2927,7 @@ search.index_network_items_one:
   pt-BR: 1 item indexado
   ja: 1 個の項目をインデックス化済み
   ru: "Проиндексирован 1 элемент"
+  uk: Проіндексовано 1 об’єкт
   fr: "1 élément indexé"
   ko: "항목 1개 인덱싱됨"
   th: "จัดทำดัชนี 1 รายการแล้ว"
@@ -2716,6 +2940,7 @@ search.index_network_items_other:
   pt-BR: "%{count} itens indexados"
   ja: "%{count} 個の項目をインデックス化済み"
   ru: "Проиндексировано элементов: %{count}"
+  uk: "Проіндексовано об’єктів: %{count}"
   fr: "%{count} éléments indexés"
   ko: "항목 %{count}개 인덱싱됨"
   th: "จัดทำดัชนี %{count} รายการแล้ว"
@@ -2728,6 +2953,7 @@ search.index_network_building:
   pt-BR: Indexando…
   ja: インデックス作成中…
   ru: "Индексирование…"
+  uk: Індексування…
   fr: "Indexation…"
   ko: "인덱싱하는 중…"
   th: "กำลังจัดทำดัชนี…"
@@ -2740,6 +2966,7 @@ search.index_network_offline:
   pt-BR: " (%{count} offline, mostrando os últimos resultados)"
   ja: "（%{count} 個オフライン、前回の結果を表示中）"
   ru: " (не в сети: %{count}, показаны последние результаты)"
+  uk: " (поза мережею: %{count}, показано останні результати)"
   fr: " (%{count} hors ligne, derniers résultats affichés)"
   ko: " (%{count}개 오프라인, 마지막 결과 표시 중)"
   th: " (ออฟไลน์ %{count} รายการ แสดงผลล่าสุด)"
@@ -2752,6 +2979,7 @@ search.index_network_unreachable:
   pt-BR: " (offline, mostrando os últimos resultados)"
   ja: "（オフライン、前回の結果を表示中）"
   ru: " (не в сети, показаны последние результаты)"
+  uk: " (недоступно, показано останні результати)"
   fr: " (hors ligne, derniers résultats affichés)"
   ko: " (오프라인, 마지막 결과 표시 중)"
   th: " (ออฟไลน์ แสดงผลล่าสุด)"
@@ -2764,6 +2992,7 @@ search.index_waiting:
   pt-BR: " · Poucos recursos, atualizando mais tarde"
   ja: " · リソース不足のため、後で更新します"
   ru: " · Не хватает ресурсов, обновление позже"
+  uk: " · Бракує ресурсів, оновлення пізніше"
   fr: " · Ressources faibles, mise à jour plus tard"
   ko: " · 리소스가 부족하여 나중에 업데이트합니다"
   th: " · ทรัพยากรเหลือน้อย จะอัปเดตภายหลัง"
@@ -2776,6 +3005,7 @@ search.index_partial:
   pt-BR: " · Pastas demais para acompanhar todas; o restante é atualizado diariamente"
   ja: " · フォルダーが多すぎてすべては追跡できません。残りは毎日更新します"
   ru: " · Слишком много папок, чтобы следить за всеми; остальные обновляются ежедневно"
+  uk: " · Забагато папок, щоб відстежувати всі; решта оновлюється щодня"
   fr: " · Trop de dossiers pour tous les suivre ; le reste est mis à jour chaque jour"
   ko: " · 폴더가 너무 많아 모두 추적할 수 없습니다. 나머지는 매일 업데이트됩니다"
   th: " · มีโฟลเดอร์มากเกินกว่าจะติดตามได้ทั้งหมด ส่วนที่เหลือจะอัปเดตทุกวัน"
@@ -2788,6 +3018,7 @@ search.index_network_large:
   pt-BR: "Muito grande: considere adicionar apenas as pastas que você usa"
   ja: 非常に大きいため、使うフォルダーだけを追加することをお勧めします
   ru: "Очень большое: лучше добавить только используемые папки"
+  uk: "Дуже велика: додавайте лише потрібні папки"
   fr: "Très volumineux : envisagez de n'ajouter que les dossiers que vous utilisez"
   ko: "매우 크므로 사용하는 폴더만 추가하는 것이 좋습니다"
   th: "ใหญ่มาก: ควรเพิ่มเฉพาะโฟลเดอร์ที่ใช้งาน"
@@ -2800,6 +3031,7 @@ search.index_network_dormant:
   pt-BR: últimos resultados; atualiza depois que você abrir
   ja: 前回の結果です。開くと更新されます
   ru: "последние результаты; обновится после открытия"
+  uk: останні результати; оновиться після відкриття
   fr: "derniers résultats ; mise à jour après son ouverture"
   ko: "마지막 결과입니다. 열면 업데이트됩니다"
   th: "ผลล่าสุด จะอัปเดตหลังจากที่คุณเปิด"
@@ -2812,6 +3044,7 @@ search.index_network_waiting:
   pt-BR: Indexado depois que você abrir uma vez
   ja: 一度開くとインデックス化されます
   ru: "Индексируется после первого открытия"
+  uk: Індексується після першого відкриття
   fr: "Indexé après sa première ouverture"
   ko: "한 번 열면 인덱싱됩니다"
   th: "จะจัดทำดัชนีหลังจากที่คุณเปิดครั้งแรก"
@@ -2824,6 +3057,7 @@ props.items_one:
   pt-BR: "%{count} item"
   ja: "%{count} 個の項目"
   ru: "%{count} элемент"
+  uk: "%{count} об’єкт"
   fr: "%{count} élément"
   ko: "항목 %{count}개"
   th: "%{count} รายการ"
@@ -2836,6 +3070,7 @@ props.items_other:
   pt-BR: "%{count} itens"
   ja: "%{count} 個の項目"
   ru: "Элементов: %{count}"
+  uk: "Об’єктів: %{count}"
   fr: "%{count} éléments"
   ko: "항목 %{count}개"
   th: "%{count} รายการ"
@@ -2848,6 +3083,7 @@ props.n_files_one:
   pt-BR: "%{count} arquivo"
   ja: "%{count} 個のファイル"
   ru: "%{count} файл"
+  uk: "%{count} файл"
   fr: "%{count} fichier"
   ko: "파일 %{count}개"
   th: "%{count} ไฟล์"
@@ -2860,6 +3096,7 @@ props.n_files_other:
   pt-BR: "%{count} arquivos"
   ja: "%{count} 個のファイル"
   ru: "Файлов: %{count}"
+  uk: "Файлів: %{count}"
   fr: "%{count} fichiers"
   ko: "파일 %{count}개"
   th: "%{count} ไฟล์"
@@ -2872,6 +3109,7 @@ props.n_folders_one:
   pt-BR: "%{count} pasta"
   ja: "%{count} 個のフォルダー"
   ru: "%{count} папка"
+  uk: "%{count} папка"
   fr: "%{count} dossier"
   ko: "폴더 %{count}개"
   th: "%{count} โฟลเดอร์"
@@ -2884,6 +3122,7 @@ props.n_folders_other:
   pt-BR: "%{count} pastas"
   ja: "%{count} 個のフォルダー"
   ru: "Папок: %{count}"
+  uk: "Папок: %{count}"
   fr: "%{count} dossiers"
   ko: "폴더 %{count}개"
   th: "%{count} โฟลเดอร์"
@@ -2896,6 +3135,7 @@ props.contains:
   pt-BR: "%{files}, %{folders}"
   ja: "%{files}、%{folders}"
   ru: "%{files}, %{folders}"
+  uk: "%{files}, %{folders}"
   fr: "%{files}, %{folders}"
   ko: "%{files}, %{folders}"
   th: "%{files}, %{folders}"
@@ -2908,6 +3148,7 @@ props.contains_label:
   pt-BR: Contém
   ja: 内容
   ru: "Содержит"
+  uk: Містить
   fr: "Contient"
   ko: "포함"
   th: "ประกอบด้วย"
@@ -2920,6 +3161,7 @@ props.unreadable_one:
   pt-BR: "%{count} item não pôde ser lido"
   ja: "%{count} 個の項目を読み取れませんでした"
   ru: "Не удалось прочитать %{count} элемент"
+  uk: "%{count} об’єкт не вдалося прочитати"
   fr: "%{count} élément n'a pas pu être lu"
   ko: "항목 %{count}개를 읽을 수 없습니다"
   th: "อ่าน %{count} รายการไม่ได้"
@@ -2932,6 +3174,7 @@ props.unreadable_other:
   pt-BR: "%{count} itens não puderam ser lidos"
   ja: "%{count} 個の項目を読み取れませんでした"
   ru: "Не удалось прочитать элементов: %{count}"
+  uk: "Не вдалося прочитати об’єктів: %{count}"
   fr: "%{count} éléments n'ont pas pu être lus"
   ko: "항목 %{count}개를 읽을 수 없습니다"
   th: "อ่าน %{count} รายการไม่ได้"
@@ -2944,6 +3187,7 @@ props.bytes:
   pt-BR: "%{size} (%{bytes} bytes)"
   ja: "%{size} (%{bytes} バイト)"
   ru: "%{size} (%{bytes} байт)"
+  uk: "%{size} (%{bytes} байт)"
   fr: "%{size} (%{bytes} octets)"
   ko: "%{size} (%{bytes}바이트)"
   th: "%{size} (%{bytes} ไบต์)"
@@ -2956,6 +3200,7 @@ props.bytes_only:
   pt-BR: "%{bytes} bytes"
   ja: "%{bytes} バイト"
   ru: "%{bytes} байт"
+  uk: "%{bytes} байт"
   fr: "%{bytes} octets"
   ko: "%{bytes}바이트"
   th: "%{bytes} ไบต์"
@@ -2968,6 +3213,7 @@ props.at_least:
   pt-BR: "%{size}, no mínimo"
   ja: "%{size} 以上"
   ru: "%{size}, как минимум"
+  uk: "%{size}, щонайменше"
   fr: "%{size}, au moins"
   ko: "%{size} 이상"
   th: "อย่างน้อย %{size}"
@@ -2980,6 +3226,7 @@ props.size_on_disk:
   pt-BR: Tamanho em disco
   ja: ディスク上のサイズ
   ru: "На диске"
+  uk: Розмір на диску
   fr: "Taille sur le disque"
   ko: "디스크 할당 크기"
   th: "ขนาดบนดิสก์"
@@ -2992,6 +3239,7 @@ props.accessed:
   pt-BR: Data de acesso
   ja: アクセス日時
   ru: "Дата открытия"
+  uk: Дата доступу
   fr: "Dernier accès"
   ko: "액세스한 날짜"
   th: "วันที่เข้าถึง"
@@ -3004,6 +3252,7 @@ props.calculating:
   pt-BR: Calculando…
   ja: 計算中…
   ru: "Вычисление…"
+  uk: Обчислення…
   fr: "Calcul…"
   ko: "계산하는 중…"
   th: "กำลังคำนวณ…"
@@ -3016,6 +3265,7 @@ props.stop:
   pt-BR: Parar
   ja: 停止
   ru: "Остановить"
+  uk: Зупинити
   fr: "Arrêter"
   ko: "중지"
   th: "หยุด"
@@ -3028,6 +3278,7 @@ props.read_only:
   pt-BR: Somente leitura
   ja: 読み取り専用
   ru: "Только чтение"
+  uk: Лише для читання
   fr: "Lecture seule"
   ko: "읽기 전용"
   th: "อ่านอย่างเดียว"
@@ -3040,6 +3291,7 @@ props.hidden:
   pt-BR: Oculto
   ja: 隠しファイル
   ru: "Скрытый"
+  uk: Прихований
   fr: "Masqué"
   ko: "숨김"
   th: "ซ่อน"
@@ -3052,6 +3304,7 @@ props.attr_failed:
   pt-BR: "Não foi possível alterar o atributo: %{error}"
   ja: "属性を変更できませんでした: %{error}"
   ru: "Не удалось изменить атрибут: %{error}"
+  uk: "Не вдалося змінити атрибут: %{error}"
   fr: "Impossible de modifier l'attribut : %{error}"
   ko: "특성을 변경할 수 없습니다: %{error}"
   th: "เปลี่ยนแอตทริบิวต์ไม่สำเร็จ: %{error}"
@@ -3064,6 +3317,7 @@ props.rename_failed:
   pt-BR: "Não foi possível renomear: %{error}"
   ja: "名前を変更できませんでした: %{error}"
   ru: "Не удалось переименовать: %{error}"
+  uk: "Не вдалося перейменувати: %{error}"
   fr: "Impossible de renommer : %{error}"
   ko: "이름을 바꿀 수 없습니다: %{error}"
   th: "เปลี่ยนชื่อไม่สำเร็จ: %{error}"
@@ -3076,6 +3330,7 @@ props.opens_with:
   pt-BR: Abre com
   ja: プログラム
   ru: "Приложение"
+  uk: Відкривається за допомогою
   fr: "S'ouvre avec"
   ko: "연결 프로그램"
   th: "เปิดด้วย"
@@ -3088,6 +3343,7 @@ props.no_app:
   pt-BR: Nenhum programa
   ja: プログラムなし
   ru: "Нет программы"
+  uk: Немає програми
   fr: "Aucun programme"
   ko: "프로그램 없음"
   th: "ไม่มีโปรแกรม"
@@ -3100,6 +3356,7 @@ props.change:
   pt-BR: Alterar…
   ja: 変更…
   ru: "Изменить…"
+  uk: Змінити…
   fr: "Modifier…"
   ko: "변경…"
   th: "เปลี่ยน…"
@@ -3112,6 +3369,7 @@ props.shortcut_target:
   pt-BR: Destino
   ja: リンク先
   ru: "Объект"
+  uk: Ціль
   fr: "Cible"
   ko: "대상"
   th: "เป้าหมาย"
@@ -3124,6 +3382,7 @@ props.used:
   pt-BR: Usado
   ja: 使用領域
   ru: "Занято"
+  uk: Зайнято
   fr: "Utilisé"
   ko: "사용 중인 공간"
   th: "ใช้แล้ว"
@@ -3136,6 +3395,7 @@ props.free:
   pt-BR: Livre
   ja: 空き領域
   ru: "Свободно"
+  uk: Вільно
   fr: "Libre"
   ko: "사용 가능한 공간"
   th: "ว่าง"
@@ -3148,6 +3408,7 @@ props.capacity:
   pt-BR: Capacidade
   ja: 容量
   ru: "Емкость"
+  uk: Ємність
   fr: "Capacité"
   ko: "용량"
   th: "ความจุ"
@@ -3160,6 +3421,7 @@ props.file_system:
   pt-BR: Sistema de arquivos
   ja: ファイル システム
   ru: "Файловая система"
+  uk: Файлова система
   fr: "Système de fichiers"
   ko: "파일 시스템"
   th: "ระบบไฟล์"
@@ -3172,6 +3434,7 @@ props.windows_properties:
   pt-BR: Propriedades do Windows…
   ja: Windows のプロパティ…
   ru: "Свойства Windows…"
+  uk: Властивості Windows…
   fr: "Propriétés Windows…"
   ko: "Windows 속성…"
   th: "คุณสมบัติของ Windows…"
@@ -3184,6 +3447,7 @@ props.used_of:
   pt-BR: "%{used} usados de %{total}"
   ja: "%{total} 中 %{used} 使用"
   ru: "Занято %{used} из %{total}"
+  uk: Зайнято %{used} з %{total}
   fr: "%{used} utilisés sur %{total}"
   ko: "%{total} 중 %{used} 사용"
   th: "ใช้แล้ว %{used} จากทั้งหมด %{total}"
@@ -3196,6 +3460,7 @@ props.taken:
   pt-BR: Data da captura
   ja: 撮影日時
   ru: "Дата съемки"
+  uk: Дата знімання
   fr: "Date de prise de vue"
   ko: "촬영한 날짜"
   th: "วันที่ถ่าย"
@@ -3208,6 +3473,7 @@ props.act_open:
   pt-BR: Abrir
   ja: 開く
   ru: "Открыть"
+  uk: Відкрити
   fr: "Ouvrir"
   ko: "열기"
   th: "เปิด"
@@ -3220,6 +3486,7 @@ props.act_open_with:
   pt-BR: Abrir com…
   ja: プログラムから開く…
   ru: "Открыть с помощью…"
+  uk: Відкрити за допомогою…
   fr: "Ouvrir avec…"
   ko: "연결 프로그램…"
   th: "เปิดด้วย…"
@@ -3232,6 +3499,7 @@ props.act_favorite:
   pt-BR: Adicionar aos favoritos
   ja: お気に入りに追加
   ru: "Добавить в избранное"
+  uk: Додати до обраного
   fr: "Ajouter aux favoris"
   ko: "즐겨찾기에 추가"
   th: "เพิ่มในรายการโปรด"
@@ -3244,6 +3512,7 @@ props.act_unfavorite:
   pt-BR: Remover dos favoritos
   ja: お気に入りから削除
   ru: "Удалить из избранного"
+  uk: Вилучити з обраного
   fr: "Retirer des favoris"
   ko: "즐겨찾기에서 제거"
   th: "นำออกจากรายการโปรด"
@@ -3256,6 +3525,7 @@ props.act_show:
   pt-BR: Mostrar na pasta
   ja: フォルダーで表示
   ru: "Показать в папке"
+  uk: Показати в папці
   fr: "Afficher dans le dossier"
   ko: "폴더에서 표시"
   th: "แสดงในโฟลเดอร์"
@@ -3268,6 +3538,7 @@ props.general:
   pt-BR: Geral
   ja: 全般
   ru: "Общие"
+  uk: Загальні
   fr: "Général"
   ko: "일반"
   th: "ทั่วไป"
@@ -3280,6 +3551,7 @@ props.times:
   pt-BR: Datas
   ja: 日時
   ru: "Время"
+  uk: Час
   fr: "Dates"
   ko: "날짜 및 시간"
   th: "เวลา"
@@ -3292,6 +3564,7 @@ props.attributes:
   pt-BR: Atributos e segurança
   ja: 属性とセキュリティ
   ru: "Атрибуты и безопасность"
+  uk: Атрибути й безпека
   fr: "Attributs et sécurité"
   ko: "특성 및 보안"
   th: "แอตทริบิวต์และความปลอดภัย"
@@ -3304,6 +3577,7 @@ props.apply_inside:
   pt-BR: Aplicar aos itens dentro
   ja: 内部の項目にも適用
   ru: "Применить к элементам внутри"
+  uk: Застосувати до об’єктів усередині
   fr: "Appliquer aux éléments contenus"
   ko: "내부 항목에도 적용"
   th: "ใช้กับรายการภายใน"
@@ -3316,6 +3590,7 @@ props.downloaded:
   pt-BR: Baixado da internet
   ja: インターネットからダウンロードされたファイル
   ru: "Скачано из Интернета"
+  uk: Завантажено з Інтернету
   fr: "Téléchargé depuis Internet"
   ko: "인터넷에서 다운로드한 파일"
   th: "ดาวน์โหลดจากอินเทอร์เน็ต"
@@ -3328,6 +3603,7 @@ props.unblock:
   pt-BR: Desbloquear
   ja: ブロックの解除
   ru: "Разблокировать"
+  uk: Розблокувати
   fr: "Débloquer"
   ko: "차단 해제"
   th: "เลิกบล็อก"
@@ -3340,6 +3616,7 @@ props.hash_calculate:
   pt-BR: Calcular
   ja: 計算
   ru: "Вычислить"
+  uk: Обчислити
   fr: "Calculer"
   ko: "계산"
   th: "คำนวณ"
@@ -3352,6 +3629,7 @@ props.hash_copy:
   pt-BR: Copiar
   ja: コピー
   ru: "Копировать"
+  uk: Копіювати
   fr: "Copier"
   ko: "복사"
   th: "คัดลอก"
@@ -3364,6 +3642,7 @@ props.cancel:
   pt-BR: Cancelar
   ja: キャンセル
   ru: "Отмена"
+  uk: Скасувати
   fr: "Annuler"
   ko: "취소"
   th: "ยกเลิก"
@@ -3376,6 +3655,7 @@ props.space:
   pt-BR: Para onde vai o espaço
   ja: 容量の内訳
   ru: "Куда уходит место"
+  uk: На що витрачено місце
   fr: "Où va l'espace"
   ko: "공간 사용 내역"
   th: "พื้นที่ถูกใช้ไปกับอะไร"
@@ -3388,6 +3668,7 @@ props.cat_code:
   pt-BR: Código e build
   ja: コードとビルド
   ru: "Код и сборка"
+  uk: Код і збирання
   fr: "Code et build"
   ko: "코드 및 빌드"
   th: "โค้ดและการบิลด์"
@@ -3400,6 +3681,7 @@ props.cat_video:
   pt-BR: Vídeo
   ja: ビデオ
   ru: "Видео"
+  uk: Відео
   fr: "Vidéo"
   ko: "비디오"
   th: "วิดีโอ"
@@ -3412,6 +3694,7 @@ props.cat_images:
   pt-BR: Imagens
   ja: 画像
   ru: "Изображения"
+  uk: Зображення
   fr: "Images"
   ko: "이미지"
   th: "รูปภาพ"
@@ -3424,6 +3707,7 @@ props.cat_documents:
   pt-BR: Documentos
   ja: ドキュメント
   ru: "Документы"
+  uk: Документи
   fr: "Documents"
   ko: "문서"
   th: "เอกสาร"
@@ -3436,6 +3720,7 @@ props.cat_audio:
   pt-BR: Áudio
   ja: オーディオ
   ru: "Аудио"
+  uk: Аудіо
   fr: "Audio"
   ko: "오디오"
   th: "เสียง"
@@ -3448,6 +3733,7 @@ props.cat_archives:
   pt-BR: Arquivos compactados
   ja: アーカイブ
   ru: "Архивы"
+  uk: Архіви
   fr: "Archives"
   ko: "압축 파일"
   th: "ไฟล์บีบอัด"
@@ -3460,6 +3746,7 @@ props.cat_other:
   pt-BR: Outros
   ja: その他
   ru: "Другое"
+  uk: Інше
   fr: "Autre"
   ko: "기타"
   th: "อื่น ๆ"
@@ -3472,6 +3759,7 @@ props.close:
   pt-BR: Fechar
   ja: 閉じる
   ru: "Закрыть"
+  uk: Закрити
   fr: "Fermer"
   ko: "닫기"
   th: "ปิด"
@@ -3485,6 +3773,7 @@ split.drop_here:
   pt-BR: Solte para abrir “%{name}” lado a lado
   ja: ドロップして「%{name}」を並べて開く
   ru: "Отпустите, чтобы открыть «%{name}» рядом"
+  uk: Відпустіть, щоб відкрити «%{name}» поруч
   fr: "Déposer pour ouvrir « %{name} » côte à côte"
   ko: "놓으면 “%{name}”을(를) 나란히 엽니다"
   th: "วางเพื่อเปิด “%{name}” เคียงข้างกัน"
@@ -3497,6 +3786,7 @@ preview.dimensions:
   pt-BR: Dimensões
   ja: サイズ
   ru: "Размеры"
+  uk: Розміри
   fr: "Dimensions"
   ko: "크기"
   th: "ขนาดภาพ"
@@ -3509,6 +3799,7 @@ preview.duration:
   pt-BR: Duração
   ja: 長さ
   ru: "Длительность"
+  uk: Тривалість
   fr: "Durée"
   ko: "길이"
   th: "ความยาว"
@@ -3521,6 +3812,7 @@ preview.bitrate:
   pt-BR: Taxa de bits
   ja: ビット レート
   ru: "Скорость потока"
+  uk: Бітрейт
   fr: "Débit"
   ko: "비트 전송률"
   th: "บิตเรต"
@@ -3533,6 +3825,7 @@ preview.frame_rate:
   pt-BR: Taxa de quadros
   ja: フレーム率
   ru: "Частота кадров"
+  uk: Частота кадрів
   fr: "Fréquence d'images"
   ko: "프레임 속도"
   th: "อัตราเฟรม"
@@ -3545,6 +3838,7 @@ preview.nothing_selected:
   pt-BR: Selecione um item para visualizá-lo
   ja: 項目を選択するとプレビューが表示されます
   ru: "Выберите элемент для просмотра"
+  uk: Виберіть об’єкт, щоб переглянути його
   fr: "Sélectionnez un élément pour l'afficher en aperçu"
   ko: "항목을 선택하면 미리 볼 수 있습니다"
   th: "เลือกรายการเพื่อแสดงตัวอย่าง"
@@ -3557,6 +3851,7 @@ preview.info:
   pt-BR: Informações
   ja: 情報
   ru: "Сведения"
+  uk: Інформація
   fr: "Infos"
   ko: "정보"
   th: "ข้อมูล"
@@ -3569,6 +3864,7 @@ preview.hide_info:
   pt-BR: Ocultar detalhes
   ja: 詳細を非表示
   ru: "Скрыть сведения"
+  uk: Приховати подробиці
   fr: "Masquer les détails"
   ko: "세부 정보 숨기기"
   th: "ซ่อนรายละเอียด"
@@ -3581,6 +3877,7 @@ preview.show_info:
   pt-BR: Mostrar detalhes
   ja: 詳細を表示
   ru: "Показать сведения"
+  uk: Показати подробиці
   fr: "Afficher les détails"
   ko: "세부 정보 표시"
   th: "แสดงรายละเอียด"
@@ -3593,6 +3890,7 @@ preview.md_link_tip:
   pt-BR: "%{url}\nCtrl+clique para abrir"
   ja: "%{url}\nCtrl+クリックで開く"
   ru: "%{url}\nCtrl+щелчок — открыть"
+  uk: "%{url}\nCtrl+клацання — відкрити"
   fr: "%{url}\nCtrl+clic pour ouvrir"
   ko: "%{url}\nCtrl+클릭하여 열기"
   th: "%{url}\nCtrl+คลิกเพื่อเปิด"
@@ -3605,6 +3903,7 @@ preview.md_image:
   pt-BR: "[imagem]"
   ja: "[画像]"
   ru: "[изображение]"
+  uk: "[зображення]"
   fr: "[image]"
   ko: "[이미지]"
   th: "[รูปภาพ]"
@@ -3617,6 +3916,7 @@ preview.in_last_column:
   pt-BR: Visualizado na última coluna
   ja: 最後の列でプレビュー中
   ru: "Просматривается в последнем столбце"
+  uk: Переглядається в останньому стовпці
   fr: "Aperçu dans la dernière colonne"
   ko: "마지막 열에서 미리 보는 중"
   th: "แสดงตัวอย่างในคอลัมน์สุดท้าย"
@@ -3629,6 +3929,7 @@ preview.cloud:
   pt-BR: Arquivo somente online; é baixado ao abrir
   ja: オンライン専用ファイルです。開くとダウンロードされます
   ru: "Файл только в сети; скачивается при открытии"
+  uk: Файл лише онлайн; завантажиться під час відкриття
   fr: "Fichier en ligne uniquement ; il est téléchargé à l'ouverture"
   ko: "온라인 전용 파일입니다. 열면 다운로드됩니다"
   th: "ไฟล์ออนไลน์เท่านั้น จะดาวน์โหลดเมื่อเปิด"
@@ -3642,6 +3943,7 @@ search.index_enable_tip:
   pt-BR: Indexar nomes de arquivos em unidades locais
   ja: ローカル ドライブのファイル名をインデックス化
   ru: "Индексировать имена файлов на локальных дисках"
+  uk: Індексувати імена файлів на локальних дисках
   fr: "Indexer les noms de fichiers des lecteurs locaux"
   ko: "로컬 드라이브의 파일 이름 인덱싱"
   th: "จัดทำดัชนีชื่อไฟล์บนไดรฟ์ในเครื่อง"
@@ -3654,6 +3956,7 @@ search.index_building:
   pt-BR: Indexando… %{count} encontrados
   ja: インデックス作成中… %{count} 件検出
   ru: "Индексирование… найдено: %{count}"
+  uk: Індексування… знайдено %{count}
   fr: "Indexation… %{count} trouvés"
   ko: "인덱싱하는 중… %{count}개 찾음"
   th: "กำลังจัดทำดัชนี… พบ %{count} รายการ"
@@ -3666,6 +3969,7 @@ search.index_updating:
   pt-BR: "Este Computador: %{count} itens · atualizando"
   ja: "PC: %{count} 個の項目 · 更新中"
   ru: "Этот компьютер: элементов — %{count} · обновление"
+  uk: "Цей комп’ютер: об’єктів — %{count} · оновлення"
   fr: "Ce PC : %{count} éléments · mise à jour"
   ko: "내 PC: 항목 %{count}개 · 업데이트하는 중"
   th: "พีซีเครื่องนี้: %{count} รายการ · กำลังอัปเดต"
@@ -3678,6 +3982,7 @@ search.index_ready:
   pt-BR: "Este Computador: %{count} itens"
   ja: "PC: %{count} 個の項目"
   ru: "Этот компьютер: элементов — %{count}"
+  uk: "Цей комп’ютер: об’єктів — %{count}"
   fr: "Ce PC : %{count} éléments"
   ko: "내 PC: 항목 %{count}개"
   th: "พีซีเครื่องนี้: %{count} รายการ"
@@ -3690,6 +3995,7 @@ search.syntax:
   pt-BR: ext:pdf  size:>10mb  dm:today
   ja: ext:pdf  size:>10mb  dm:today
   ru: "ext:pdf  size:>10mb  dm:today"
+  uk: ext:pdf  size:>10mb  dm:today
   fr: "ext:pdf  size:>10mb  dm:today"
   ko: "ext:pdf  size:>10mb  dm:today"
   th: "ext:pdf  size:>10mb  dm:today"
@@ -3702,6 +4008,7 @@ search.index_rebuild:
   pt-BR: Recriar o índice agora
   ja: 今すぐインデックスを再構築
   ru: "Перестроить индекс сейчас"
+  uk: Перебудувати індекс зараз
   fr: "Reconstruire l'index maintenant"
   ko: "지금 인덱스 다시 만들기"
   th: "สร้างดัชนีใหม่ทันที"
@@ -3714,6 +4021,7 @@ search.index_rebuild_live:
   pt-BR: Verificar novamente agora
   ja: 今すぐ再スキャン
   ru: "Пересканировать сейчас"
+  uk: Сканувати зараз
   fr: "Réanalyser maintenant"
   ko: "지금 다시 검색"
   th: "สแกนใหม่ทันที"
@@ -3726,6 +4034,7 @@ search.index_live:
   pt-BR: "Este Computador: %{count} itens · em tempo real"
   ja: "PC: %{count} 個の項目 · ライブ"
   ru: "Этот компьютер: элементов — %{count} · в реальном времени"
+  uk: "Цей комп’ютер: об’єктів — %{count} · у реальному часі"
   fr: "Ce PC : %{count} éléments · en direct"
   ko: "내 PC: 항목 %{count}개 · 실시간"
   th: "พีซีเครื่องนี้: %{count} รายการ · แบบเรียลไทม์"
@@ -3738,6 +4047,7 @@ search.service_install:
   pt-BR: "Atualizações em tempo real: instale um serviço em segundo plano para captar também as alterações feitas com o Arke fechado (requer aprovação de administrador)"
   ja: "ライブ更新: バックグラウンド サービスをインストールすると、Arke を閉じている間の変更も反映されます（管理者の承認が必要）"
   ru: "Обновления в реальном времени: установите фоновую службу, чтобы учитывались и изменения, сделанные при закрытом Arke (требуется разрешение администратора)"
+  uk: "Оновлення в реальному часі: установіть фонову службу, щоб зміни, зроблені із закритим Arke, теж враховувалися (потрібне схвалення адміністратора)"
   fr: "Mises à jour en direct : installez un service en arrière-plan pour que les modifications faites pendant qu'Arke est fermé soient aussi prises en compte (nécessite l'approbation d'un administrateur)"
   ko: "실시간 업데이트: 백그라운드 서비스를 설치하면 Arke가 닫혀 있는 동안의 변경 사항도 반영됩니다(관리자 승인 필요)"
   th: "อัปเดตแบบเรียลไทม์: ติดตั้งบริการเบื้องหลังเพื่อให้รับการเปลี่ยนแปลงที่เกิดขึ้นขณะปิด Arke ด้วย (ต้องได้รับอนุมัติจากผู้ดูแลระบบ)"
@@ -3750,6 +4060,7 @@ search.service_live:
   pt-BR: Atualizando em tempo real. Clique para remover o serviço em segundo plano.
   ja: ライブ更新中です。クリックするとバックグラウンド サービスを削除します。
   ru: "Обновляется в реальном времени. Нажмите, чтобы удалить фоновую службу."
+  uk: Оновлюється в реальному часі. Клацніть, щоб вилучити фонову службу.
   fr: "Mise à jour en direct. Cliquez pour supprimer le service en arrière-plan."
   ko: "실시간으로 업데이트하는 중입니다. 클릭하면 백그라운드 서비스를 제거합니다."
   th: "กำลังอัปเดตแบบเรียลไทม์ คลิกเพื่อลบบริการเบื้องหลัง"
@@ -3762,6 +4073,7 @@ search.service_building:
   pt-BR: Criando o índice; as atualizações em tempo real começam quando terminar. Clique para remover o serviço em segundo plano.
   ja: インデックスを作成中です。完了後にライブ更新が始まります。クリックするとバックグラウンド サービスを削除します。
   ru: "Построение индекса; обновления в реальном времени начнутся по его завершении. Нажмите, чтобы удалить фоновую службу."
+  uk: Будується індекс; оновлення в реальному часі почнуться після завершення. Клацніть, щоб вилучити фонову службу.
   fr: "Création de l'index ; les mises à jour en direct démarrent à la fin. Cliquez pour supprimer le service en arrière-plan."
   ko: "인덱스를 만드는 중입니다. 완료되면 실시간 업데이트가 시작됩니다. 클릭하면 백그라운드 서비스를 제거합니다."
   th: "กำลังสร้างดัชนี การอัปเดตแบบเรียลไทม์จะเริ่มเมื่อเสร็จสิ้น คลิกเพื่อลบบริการเบื้องหลัง"
@@ -3774,6 +4086,7 @@ search.service_offline:
   pt-BR: O serviço em segundo plano não está conectado; usando atualizações normais por enquanto. Clique para removê-lo.
   ja: バックグラウンド サービスに接続されていないため、通常の更新を使用中です。クリックすると削除します。
   ru: "Фоновая служба не подключена; пока используется обычное обновление. Нажмите, чтобы удалить ее."
+  uk: Фонова служба не підключена; поки використовуються звичайні оновлення. Клацніть, щоб вилучити її.
   fr: "Le service en arrière-plan n'est pas connecté ; mises à jour normales pour l'instant. Cliquez pour le supprimer."
   ko: "백그라운드 서비스에 연결되어 있지 않아 지금은 일반 업데이트를 사용합니다. 클릭하면 제거합니다."
   th: "บริการเบื้องหลังไม่ได้เชื่อมต่อ ตอนนี้ใช้การอัปเดตตามปกติ คลิกเพื่อลบ"
@@ -3786,6 +4099,7 @@ search.service_busy:
   pt-BR: Aguardando aprovação do administrador…
   ja: 管理者の承認を待っています…
   ru: "Ожидание разрешения администратора…"
+  uk: Очікування схвалення адміністратора…
   fr: "En attente de l'approbation d'un administrateur…"
   ko: "관리자 승인을 기다리는 중…"
   th: "กำลังรอการอนุมัติจากผู้ดูแลระบบ…"
@@ -3798,6 +4112,7 @@ info.cached_refreshing:
   pt-BR: Mostrando o último conteúdo, atualizando…
   ja: 前回の内容を表示中、更新しています…
   ru: "Показано последнее содержимое, идет обновление…"
+  uk: Показано останній вміст, оновлення…
   fr: "Affichage du dernier contenu, actualisation…"
   ko: "마지막 내용을 표시하는 중, 새로 고치는 중…"
   th: "แสดงเนื้อหาล่าสุด กำลังรีเฟรช…"
@@ -3810,6 +4125,7 @@ info.cached_offline:
   pt-BR: Mostrando o último conteúdo (servidor inacessível)
   ja: 前回の内容を表示中（サーバーに接続できません）
   ru: "Показано последнее содержимое (сервер недоступен)"
+  uk: Показано останній вміст (сервер недоступний)
   fr: "Affichage du dernier contenu (serveur inaccessible)"
   ko: "마지막 내용을 표시하는 중(서버에 연결할 수 없음)"
   th: "แสดงเนื้อหาล่าสุด (เชื่อมต่อเซิร์ฟเวอร์ไม่ได้)"
@@ -3822,6 +4138,7 @@ compare.sync_tip:
   pt-BR: Navegação sincronizada
   ja: 同期ブラウズ
   ru: "Синхронный просмотр"
+  uk: Синхронізований перегляд
   fr: "Navigation synchronisée"
   ko: "동기화된 탐색"
   th: "การเรียกดูแบบซิงค์"
@@ -3834,6 +4151,7 @@ compare.compare_tip:
   pt-BR: Comparar pastas
   ja: フォルダーを比較
   ru: "Сравнить папки"
+  uk: Порівняти папки
   fr: "Comparer les dossiers"
   ko: "폴더 비교"
   th: "เปรียบเทียบโฟลเดอร์"
@@ -3846,6 +4164,7 @@ compare.working:
   pt-BR: Comparando…
   ja: 比較中…
   ru: "Сравнение…"
+  uk: Порівняння…
   fr: "Comparaison…"
   ko: "비교하는 중…"
   th: "กำลังเปรียบเทียบ…"
@@ -3858,6 +4177,7 @@ compare.same:
   pt-BR: Itens iguais
   ja: 同じ項目
   ru: "Одинаковые элементы"
+  uk: Однакові об’єкти
   fr: "Éléments identiques"
   ko: "동일한 항목"
   th: "รายการที่เหมือนกัน"
@@ -3870,6 +4190,7 @@ compare.differ_one:
   pt-BR: 1 diferente
   ja: 1 個が異なります
   ru: "Отличается 1"
+  uk: 1 відрізняється
   fr: "1 diffère"
   ko: "1개가 다름"
   th: "ต่างกัน 1 รายการ"
@@ -3882,6 +4203,7 @@ compare.differ_other:
   pt-BR: "%{count} diferentes"
   ja: "%{count} 個が異なります"
   ru: "Отличаются: %{count}"
+  uk: "Відрізняються: %{count}"
   fr: "%{count} diffèrent"
   ko: "%{count}개가 다름"
   th: "ต่างกัน %{count} รายการ"
@@ -3894,6 +4216,7 @@ compare.select:
   pt-BR: Selecionar
   ja: 選択
   ru: "Выделить"
+  uk: Вибрати
   fr: "Sélectionner"
   ko: "선택"
   th: "เลือก"
@@ -3906,6 +4229,7 @@ compare.select_tip:
   pt-BR: Seleciona as diferenças nos dois painéis
   ja: 両方のペインで異なる項目を選択
   ru: "Выделить различия в обеих панелях"
+  uk: Вибрати відмінності в обох панелях
   fr: "Sélectionner les différences dans les deux volets"
   ko: "두 창에서 다른 항목 선택"
   th: "เลือกรายการที่แตกต่างในทั้งสองบานหน้าต่าง"
@@ -3918,6 +4242,7 @@ compare.only_here:
   pt-BR: Só aqui
   ja: こちらのみ
   ru: "Только здесь"
+  uk: Лише тут
   fr: "Uniquement ici"
   ko: "여기에만 있음"
   th: "มีเฉพาะที่นี่"
@@ -3930,6 +4255,7 @@ compare.newer:
   pt-BR: Mais recente
   ja: 新しい
   ru: "Новее"
+  uk: Новіші
   fr: "Plus récent"
   ko: "더 최신"
   th: "ใหม่กว่า"
@@ -3942,6 +4268,7 @@ compare.older:
   pt-BR: Mais antigo
   ja: 古い
   ru: "Старее"
+  uk: Старіші
   fr: "Plus ancien"
   ko: "더 오래됨"
   th: "เก่ากว่า"
@@ -3954,6 +4281,7 @@ compare.differs:
   pt-BR: Diferente
   ja: 相違あり
   ru: "Отличается"
+  uk: Відрізняється
   fr: "Différent"
   ko: "다름"
   th: "แตกต่าง"
@@ -3967,6 +4295,7 @@ preview.pdf_unreadable:
   pt-BR: Este PDF não pode ser visualizado (pode estar protegido ou danificado)
   ja: この PDF はプレビューできません（保護されているか、破損している可能性があります）
   ru: "Этот PDF нельзя просмотреть (возможно, он защищен или поврежден)"
+  uk: Цей PDF не вдається переглянути (можливо, він захищений або пошкоджений)
   fr: "Impossible d'afficher l'aperçu de ce PDF (il est peut-être protégé ou endommagé)"
   ko: "이 PDF는 미리 볼 수 없습니다(보호되어 있거나 손상되었을 수 있습니다)"
   th: "ไม่สามารถแสดงตัวอย่าง PDF นี้ได้ (อาจถูกป้องกันหรือเสียหาย)"
@@ -3979,6 +4308,7 @@ preview.pages:
   pt-BR: Páginas
   ja: ページ
   ru: "Страницы"
+  uk: Сторінки
   fr: "Pages"
   ko: "페이지"
   th: "หน้า"
@@ -3991,6 +4321,7 @@ preview.gzip_name:
   pt-BR: Contém
   ja: 内容
   ru: "Содержит"
+  uk: Містить
   fr: "Contient"
   ko: "포함"
   th: "ประกอบด้วย"
@@ -4003,6 +4334,7 @@ preview.gzip_size:
   pt-BR: Tamanho original
   ja: 元のサイズ
   ru: "Исходный размер"
+  uk: Початковий розмір
   fr: "Taille d'origine"
   ko: "원본 크기"
   th: "ขนาดเดิม"
@@ -4015,6 +4347,7 @@ preview.page_of:
   pt-BR: Página %{page} de %{pages}
   ja: "%{page} / %{pages} ページ"
   ru: "Страница %{page} из %{pages}"
+  uk: Сторінка %{page} з %{pages}
   fr: "Page %{page} sur %{pages}"
   ko: "페이지 %{page}/%{pages}"
   th: "หน้า %{page} จาก %{pages}"
@@ -4027,6 +4360,7 @@ preview.prev_page:
   pt-BR: Página anterior
   ja: 前のページ
   ru: "Предыдущая страница"
+  uk: Попередня сторінка
   fr: "Page précédente"
   ko: "이전 페이지"
   th: "หน้าก่อนหน้า"
@@ -4039,6 +4373,7 @@ preview.next_page:
   pt-BR: Próxima página
   ja: 次のページ
   ru: "Следующая страница"
+  uk: Наступна сторінка
   fr: "Page suivante"
   ko: "다음 페이지"
   th: "หน้าถัดไป"
@@ -4052,6 +4387,7 @@ preview.office_unreadable:
   pt-BR: Não é possível visualizar este arquivo
   ja: このファイルはプレビューできません
   ru: "Этот файл нельзя просмотреть"
+  uk: Не вдається переглянути цей файл
   fr: "Impossible d'afficher l'aperçu de ce fichier"
   ko: "이 파일은 미리 볼 수 없습니다"
   th: "ไม่สามารถแสดงตัวอย่างไฟล์นี้ได้"
@@ -4064,6 +4400,7 @@ preview.office_protected:
   pt-BR: Este arquivo é protegido por senha
   ja: このファイルはパスワードで保護されています
   ru: "Этот файл защищен паролем"
+  uk: Цей файл захищено паролем
   fr: "Ce fichier est protégé par mot de passe"
   ko: "이 파일은 암호로 보호되어 있습니다"
   th: "ไฟล์นี้มีการป้องกันด้วยรหัสผ่าน"
@@ -4076,6 +4413,7 @@ preview.office_too_large:
   pt-BR: Grande demais para visualizar
   ja: 大きすぎてプレビューできません
   ru: "Слишком велик для просмотра"
+  uk: Завеликий для перегляду
   fr: "Trop volumineux pour l'aperçu"
   ko: "너무 커서 미리 볼 수 없습니다"
   th: "ใหญ่เกินกว่าจะแสดงตัวอย่าง"
@@ -4088,6 +4426,7 @@ preview.office_truncated:
   pt-BR: Visualização truncada
   ja: プレビューは途中までです
   ru: "Просмотр усечен"
+  uk: Перегляд скорочено
   fr: "Aperçu tronqué"
   ko: "미리 보기가 중간까지만 표시됩니다"
   th: "แสดงตัวอย่างเพียงบางส่วน"
@@ -4100,6 +4439,7 @@ preview.office_image:
   pt-BR: Imagem
   ja: 画像
   ru: "Изображение"
+  uk: Зображення
   fr: "Image"
   ko: "이미지"
   th: "รูปภาพ"
@@ -4112,6 +4452,7 @@ preview.sheet_partial:
   pt-BR: Mostrando as primeiras %{rows} linhas e %{cols} colunas
   ja: 先頭の %{rows} 行と %{cols} 列を表示しています
   ru: "Показаны первые строки (%{rows}) и столбцы (%{cols})"
+  uk: "Показано рядків: %{rows}, стовпців: %{cols}"
   fr: "Affichage des %{rows} premières lignes et des %{cols} premières colonnes"
   ko: "처음 %{rows}개 행과 %{cols}개 열을 표시합니다"
   th: "แสดง %{rows} แถวแรกและ %{cols} คอลัมน์แรก"
@@ -4124,6 +4465,7 @@ preview.sheet_more_rows:
   pt-BR: Mostrando as primeiras %{rows} linhas
   ja: 先頭の %{rows} 行を表示しています
   ru: "Показаны первые строки: %{rows}"
+  uk: "Показано рядків: %{rows}"
   fr: "Affichage des %{rows} premières lignes"
   ko: "처음 %{rows}개 행을 표시합니다"
   th: "แสดง %{rows} แถวแรก"
@@ -4136,6 +4478,7 @@ preview.sheet_more_cols:
   pt-BR: Mostrando as primeiras %{cols} colunas
   ja: 先頭の %{cols} 列を表示しています
   ru: "Показаны первые столбцы: %{cols}"
+  uk: "Показано стовпців: %{cols}"
   fr: "Affichage des %{cols} premières colonnes"
   ko: "처음 %{cols}개 열을 표시합니다"
   th: "แสดง %{cols} คอลัมน์แรก"
@@ -4148,6 +4491,7 @@ preview.sheet_empty:
   pt-BR: Esta planilha está vazia
   ja: このシートは空です
   ru: "Этот лист пуст"
+  uk: Цей аркуш порожній
   fr: "Cette feuille est vide"
   ko: "이 시트는 비어 있습니다"
   th: "ชีตนี้ว่างเปล่า"
@@ -4160,6 +4504,7 @@ preview.sheets:
   pt-BR: Planilhas
   ja: シート
   ru: "Листы"
+  uk: Аркуші
   fr: "Feuilles"
   ko: "시트"
   th: "ชีต"
@@ -4172,6 +4517,7 @@ preview.slides:
   pt-BR: Slides
   ja: スライド
   ru: "Слайды"
+  uk: Слайди
   fr: "Diapositives"
   ko: "슬라이드"
   th: "สไลด์"
@@ -4184,6 +4530,7 @@ preview.slide_of:
   pt-BR: Slide %{page} de %{pages}
   ja: スライド %{page} / %{pages}
   ru: "Слайд %{page} из %{pages}"
+  uk: Слайд %{page} з %{pages}
   fr: "Diapositive %{page} sur %{pages}"
   ko: "슬라이드 %{page}/%{pages}"
   th: "สไลด์ %{page} จาก %{pages}"
@@ -4196,6 +4543,7 @@ preview.prev_slide:
   pt-BR: Slide anterior
   ja: 前のスライド
   ru: "Предыдущий слайд"
+  uk: Попередній слайд
   fr: "Diapositive précédente"
   ko: "이전 슬라이드"
   th: "สไลด์ก่อนหน้า"
@@ -4208,6 +4556,7 @@ preview.next_slide:
   pt-BR: Próximo slide
   ja: 次のスライド
   ru: "Следующий слайд"
+  uk: Наступний слайд
   fr: "Diapositive suivante"
   ko: "다음 슬라이드"
   th: "สไลด์ถัดไป"
@@ -4220,6 +4569,7 @@ preview.slide_n:
   pt-BR: Slide %{n}
   ja: スライド %{n}
   ru: "Слайд %{n}"
+  uk: Слайд %{n}
   fr: "Diapositive %{n}"
   ko: "슬라이드 %{n}"
   th: "สไลด์ %{n}"
@@ -4232,6 +4582,7 @@ preview.slide_no_text:
   pt-BR: Sem texto neste slide
   ja: このスライドにテキストはありません
   ru: "На этом слайде нет текста"
+  uk: На цьому слайді немає тексту
   fr: "Aucun texte sur cette diapositive"
   ko: "이 슬라이드에는 텍스트가 없습니다"
   th: "สไลด์นี้ไม่มีข้อความ"
@@ -4244,6 +4595,7 @@ preview.ql_key_move:
   pt-BR: Anterior / próximo
   ja: 前へ / 次へ
   ru: "Предыдущий / следующий"
+  uk: Попередній / наступний
   fr: "Précédent / suivant"
   ko: "이전 / 다음"
   th: "ก่อนหน้า / ถัดไป"
@@ -4256,6 +4608,7 @@ preview.ql_key_pages:
   pt-BR: Páginas
   ja: ページ
   ru: "Страницы"
+  uk: Сторінки
   fr: "Pages"
   ko: "페이지"
   th: "หน้า"
@@ -4268,6 +4621,7 @@ preview.ql_key_play:
   pt-BR: Reproduzir / pausar
   ja: 再生 / 一時停止
   ru: "Воспроизведение / пауза"
+  uk: Відтворити / пауза
   fr: "Lecture / pause"
   ko: "재생 / 일시 중지"
   th: "เล่น / หยุดชั่วคราว"
@@ -4280,6 +4634,7 @@ preview.ql_key_seek:
   pt-BR: Voltar / avançar 5 s
   ja: 5 秒戻る / 進む
   ru: "Назад / вперед на 5 с"
+  uk: Назад / уперед на 5 с
   fr: "Reculer / avancer de 5 s"
   ko: "5초 뒤로 / 앞으로"
   th: "ย้อนกลับ / ไปข้างหน้า 5 วินาที"
@@ -4292,6 +4647,7 @@ preview.ql_key_fullscreen:
   pt-BR: Tela cheia
   ja: 全画面表示
   ru: "Во весь экран"
+  uk: Повний екран
   fr: "Plein écran"
   ko: "전체 화면"
   th: "เต็มหน้าจอ"
@@ -4304,6 +4660,7 @@ preview.video_fullscreen:
   pt-BR: Tela cheia
   ja: 全画面表示
   ru: "Во весь экран"
+  uk: Повний екран
   fr: "Plein écran"
   ko: "전체 화면"
   th: "เต็มหน้าจอ"
@@ -4316,6 +4673,7 @@ preview.video_exit_fullscreen:
   pt-BR: Sair da tela cheia
   ja: 全画面表示を終了
   ru: "Выйти из полноэкранного режима"
+  uk: Вийти з повного екрана
   fr: "Quitter le plein écran"
   ko: "전체 화면 종료"
   th: "ออกจากโหมดเต็มหน้าจอ"
@@ -4328,6 +4686,7 @@ preview.video_play:
   pt-BR: Reproduzir
   ja: 再生
   ru: "Воспроизвести"
+  uk: Відтворити
   fr: "Lire"
   ko: "재생"
   th: "เล่น"
@@ -4340,6 +4699,7 @@ preview.video_pause:
   pt-BR: Pausar
   ja: 一時停止
   ru: "Пауза"
+  uk: Пауза
   fr: "Pause"
   ko: "일시 중지"
   th: "หยุดชั่วคราว"
@@ -4352,6 +4712,7 @@ preview.video_mute:
   pt-BR: Silenciar
   ja: ミュート
   ru: "Выключить звук"
+  uk: Вимкнути звук
   fr: "Muet"
   ko: "음소거"
   th: "ปิดเสียง"
@@ -4364,6 +4725,7 @@ preview.video_unmute:
   pt-BR: Ativar som
   ja: ミュート解除
   ru: "Включить звук"
+  uk: Увімкнути звук
   fr: "Réactiver le son"
   ko: "음소거 해제"
   th: "เปิดเสียง"
@@ -4376,6 +4738,7 @@ preview.video_cant_play:
   pt-BR: Este vídeo não pode ser reproduzido aqui.
   ja: この動画はここでは再生できません。
   ru: "Это видео нельзя воспроизвести здесь."
+  uk: Це відео не можна відтворити тут.
   fr: "Cette vidéo ne peut pas être lue ici."
   ko: "이 동영상은 여기에서 재생할 수 없습니다."
   th: "ไม่สามารถเล่นวิดีโอนี้ที่นี่ได้"
@@ -4388,6 +4751,7 @@ preview.no_preview:
   pt-BR: Nenhuma visualização disponível
   ja: プレビューを利用できません
   ru: "Просмотр недоступен"
+  uk: Перегляд недоступний
   fr: "Aucun aperçu disponible"
   ko: "미리 보기를 사용할 수 없습니다"
   th: "ไม่มีตัวอย่าง"
@@ -4400,6 +4764,7 @@ preview.position:
   pt-BR: "%{index} de %{total}"
   ja: "%{index} / %{total}"
   ru: "%{index} из %{total}"
+  uk: "%{index} з %{total}"
   fr: "%{index} sur %{total}"
   ko: "%{index}/%{total}"
   th: "%{index} จาก %{total}"
@@ -4412,6 +4777,7 @@ preview.prev_item:
   pt-BR: Item anterior
   ja: 前の項目
   ru: "Предыдущий элемент"
+  uk: Попередній об’єкт
   fr: "Élément précédent"
   ko: "이전 항목"
   th: "รายการก่อนหน้า"
@@ -4424,6 +4790,7 @@ preview.next_item:
   pt-BR: Próximo item
   ja: 次の項目
   ru: "Следующий элемент"
+  uk: Наступний об’єкт
   fr: "Élément suivant"
   ko: "다음 항목"
   th: "รายการถัดไป"
@@ -4436,6 +4803,7 @@ preview.zoom_fit:
   pt-BR: Ajustar
   ja: フィット
   ru: "По размеру"
+  uk: За розміром
   fr: "Ajuster"
   ko: "맞춤"
   th: "พอดี"
@@ -4448,6 +4816,7 @@ preview.zoom_tip:
   pt-BR: Alternar entre ajustar e tamanho real (a roda também dá zoom)
   ja: フィットと実寸表示を切り替え（ホイールでもズームできます）
   ru: "Переключение между «по размеру» и реальным размером (колесо мыши тоже масштабирует)"
+  uk: Перемикає між уміщенням і фактичним розміром (колесо теж масштабує)
   fr: "Basculer entre ajusté et taille réelle (la molette zoome aussi)"
   ko: "화면 맞춤과 실제 크기 전환(휠로도 확대/축소할 수 있습니다)"
   th: "สลับระหว่างพอดีกับขนาดจริง (ล้อเมาส์ก็ซูมได้)"
@@ -4460,6 +4829,7 @@ preview.doc_zoom_tip:
   pt-BR: Voltar a 100% (Ctrl+roda ou Ctrl+= e Ctrl+- dão zoom)
   ja: 100% に戻す (Ctrl+ホイール、または Ctrl+= と Ctrl+- でズーム)
   ru: "Вернуться к 100% (Ctrl+колесо или Ctrl+= и Ctrl+- масштабируют)"
+  uk: "Повернутися до 100% (масштаб: Ctrl+колесо, Ctrl+= і Ctrl+-)"
   fr: "Retour à 100 % (Ctrl+molette ou Ctrl+= et Ctrl+- pour zoomer)"
   ko: "100%로 되돌리기(Ctrl+휠 또는 Ctrl+=, Ctrl+-로 확대/축소)"
   th: "กลับไปที่ 100% (Ctrl+ล้อเมาส์ หรือ Ctrl+= และ Ctrl+- เพื่อซูม)"
@@ -4472,6 +4842,7 @@ preview.pages_n_one:
   pt-BR: 1 página
   ja: 1 ページ
   ru: "1 страница"
+  uk: 1 сторінка
   fr: "1 page"
   ko: "1페이지"
   th: "1 หน้า"
@@ -4484,6 +4855,7 @@ preview.pages_n_other:
   pt-BR: "%{count} páginas"
   ja: "%{count} ページ"
   ru: "Страниц: %{count}"
+  uk: "Сторінок: %{count}"
   fr: "%{count} pages"
   ko: "%{count}페이지"
   th: "%{count} หน้า"
@@ -4496,6 +4868,7 @@ preview.slides_n_one:
   pt-BR: 1 slide
   ja: 1 枚のスライド
   ru: "1 слайд"
+  uk: 1 слайд
   fr: "1 diapositive"
   ko: "슬라이드 1개"
   th: "1 สไลด์"
@@ -4508,6 +4881,7 @@ preview.slides_n_other:
   pt-BR: "%{count} slides"
   ja: "%{count} 枚のスライド"
   ru: "Слайдов: %{count}"
+  uk: "Слайдів: %{count}"
   fr: "%{count} diapositives"
   ko: "슬라이드 %{count}개"
   th: "%{count} สไลด์"
@@ -4520,6 +4894,7 @@ preview.sheets_n_one:
   pt-BR: 1 planilha
   ja: 1 枚のシート
   ru: "1 лист"
+  uk: 1 аркуш
   fr: "1 feuille"
   ko: "시트 1개"
   th: "1 ชีต"
@@ -4532,6 +4907,7 @@ preview.sheets_n_other:
   pt-BR: "%{count} planilhas"
   ja: "%{count} 枚のシート"
   ru: "Листов: %{count}"
+  uk: "Аркушів: %{count}"
   fr: "%{count} feuilles"
   ko: "시트 %{count}개"
   th: "%{count} ชีต"
@@ -4544,6 +4920,7 @@ tabs.drop_new_window:
   pt-BR: Solte para abrir em uma nova janela
   ja: 離すと新しいウィンドウで開きます
   ru: "Отпустите, чтобы открыть в новом окне"
+  uk: Відпустіть, щоб відкрити в новому вікні
   fr: "Relâcher pour ouvrir dans une nouvelle fenêtre"
   ko: "놓으면 새 창에서 열립니다"
   th: "ปล่อยเพื่อเปิดในหน้าต่างใหม่"
@@ -4556,6 +4933,7 @@ tabs.drop_into_window:
   pt-BR: Solte para mover para esta janela
   ja: 離すとこのウィンドウに移動します
   ru: "Отпустите, чтобы переместить в это окно"
+  uk: Відпустіть, щоб перемістити в це вікно
   fr: "Relâcher pour déplacer vers cette fenêtre"
   ko: "놓으면 이 창으로 이동합니다"
   th: "ปล่อยเพื่อย้ายมายังหน้าต่างนี้"
@@ -4568,6 +4946,7 @@ tabs.all:
   pt-BR: Todas as guias
   ja: すべてのタブ
   ru: "Все вкладки"
+  uk: Усі вкладки
   fr: "Tous les onglets"
   ko: "모든 탭"
   th: "แท็บทั้งหมด"

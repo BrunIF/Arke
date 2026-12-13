@@ -234,8 +234,8 @@ mod access_tests {
     use super::super::{MenuItem, action, decorate, item};
     use super::*;
 
-    const LOCALES: [&str; 11] = [
-"en", "zh-TW", "zh-CN", "de", "es", "pt-BR", "ja", "ru", "uk", "fr", "ko", "th"
+    const LOCALES: [&str; 12] = [
+        "en", "zh-TW", "zh-CN", "de", "es", "pt-BR", "ja", "ru", "uk", "fr", "ko", "th",
     ];
 
     /// No key for these: every letter of their words was taken by something they share a menu
