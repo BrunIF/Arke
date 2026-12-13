@@ -26,6 +26,7 @@ pub(super) fn language_options() -> [(Language, Cow<'static, str>); 12] {
         (Language::Es, t!("settings.language_es")),
         (Language::PtBr, t!("settings.language_pt_br")),
         (Language::Ru, t!("settings.language_ru")),
+        (Language::Uk, t!("settings.language_uk")),
         (Language::Fr, t!("settings.language_fr")),
         (Language::Ko, t!("settings.language_ko")),
         (Language::Th, t!("settings.language_th")),

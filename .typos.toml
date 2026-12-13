@@ -58,6 +58,7 @@ extend-exclude = [
   "README.es.md",
   "README.pt-BR.md",
   "README.ru.md",
+  "README.uk.md",
   "README.fr.md",
   "README.ko.md",
 ]
